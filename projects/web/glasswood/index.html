@@ -1,0 +1,765 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Glasswood</title>
+<style>
+/* Layout: full-bleed WebGL canvas; a quiet HUD pinned to the corners, breath guide bottom-centre */
+:root{
+  --void:#07060d;
+  --ink:#efe9ff;
+  --mist:rgba(239,233,255,.62);
+  --faint:rgba(239,233,255,.26);
+  --glow:#ffdcae;
+  --font-display:"Italiana","Cormorant Garamond",Georgia,serif;
+  --font-ui:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--void);color:var(--ink);overflow:hidden;font-family:var(--font-ui);font-weight:300;-webkit-font-smoothing:antialiased}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+@media (hover:hover){#gl{cursor:none}}
+
+.hud{position:fixed;pointer-events:none;z-index:2}
+.title{top:calc(28px + env(safe-area-inset-top,0px));left:calc(28px + env(safe-area-inset-left,0px));transition:opacity 2.5s ease}
+.title h1{margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(34px,5vw,58px);letter-spacing:.06em;line-height:1;text-wrap:balance}
+.title p{margin:.6em 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+.title.dim{opacity:.38}
+
+.hints{bottom:calc(26px + env(safe-area-inset-bottom,0px));left:calc(28px + env(safe-area-inset-left,0px));margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.hints b{font-weight:400;color:var(--mist);display:inline-block;min-width:5.6em}
+
+.breath{left:50%;bottom:calc(30px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:grid;justify-items:center;gap:12px}
+.breath .ring{width:46px;height:46px;border-radius:50%;border:1px solid var(--mist);box-shadow:0 0 18px rgba(255,220,174,.25),inset 0 0 12px rgba(255,220,174,.18);will-change:transform}
+.breath span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mist);transition:opacity .6s ease;min-height:1.2em}
+
+.sound{position:fixed;z-index:3;right:calc(24px + env(safe-area-inset-right,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;padding:9px 16px 9px 12px;border-radius:999px;border:1px solid var(--faint);background:rgba(7,6,13,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--mist);font:inherit;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:border-color .3s,color .3s}
+.sound:hover,.sound[aria-pressed="true"]{border-color:var(--mist);color:var(--ink)}
+.sound:focus-visible{outline:1px solid var(--glow);outline-offset:3px}
+.sound svg{width:16px;height:16px}
+.sound .wave{opacity:0;transition:opacity .3s}
+.sound[aria-pressed="true"] .wave{opacity:1}
+
+.cursor{position:fixed;left:0;top:0;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:1px solid rgba(255,236,210,.7);pointer-events:none;z-index:4;transition:width .5s,height .5s,margin .5s,background .5s,opacity .3s;opacity:0}
+.cursor.on{opacity:1}
+.cursor.hold{width:58px;height:58px;margin:-29px 0 0 -29px;background:radial-gradient(circle,rgba(255,220,174,.22),rgba(255,220,174,0) 70%)}
+
+.loading{position:fixed;inset:0;display:grid;place-items:center;z-index:5;background:var(--void);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mist);transition:opacity 1.6s ease}
+.loading.done{opacity:0;pointer-events:none}
+
+@media (max-width:700px){
+  .hints{display:none}
+  .title{top:calc(20px + env(safe-area-inset-top,0px));left:calc(20px + env(safe-area-inset-left,0px))}
+  .title p{font-size:11px}
+  .breath{left:calc(28px + env(safe-area-inset-left,0px));transform:none;justify-items:start;bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){.title,.loading{transition:none}}
+</style>
+
+<canvas id="gl" tabindex="0" aria-label="Interactive 3D glass forest"></canvas>
+<div class="loading" id="loading">Growing the forest</div>
+
+<header class="hud title" id="title">
+  <h1>Glasswood</h1>
+  <p>A forest of glass that breathes with you</p>
+</header>
+
+<ul class="hud hints" aria-label="Controls">
+  <li><b>Move</b> stir the wind</li>
+  <li><b>Hold</b> inhale with the trees</li>
+  <li><b>Release</b> exhale a wave of light</li>
+  <li><b>Drag</b> walk around</li>
+  <li><b>Scroll</b> come closer</li>
+</ul>
+
+<div class="hud breath" aria-hidden="true">
+  <div class="ring" id="ring"></div>
+  <span id="breathLabel">Breathe in</span>
+</div>
+
+<button class="sound" id="sound" type="button" aria-pressed="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/>
+    <path class="wave" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>
+  </svg>
+  <span id="soundLabel">Sound off</span>
+</button>
+
+<div class="cursor" id="cursor"></div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+const isSmall = matchMedia('(max-width: 700px)').matches || (navigator.maxTouchPoints > 0 && innerWidth < 1000);
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- renderer / scene / camera ---------- */
+addEventListener('error', () => { const l = document.getElementById('loading'); if (!l.classList.contains('done')) l.textContent = 'This browser could not start WebGL'; });
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, isSmall ? 1.25 : 1.75));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.FogExp2(0x0d0a1c, 0.0135);
+
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 500);
+camera.position.set(2, 4.6, 23);
+
+const controls = new OrbitControls(camera, canvas);
+controls.target.set(0, 3.6, 0);
+controls.enableDamping = true;
+controls.dampingFactor = 0.05;
+controls.enablePan = false;
+controls.minDistance = 10;
+controls.maxDistance = 36;
+controls.minPolarAngle = 0.95;
+controls.maxPolarAngle = 1.62;
+controls.rotateSpeed = 0.45;
+controls.zoomSpeed = 0.6;
+controls.autoRotate = true;
+controls.autoRotateSpeed = reduceMotion ? 0.05 : 0.22;
+
+/* ---------- shared uniforms ---------- */
+const U = {
+  uTime: { value: 0 },
+  uCursor: { value: new THREE.Vector3(0, 0, 6) },
+  uWind: { value: 0.15 },
+  uBreath: { value: -1 },
+  uHold: { value: 0 },
+  uPulseOrigin: { value: new THREE.Vector3() },
+  uPulseStart: { value: -100 },
+  uPulseStrength: { value: 0 },
+  uPR: { value: renderer.getPixelRatio() },
+};
+
+/* ---------- nebula sky ---------- */
+const NOISE = /* glsl */`
+  float hash(vec3 p){ p = fract(p*0.3183099 + .1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
+  float noise(vec3 x){
+    vec3 i = floor(x), f = fract(x); f = f*f*(3.0-2.0*f);
+    return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),f.x), mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),
+               mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x), mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y), f.z);
+  }
+  float fbm(vec3 p){ float a = .5, s = 0.; for(int i=0;i<5;i++){ s += a*noise(p); p *= 2.03; a *= .5; } return s; }
+`;
+function makeSkyMaterial() {
+  return new THREE.ShaderMaterial({
+    side: THREE.BackSide, depthWrite: false, fog: false,
+    uniforms: { uTime: { value: 0 } },
+    vertexShader: `varying vec3 vDir; void main(){ vDir = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+    fragmentShader: `
+      varying vec3 vDir; uniform float uTime;
+      ${NOISE}
+      void main(){
+        vec3 d = normalize(vDir);
+        float t = uTime*0.012;
+        vec3 q = d*2.1 + vec3(t, t*0.4, -t*0.7);
+        float n  = fbm(q + fbm(q*1.6 + 3.1)*1.2);
+        float n2 = fbm(q*2.7 - 5.0 + t);
+        float h = d.y;
+        vec3 deep  = vec3(0.004,0.003,0.014);
+        vec3 lav   = vec3(0.20,0.10,0.42);
+        vec3 teal  = vec3(0.03,0.22,0.28);
+        vec3 rose  = vec3(0.55,0.16,0.28);
+        vec3 peach = vec3(0.95,0.45,0.30);
+        vec3 col = deep;
+        col = mix(col, lav,  smoothstep(0.38,0.82,n)*0.75);
+        col = mix(col, teal, smoothstep(0.52,0.85,n2)*0.55);
+        col = mix(col, rose, smoothstep(0.62,0.9,n*n2*1.9)*0.5);
+        col += peach * pow(smoothstep(0.55,1.0,n),3.0)*0.35;
+        col += vec3(0.28,0.12,0.30) * exp(-abs(h-0.03)*6.0) * 0.45;   // horizon glow
+        vec3 sp = d*230.0; vec3 cell = floor(sp); float r = hash(cell);
+        float star = step(0.9965, r) * smoothstep(0.42, 0.0, length(fract(sp)-0.5));
+        col += star * (0.9 + 0.8*sin(uTime*1.7 + r*300.0)) * smoothstep(-0.02, 0.25, h) * 1.6;
+        col *= mix(0.25, 1.0, smoothstep(-0.2, 0.06, h));
+        gl_FragColor = vec4(col, 1.0);
+      }`,
+  });
+}
+const skyMat = makeSkyMaterial();
+const sky = new THREE.Mesh(new THREE.SphereGeometry(220, 64, 32), skyMat);
+sky.renderOrder = -1;
+scene.add(sky);
+
+// environment map from a still copy of the nebula, so the glass reflects and refracts it
+const pmrem = new THREE.PMREMGenerator(renderer);
+const envScene = new THREE.Scene();
+envScene.add(new THREE.Mesh(new THREE.SphereGeometry(50, 64, 32), makeSkyMaterial()));
+const envLight = new THREE.Mesh(new THREE.SphereGeometry(6, 16, 8), new THREE.MeshBasicMaterial({ color: new THREE.Color(2.2, 1.6, 2.4) }));
+envLight.position.set(18, 30, -10); envScene.add(envLight);
+const envLight2 = new THREE.Mesh(new THREE.SphereGeometry(8, 16, 8), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.4, 1.2, 1.4) }));
+envLight2.position.set(-30, 12, 20); envScene.add(envLight2);
+scene.environment = pmrem.fromScene(envScene, 0.03).texture;
+
+/* ---------- lights ---------- */
+scene.add(new THREE.HemisphereLight(0x8a7cff, 0x0b0812, 0.35));
+const moon = new THREE.DirectionalLight(0xd8ccff, 1.4);
+moon.position.set(-8, 20, 6);
+scene.add(moon);
+const swarmLight = new THREE.PointLight(0xffc98a, 40, 0, 2);
+swarmLight.position.set(0, 3, 4);
+scene.add(swarmLight);
+
+/* ---------- ground ---------- */
+const ground = new THREE.Mesh(
+  new THREE.CircleGeometry(160, 96),
+  new THREE.MeshStandardMaterial({ color: 0x0c0916, roughness: 0.32, metalness: 0.55, envMapIntensity: 0.55 })
+);
+ground.rotation.x = -Math.PI / 2;
+scene.add(ground);
+
+/* ---------- shader patches shared by trunks and leaves ---------- */
+const VERT_COMMON = /* glsl */`
+  uniform float uTime; uniform vec3 uCursor; uniform float uWind; uniform float uBreath; uniform float uHold;
+  attribute float aFlex; attribute float aPhase; attribute vec3 aCenter;
+  varying vec3 vWorld; varying float vFlex;
+  // Bend a world-space point: an ambient breeze plus a gust pushing away from the cursor.
+  vec3 sway(vec3 w, float f, float ph){
+    float f2 = f*f;
+    vec3 o = vec3(0.0);
+    o.x += sin(uTime*0.7 + ph + w.y*0.25) * 0.11 * f2;
+    o.z += cos(uTime*0.53 + ph*1.3 + w.y*0.2) * 0.08 * f2;
+    vec2 d = w.xz - uCursor.xz;
+    float dist = length(d) + 1e-3;
+    float fall = exp(-dist*dist/20.0);
+    float gust = 0.75 + 0.25*sin(uTime*5.0 + w.y*1.3 + ph);
+    o.xz += (d/dist) * fall * uWind * 1.7 * f2 * gust;
+    o.y  -= fall * uWind * 0.3 * f2;
+    return o;
+  }
+  // Breathing: the whole tree swells outwards from its root and slightly upwards.
+  vec3 breathe(vec3 p, vec3 c, float f){
+    float br = (uBreath*0.5 + 0.5)*0.05 + uHold*0.1;
+    vec3 rel = p - c;
+    return c + rel*vec3(1.0 + br*0.55*f, 1.0 + br*0.45, 1.0 + br*0.55*f);
+  }
+`;
+const FRAG_COMMON = /* glsl */`
+  uniform float uTime; uniform vec3 uPulseOrigin; uniform float uPulseStart; uniform float uPulseStrength;
+  uniform float uHold; uniform vec3 uCursor; uniform float uBreath;
+  varying vec3 vWorld; varying float vFlex;
+`;
+const FRAG_GLOW = /* glsl */`
+  #include <emissivemap_fragment>
+  {
+    // the exhale pulse: a ring of light that rolls outward through the forest
+    float age = uTime - uPulseStart;
+    float rad = age * 7.5;
+    float d = distance(vWorld.xz, uPulseOrigin.xz);
+    float dr = (d - rad)*0.75;
+    float ring = exp(-dr*dr) * uPulseStrength * exp(-age*0.3);
+    vec3 hue = 0.55 + 0.45*cos(6.2831*(vec3(0.0,0.33,0.67) + vWorld.y*0.055 + d*0.025 + uTime*0.04));
+    totalEmissiveRadiance += hue * ring * 1.8;
+    // soft warmth near the cursor, and an inner glow while the forest inhales
+    float dc = distance(vWorld.xz, uCursor.xz);
+    float near = exp(-dc*dc/12.0);
+    totalEmissiveRadiance += hue * (near*0.07 + uHold*0.35*vFlex + (uBreath*0.5+0.5)*0.03*vFlex);
+    // fresnel rim so the glass reads against the dark sky; it brightens as the forest inhales
+    float fr = 1.0 - abs(dot(normal, normalize(vViewPosition)));
+    fr = fr*fr*fr;
+    totalEmissiveRadiance += diffuseColor.rgb * fr * (0.22 + 0.3*(uBreath*0.5+0.5) + uHold*0.7) * mix(0.55, 1.0, vFlex);
+  }
+`;
+function patchFrag(src) {
+  return src.replace('#include <common>', '#include <common>\n' + FRAG_COMMON)
+            .replace('#include <emissivemap_fragment>', FRAG_GLOW);
+}
+
+/* ---------- glass materials ---------- */
+const trunkMat = new THREE.MeshPhysicalMaterial({
+  color: 0xffffff, vertexColors: true, metalness: 0, roughness: 0.06,
+  transmission: 1, thickness: 0.5, ior: 1.46,
+  attenuationColor: new THREE.Color(0xd9ccff), attenuationDistance: 3,
+  iridescence: 1, iridescenceIOR: 1.35, iridescenceThicknessRange: [180, 720],
+  clearcoat: 1, clearcoatRoughness: 0.04, specularIntensity: 1, envMapIntensity: 1.5,
+});
+trunkMat.onBeforeCompile = (sh) => {
+  Object.assign(sh.uniforms, U);
+  sh.vertexShader = sh.vertexShader
+    .replace('#include <common>', '#include <common>\n' + VERT_COMMON)
+    .replace('#include <begin_vertex>', `#include <begin_vertex>
+      transformed = breathe(transformed, aCenter, aFlex);
+      transformed += objectNormal * ((uBreath*0.5+0.5)*0.012 + uHold*0.03) * (0.4 + aFlex);
+      transformed += sway(transformed, aFlex, aPhase);
+      vFlex = aFlex;`)
+    .replace('#include <project_vertex>', `#include <project_vertex>
+      vWorld = (modelMatrix * vec4(transformed, 1.0)).xyz;`);
+  sh.fragmentShader = patchFrag(sh.fragmentShader);
+};
+
+const leafMat = new THREE.MeshPhysicalMaterial({
+  color: 0xffffff, metalness: 0, roughness: 0.04, flatShading: true,
+  transmission: 0.92, thickness: 0.25, ior: 1.5,
+  iridescence: 1, iridescenceIOR: 1.6, iridescenceThicknessRange: [250, 900],
+  clearcoat: 1, clearcoatRoughness: 0.03, envMapIntensity: 1.8,
+  emissive: 0x1a1030,
+});
+leafMat.onBeforeCompile = (sh) => {
+  Object.assign(sh.uniforms, U);
+  sh.vertexShader = sh.vertexShader
+    .replace('#include <common>', '#include <common>\n' + VERT_COMMON)
+    .replace('#include <project_vertex>', `
+      vec4 lp = vec4(transformed, 1.0);
+      #ifdef USE_INSTANCING
+        lp = instanceMatrix * lp;
+      #endif
+      lp.xyz = breathe(lp.xyz, aCenter, aFlex);
+      lp.xyz += sway(lp.xyz, aFlex, aPhase);
+      lp.xyz += vec3(sin(uTime*4.1 + aPhase*7.0), cos(uTime*3.3 + aPhase*5.0)*0.6, sin(uTime*3.7 + aPhase*3.0)) * 0.025 * (0.4 + uWind*1.5);
+      vec4 mvPosition = modelViewMatrix * lp;
+      gl_Position = projectionMatrix * mvPosition;
+      vWorld = (modelMatrix * lp).xyz;
+      vFlex = aFlex;`);
+  sh.fragmentShader = patchFrag(sh.fragmentShader);
+};
+
+/* ---------- procedural trees ---------- */
+let seed = 20261109;
+const R = () => (seed = (seed * 16807) % 2147483647, (seed - 1) / 2147483646);
+const UP = new THREE.Vector3(0, 1, 0), X = new THREE.Vector3(1, 0, 0);
+const TINTS = [0xd6c8ff, 0xc4f1ea, 0xffd1e3, 0xcfe4ff, 0xfff0cf, 0xe2d4ff].map(c => new THREE.Color(c));
+
+function growTree({ x, z, s, depth }, ti) {
+  const parts = [], tips = [];
+  const root = new THREE.Vector3(x, -0.15, z);
+  function branch(start, dir, len, rad, d) {
+    const end = start.clone().addScaledVector(dir, len);
+    const seg = d > 2 ? 9 : 6;
+    const g = new THREE.CylinderGeometry(rad * 0.7, rad, len, seg, 3, true);
+    g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(UP, dir));
+    const mid = start.clone().add(end).multiplyScalar(0.5);
+    g.translate(mid.x, mid.y, mid.z);
+    parts.push(g);
+    if (d >= 2) { const k = new THREE.SphereGeometry(rad * 0.72, seg, 5); k.translate(end.x, end.y, end.z); parts.push(k); }
+    if (d === 0) { tips.push(end); return; }
+    const n = d > depth - 2 ? 2 : (R() < 0.45 ? 2 : 3);
+    const spin = R() * Math.PI * 2;
+    for (let i = 0; i < n; i++) {
+      const perp = new THREE.Vector3().crossVectors(dir, Math.abs(dir.y) < 0.95 ? UP : X).normalize();
+      perp.applyAxisAngle(dir, spin + (i / n) * Math.PI * 2 + (R() - 0.5) * 0.8);
+      const nd = dir.clone().applyAxisAngle(perp, 0.38 + R() * 0.42);
+      nd.y += 0.14; nd.normalize();
+      branch(end, nd, len * (0.7 + R() * 0.12), rad * 0.64, d - 1);
+    }
+  }
+  const lean = new THREE.Vector3((R() - 0.5) * 0.18, 1, (R() - 0.5) * 0.18).normalize();
+  branch(root, lean, 2.3 * s, 0.24 * s, depth);
+
+  const geo = mergeGeometries(parts);
+  parts.forEach(p => p.dispose());
+  const pos = geo.attributes.position, count = pos.count;
+  let maxY = 0; for (let i = 0; i < count; i++) maxY = Math.max(maxY, pos.getY(i));
+  const flex = new Float32Array(count), phase = new Float32Array(count), center = new Float32Array(count * 3), col = new Float32Array(count * 3);
+  const ph = R() * 10, tint = TINTS[ti % TINTS.length];
+  for (let i = 0; i < count; i++) {
+    flex[i] = Math.max(0, pos.getY(i) / maxY);
+    phase[i] = ph;
+    center[i * 3] = x; center[i * 3 + 1] = 0; center[i * 3 + 2] = z;
+    col[i * 3] = tint.r; col[i * 3 + 1] = tint.g; col[i * 3 + 2] = tint.b;
+  }
+  geo.setAttribute('aFlex', new THREE.BufferAttribute(flex, 1));
+  geo.setAttribute('aPhase', new THREE.BufferAttribute(phase, 1));
+  geo.setAttribute('aCenter', new THREE.BufferAttribute(center, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  geo.deleteAttribute('uv');
+  return { geo, tips, maxY, ph, tint };
+}
+
+// layout: a hero tree in the middle, a dense inner grove, a full-detail ring just beyond the
+// camera's orbit, and towering silhouettes far out in the fog
+const layout = [{ x: 0, z: 0, s: 1.45, depth: isSmall ? 5 : 6, ring: 0 }];
+const RINGS = [
+  { n: isSmall ? 9 : 17,  r0: 4.6, r1: 15.5, s0: 0.68, s1: 1.15, gap: 3.5, depth: 5 },
+  { n: isSmall ? 9 : 20,  r0: 40,  r1: 58,   s0: 1.05, s1: 1.7,  gap: 5.5, depth: 5 },
+  { n: isSmall ? 10 : 22, r0: 62,  r1: 100,  s0: 1.7,  s1: 2.8,  gap: 9,   depth: 4 },
+];
+RINGS.forEach((ring, ri) => {
+  const target = layout.length + ring.n;
+  for (let t = 0; layout.length < target && t < 6000; t++) {
+    const a = R() * Math.PI * 2, r = ring.r0 + R() * (ring.r1 - ring.r0);
+    const p = { x: Math.cos(a) * r, z: Math.sin(a) * r, s: ring.s0 + R() * (ring.s1 - ring.s0), depth: ring.depth, ring: ri + 1 };
+    if (layout.every(q => Math.hypot(q.x - p.x, q.z - p.z) > ring.gap)) layout.push(p);
+  }
+});
+
+const grown = layout.map(growTree);
+const forest = new THREE.Mesh(mergeGeometries(grown.map(g => g.geo)), trunkMat);
+forest.frustumCulled = false;
+scene.add(forest);
+grown.forEach(g => g.geo.dispose());
+
+// crystal leaves: flattened octahedron shards, instanced at every branch tip
+const leafGeo = new THREE.OctahedronGeometry(0.16, 0);
+leafGeo.scale(0.55, 1.7, 0.2);
+const leafData = [];
+grown.forEach((g, ti) => {
+  const per = ti === 0 ? 3 : (layout[ti].ring === 1 && !isSmall ? 3 : 2);
+  g.tips.forEach(tip => {
+    for (let k = 0; k < per; k++) leafData.push({ tip, ti, g });
+  });
+});
+const leaves = new THREE.InstancedMesh(leafGeo, leafMat, leafData.length);
+leaves.frustumCulled = false;
+const lFlex = new Float32Array(leafData.length), lPhase = new Float32Array(leafData.length), lCenter = new Float32Array(leafData.length * 3);
+const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), e4 = new THREE.Euler(), s4 = new THREE.Vector3(), p4 = new THREE.Vector3(), c4 = new THREE.Color();
+leafData.forEach(({ tip, ti, g }, i) => {
+  const s = layout[ti].s;
+  p4.set(tip.x + (R() - 0.5) * 0.5 * s, tip.y + (R() - 0.3) * 0.35 * s, tip.z + (R() - 0.5) * 0.5 * s);
+  e4.set(R() * Math.PI, R() * Math.PI * 2, R() * Math.PI);
+  q4.setFromEuler(e4);
+  const sc = (0.7 + R() * 0.7) * Math.min(1.4, s);
+  s4.set(sc, sc, sc);
+  m4.compose(p4, q4, s4);
+  leaves.setMatrixAt(i, m4);
+  const hue = (0.72 + (ti * 0.13) + (R() - 0.5) * 0.25) % 1;
+  c4.setHSL(hue, 0.55, 0.78);
+  leaves.setColorAt(i, c4);
+  lFlex[i] = Math.min(1, p4.y / g.maxY);
+  lPhase[i] = g.ph + R() * 6;
+  lCenter[i * 3] = layout[ti].x; lCenter[i * 3 + 1] = 0; lCenter[i * 3 + 2] = layout[ti].z;
+});
+leafGeo.setAttribute('aFlex', new THREE.InstancedBufferAttribute(lFlex, 1));
+leafGeo.setAttribute('aPhase', new THREE.InstancedBufferAttribute(lPhase, 1));
+leafGeo.setAttribute('aCenter', new THREE.InstancedBufferAttribute(lCenter, 3));
+scene.add(leaves);
+
+/* ---------- fireflies (CPU swarm) ---------- */
+const FF = isSmall ? 170 : 340;
+const ffPos = new Float32Array(FF * 3), ffVel = new Float32Array(FF * 3), ffSeed = new Float32Array(FF), ffCol = new Float32Array(FF * 3), ffHome = new Float32Array(FF * 3);
+const FF_COLORS = [[1.0, 0.78, 0.42], [0.62, 1.0, 0.82], [1.0, 0.62, 0.82], [0.75, 0.8, 1.0]];
+for (let i = 0; i < FF; i++) {
+  const a = R() * Math.PI * 2, r = 2 + R() * 24;
+  ffHome[i * 3] = Math.cos(a) * r; ffHome[i * 3 + 1] = 0.6 + R() * 6; ffHome[i * 3 + 2] = Math.sin(a) * r;
+  ffPos.set([ffHome[i * 3], ffHome[i * 3 + 1], ffHome[i * 3 + 2]], i * 3);
+  ffSeed[i] = R();
+  const c = FF_COLORS[i % 7 === 0 ? 2 : i % 5 === 0 ? 1 : i % 11 === 0 ? 3 : 0];
+  ffCol.set(c, i * 3);
+}
+const ffGeo = new THREE.BufferGeometry();
+ffGeo.setAttribute('position', new THREE.BufferAttribute(ffPos, 3).setUsage(THREE.DynamicDrawUsage));
+ffGeo.setAttribute('aSeed', new THREE.BufferAttribute(ffSeed, 1));
+ffGeo.setAttribute('color', new THREE.BufferAttribute(ffCol, 3));
+const glowFrag = `
+  varying vec3 vC; varying float vA;
+  void main(){
+    float d = length(gl_PointCoord - 0.5);
+    float halo = smoothstep(0.5, 0.0, d); halo *= halo;
+    float core = smoothstep(0.1, 0.0, d);
+    float a = (halo*0.9 + core*2.2) * vA;
+    gl_FragColor = vec4(vC * a, a);
+  }`;
+const fireflies = new THREE.Points(ffGeo, new THREE.ShaderMaterial({
+  uniforms: { uTime: U.uTime, uPR: U.uPR },
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  vertexShader: `
+    attribute float aSeed; attribute vec3 color; uniform float uTime; uniform float uPR;
+    varying vec3 vC; varying float vA;
+    void main(){
+      vec4 mv = modelViewMatrix * vec4(position, 1.0);
+      gl_Position = projectionMatrix * mv;
+      float flick = 0.45 + 0.55*pow(0.5 + 0.5*sin(uTime*(1.6 + aSeed*2.6) + aSeed*40.0), 2.0);
+      vA = flick; vC = color * 2.4;
+      gl_PointSize = (16.0 + aSeed*12.0) * uPR * (0.6 + 0.4*flick) * (10.0 / -mv.z);
+    }`,
+  fragmentShader: glowFrag,
+}));
+fireflies.frustumCulled = false;
+scene.add(fireflies);
+
+/* ---------- rising spores (GPU only) ---------- */
+const SP = isSmall ? 450 : 1200;
+const spPos = new Float32Array(SP * 3), spSeed = new Float32Array(SP);
+for (let i = 0; i < SP; i++) {
+  const a = R() * Math.PI * 2, r = Math.sqrt(R()) * 55;
+  spPos.set([Math.cos(a) * r, R() * 14, Math.sin(a) * r], i * 3); spSeed[i] = R();
+}
+const spGeo = new THREE.BufferGeometry();
+spGeo.setAttribute('position', new THREE.BufferAttribute(spPos, 3));
+spGeo.setAttribute('aSeed', new THREE.BufferAttribute(spSeed, 1));
+const spores = new THREE.Points(spGeo, new THREE.ShaderMaterial({
+  uniforms: { uTime: U.uTime, uPR: U.uPR, uHold: U.uHold },
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  vertexShader: `
+    attribute float aSeed; uniform float uTime; uniform float uPR; uniform float uHold;
+    varying vec3 vC; varying float vA;
+    void main(){
+      vec3 p = position;
+      p.y = mod(p.y + uTime*(0.12 + aSeed*0.22)*(1.0 + uHold*2.5), 14.0);
+      p.x += sin(uTime*0.3 + aSeed*20.0)*0.7; p.z += cos(uTime*0.25 + aSeed*13.0)*0.7;
+      vec4 mv = modelViewMatrix * vec4(p, 1.0);
+      gl_Position = projectionMatrix * mv;
+      vA = smoothstep(0.0, 2.0, p.y) * smoothstep(14.0, 9.0, p.y) * 0.35;
+      vC = mix(vec3(0.7,0.75,1.0), vec3(1.0,0.8,0.95), aSeed);
+      gl_PointSize = (3.0 + aSeed*5.0) * uPR * (10.0 / -mv.z);
+    }`,
+  fragmentShader: glowFrag,
+}));
+spores.frustumCulled = false;
+scene.add(spores);
+
+/* ---------- post-processing ---------- */
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.75, 0.65, 0.72);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+const finish = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: U.uTime },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+  fragmentShader: `
+    uniform sampler2D tDiffuse; uniform float uTime; varying vec2 vUv;
+    void main(){
+      vec2 c = vUv - 0.5;
+      float k = 0.006 * length(c);
+      vec3 col = vec3(texture2D(tDiffuse, vUv - c*k*2.0).r, texture2D(tDiffuse, vUv).g, texture2D(tDiffuse, vUv + c*k*2.0).b);
+      float vig = smoothstep(0.92, 0.22, length(c*vec2(1.0, 0.9)));
+      col *= mix(0.5, 1.0, vig);
+      float g = fract(sin(dot(vUv*vec2(1013.0,717.0) + fract(uTime)*61.0, vec2(12.9898,78.233)))*43758.5453);
+      col += (g - 0.5) * 0.03;
+      gl_FragColor = vec4(col, 1.0);
+    }`,
+});
+composer.addPass(finish);
+
+/* ---------- audio: glass chimes + a breathing drone ---------- */
+const Sound = {
+  ctx: null, on: false, dry: null, wet: null, pad: null, lastAny: 0,
+  init() {
+    const ctx = this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const master = ctx.createGain(); master.gain.value = 0.8;
+    const comp = ctx.createDynamicsCompressor(); master.connect(comp); comp.connect(ctx.destination);
+    const len = ctx.sampleRate * 4, ir = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.6); }
+    const verb = ctx.createConvolver(); verb.buffer = ir;
+    this.wet = ctx.createGain(); this.wet.gain.value = 0.7; verb.connect(this.wet); this.wet.connect(master);
+    this.verb = verb;
+    this.dry = ctx.createGain(); this.dry.gain.value = 0.45; this.dry.connect(master);
+    this.pad = ctx.createGain(); this.pad.gain.value = 0;
+    const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 520; lp.Q.value = 0.4;
+    [[110, 'sine', -5], [164.81, 'triangle', 4], [220, 'sine', 7], [329.63, 'sine', -8]].forEach(([f, type, det]) => {
+      const o = ctx.createOscillator(); o.type = type; o.frequency.value = f; o.detune.value = det;
+      const g = ctx.createGain(); g.gain.value = type === 'triangle' ? 0.5 : 0.35;
+      o.connect(g); g.connect(lp); o.start();
+    });
+    lp.connect(this.pad); this.pad.connect(this.dry); this.pad.connect(verb);
+  },
+  toggle() {
+    if (!this.ctx) this.init();
+    this.on = !this.on;
+    if (this.on) this.ctx.resume(); else this.ctx.suspend();
+    return this.on;
+  },
+  // bell-like partials at inharmonic ratios give the "struck glass" sound
+  chime(freq, vel = 0.5, pan = 0, when = 0) {
+    if (!this.on) return;
+    const ctx = this.ctx, t = ctx.currentTime + when;
+    const p = ctx.createStereoPanner(); p.pan.value = Math.max(-1, Math.min(1, pan));
+    p.connect(this.dry); p.connect(this.verb);
+    [[1, 1], [2.756, 0.42], [5.404, 0.22], [8.933, 0.1]].forEach(([r, a]) => {
+      const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = freq * r;
+      const g = ctx.createGain(); const dur = 3.4 / (r * 0.55 + 0.45);
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(a * vel * 0.16, t + 0.004);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(g); g.connect(p); o.start(t); o.stop(t + dur + 0.05);
+    });
+  },
+  breathe(b, hold) {
+    if (!this.on) return;
+    this.pad.gain.setTargetAtTime(0.025 + 0.035 * b + hold * 0.06, this.ctx.currentTime, 0.4);
+  },
+};
+const SCALE = [440, 523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98]; // A minor pentatonic
+
+const soundBtn = document.getElementById('sound'), soundLabel = document.getElementById('soundLabel');
+soundBtn.addEventListener('click', () => {
+  const on = Sound.toggle();
+  soundBtn.setAttribute('aria-pressed', String(on));
+  soundLabel.textContent = on ? 'Sound on' : 'Sound off';
+  if (on) { Sound.chime(SCALE[3], 0.5, -0.2); Sound.chime(SCALE[6], 0.35, 0.3, 0.18); }
+});
+
+/* ---------- pointer ---------- */
+const ndc = new THREE.Vector2(0.05, -0.35);
+const ray = new THREE.Raycaster();
+const groundPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+const cursorGround = new THREE.Vector3(0, 0, 6), cursorAir = new THREE.Vector3(0, 2, 6), tmpV = new THREE.Vector3();
+const cursorEl = document.getElementById('cursor');
+let lastMove = -100, speed = 0, lastPX = null, lastPY = null, lastPT = 0;
+let pressing = false, holdTarget = 0, downX = 0, downY = 0;
+
+function setPointer(e) {
+  ndc.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  const now = performance.now();
+  if (lastPX !== null) {
+    const dt = Math.max(1, now - lastPT);
+    speed = Math.max(speed, Math.hypot(e.clientX - lastPX, e.clientY - lastPY) / dt * 1000);
+  }
+  lastPX = e.clientX; lastPY = e.clientY; lastPT = now;
+  lastMove = clock.elapsedTime;
+}
+addEventListener('pointermove', (e) => {
+  setPointer(e);
+  if (e.pointerType === 'mouse') {
+    cursorEl.classList.add('on');
+    cursorEl.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+  }
+  if (pressing && Math.hypot(e.clientX - downX, e.clientY - downY) > 9) { pressing = false; holdTarget = 0; cursorEl.classList.remove('hold'); }
+});
+document.addEventListener('pointerleave', () => cursorEl.classList.remove('on'));
+canvas.addEventListener('pointerdown', (e) => {
+  setPointer(e);
+  pressing = true; holdTarget = 1; downX = e.clientX; downY = e.clientY;
+  cursorEl.classList.add('hold');
+});
+addEventListener('pointerup', () => {
+  if (pressing) exhale();
+  pressing = false; holdTarget = 0; cursorEl.classList.remove('hold');
+});
+
+function exhale() {
+  const strength = 0.45 + U.uHold.value * 1.3;
+  U.uPulseOrigin.value.copy(cursorGround);
+  U.uPulseStart.value = clock.elapsedTime;
+  U.uPulseStrength.value = strength;
+  // scatter the fireflies outward
+  for (let i = 0; i < FF; i++) {
+    tmpV.set(ffPos[i * 3] - cursorAir.x, ffPos[i * 3 + 1] - cursorAir.y + 0.5, ffPos[i * 3 + 2] - cursorAir.z).normalize().multiplyScalar((1.5 + R() * 3) * strength);
+    ffVel[i * 3] += tmpV.x; ffVel[i * 3 + 1] += tmpV.y; ffVel[i * 3 + 2] += tmpV.z;
+  }
+  const base = Math.floor(R() * 4);
+  [0, 2, 4, 7].forEach((step, k) => Sound.chime(SCALE[(base + step) % SCALE.length] * (k === 3 ? 0.5 : 1), 0.25 + U.uHold.value * 0.4, (ndc.x) * 0.6, k * 0.09));
+}
+
+/* ---------- HUD ---------- */
+const titleEl = document.getElementById('title'), ringEl = document.getElementById('ring'), breathEl = document.getElementById('breathLabel');
+let breathState = '';
+function setBreathLabel(s) {
+  if (s === breathState) return;
+  breathState = s; breathEl.textContent = s;
+}
+setTimeout(() => titleEl.classList.add('dim'), 7000);
+
+/* ---------- resize ---------- */
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight);
+  bloom.setSize(innerWidth, innerHeight);
+});
+
+/* ---------- loop ---------- */
+const clock = new THREE.Clock();
+const treeCooldown = new Float32Array(layout.length);
+const BREATH_PERIOD = 10;
+let firstFrame = true, ambientChimeAt = 6;
+
+function frame() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const t = clock.elapsedTime;
+  U.uTime.value = t;
+  skyMat.uniforms.uTime.value = t;
+  sky.position.copy(camera.position);
+
+  // breath cycle (starts exhaled), plus press-and-hold to inhale deeper
+  const phase = (t / BREATH_PERIOD) * Math.PI * 2;
+  const b = Math.sin(phase - Math.PI / 2);
+  U.uBreath.value = b;
+  U.uHold.value += (holdTarget - U.uHold.value) * dt * (holdTarget > U.uHold.value ? 0.7 : 2.6);
+  const hold = U.uHold.value;
+  ringEl.style.transform = `scale(${(0.62 + 0.38 * (b * 0.5 + 0.5) + hold * 0.45).toFixed(3)})`;
+  if (pressing) setBreathLabel(hold > 0.6 ? 'Let go to exhale' : 'Inhale');
+  else setBreathLabel(Math.cos(phase - Math.PI / 2) > 0 ? 'Breathe in' : 'Breathe out');
+  Sound.breathe(b * 0.5 + 0.5, hold);
+
+  // cursor in the world
+  ray.setFromCamera(ndc, camera);
+  const hit = ray.ray.intersectPlane(groundPlane, tmpV);
+  if (hit && hit.distanceTo(camera.position) < 60) cursorGround.lerp(hit, 0.35);
+  else cursorGround.lerp(ray.ray.at(30, tmpV).setY(0), 0.2);
+  U.uCursor.value.copy(cursorGround);
+  const airDist = hit ? Math.min(hit.distanceTo(camera.position) * 0.85, 22) : 18;
+  cursorAir.lerp(ray.ray.at(airDist, tmpV), 0.25);
+  if (cursorAir.y < 1.2) cursorAir.y = 1.2;
+
+  // wind strength from mouse speed
+  const windTarget = Math.min(1.5, 0.18 + speed * 0.0011);
+  U.uWind.value += (windTarget - U.uWind.value) * dt * (windTarget > U.uWind.value ? 4 : 1.2);
+  speed *= Math.pow(0.02, dt);
+
+  // fireflies: swarm around the cursor when it's active, drift home when idle
+  const active = t - lastMove < 5;
+  const tight = 1 - hold * 0.65;
+  let cx = 0, cy = 0, cz = 0;
+  for (let i = 0; i < FF; i++) {
+    const s = ffSeed[i], i3 = i * 3;
+    let tx, ty, tz, k;
+    if (active) {
+      const ang = t * (0.35 + s * 0.6) * (i % 2 ? 1 : -1) + s * 30;
+      const r = (0.8 + s * 2.8) * tight;
+      tx = cursorAir.x + Math.cos(ang) * r;
+      ty = cursorAir.y + Math.sin(t * 0.8 + s * 12) * r * 0.55;
+      tz = cursorAir.z + Math.sin(ang) * r;
+      k = 1.4 + s;
+    } else {
+      tx = ffHome[i3] + Math.sin(t * 0.13 + s * 9) * 2.5;
+      ty = ffHome[i3 + 1] + Math.sin(t * 0.21 + s * 5) * 1.2;
+      tz = ffHome[i3 + 2] + Math.cos(t * 0.11 + s * 7) * 2.5;
+      k = 0.25;
+    }
+    ffVel[i3]     += ((tx - ffPos[i3]) * k + Math.sin(t * 1.7 + s * 50) * 1.2) * dt;
+    ffVel[i3 + 1] += ((ty - ffPos[i3 + 1]) * k + Math.cos(t * 1.3 + s * 70) * 0.8) * dt;
+    ffVel[i3 + 2] += ((tz - ffPos[i3 + 2]) * k + Math.sin(t * 1.1 + s * 90) * 1.2) * dt;
+    const damp = Math.pow(0.35, dt);
+    ffVel[i3] *= damp; ffVel[i3 + 1] *= damp; ffVel[i3 + 2] *= damp;
+    ffPos[i3] += ffVel[i3] * dt; ffPos[i3 + 1] += ffVel[i3 + 1] * dt; ffPos[i3 + 2] += ffVel[i3 + 2] * dt;
+    if (ffPos[i3 + 1] < 0.25) { ffPos[i3 + 1] = 0.25; ffVel[i3 + 1] = Math.abs(ffVel[i3 + 1]); }
+    cx += ffPos[i3]; cy += ffPos[i3 + 1]; cz += ffPos[i3 + 2];
+  }
+  ffGeo.attributes.position.needsUpdate = true;
+  swarmLight.position.lerp(tmpV.set(cx / FF, cy / FF, cz / FF), 0.1);
+  swarmLight.intensity = (active ? 55 : 25) + hold * 60;
+
+  // chimes: gusts near a tree make it ring
+  if (Sound.on) {
+    const now = t;
+    if (U.uWind.value > 0.42 && now - Sound.lastAny > 0.11) {
+      for (let i = 0; i < layout.length; i++) {
+        const L = layout[i];
+        if (now < treeCooldown[i]) continue;
+        const d = Math.hypot(L.x - cursorGround.x, L.z - cursorGround.z);
+        if (d < 3.4 * L.s) {
+          tmpV.set(L.x, 3, L.z).project(camera);
+          Sound.chime(SCALE[(i * 3) % SCALE.length] * (L.depth === 4 ? 0.5 : 1), Math.min(0.85, (U.uWind.value - 0.3) * 0.9), tmpV.x * 0.8);
+          treeCooldown[i] = now + 0.5 + R() * 0.9;
+          Sound.lastAny = now;
+          break;
+        }
+      }
+    }
+    if (now > ambientChimeAt) { Sound.chime(SCALE[Math.floor(R() * SCALE.length)], 0.12, (R() - 0.5) * 1.4); ambientChimeAt = now + 3 + R() * 6; }
+  }
+
+  controls.update();
+  composer.render();
+
+  if (firstFrame) { firstFrame = false; requestAnimationFrame(() => document.getElementById('loading').classList.add('done')); }
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
+
+</body></html>
