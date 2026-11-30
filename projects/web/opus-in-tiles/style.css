@@ -1,0 +1,126 @@
+:root{
+  --marble:#f2f4f3;
+  --ink:#14183c;
+  --ink-2:#474c70;
+  --lapis:#2346ae;
+  --gold:#e0a92e;
+  --clay:#c4532f;
+  --wing:34px;
+  --edge:clamp(20px,3.4vw,52px);
+  --head:"Forum","Optima","Palatino Linotype",Palatino,serif;
+  --text:"Ysabeau Office","Optima","Gill Sans",Candara,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth;background:#0d1440;-webkit-text-size-adjust:100%}
+body{margin:0;font:500 20px/1.38 var(--text);color:var(--ink);-webkit-font-smoothing:antialiased}
+#wall{position:fixed;inset:0;width:100%;height:100%;display:block}
+section{height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a{color:var(--lapis);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--clay)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+
+/* The inscription: a tabula ansata, a tablet with dovetail handles. The tiles flow around this shape. */
+.panel{
+  position:fixed;z-index:2;max-width:calc(100vw - 2*var(--edge) - 2*var(--wing));
+  padding:22px 30px 24px;
+  opacity:0;visibility:hidden;transition:opacity .18s linear,visibility 0s .18s;
+}
+.panel::before{
+  content:"";position:absolute;z-index:-1;inset:0 calc(-1*var(--wing));background:var(--marble);
+  clip-path:polygon(
+    var(--wing) 0,calc(100% - var(--wing)) 0,
+    calc(100% - var(--wing)) calc(50% - 24px),100% calc(50% - 46px),100% calc(50% + 46px),calc(100% - var(--wing)) calc(50% + 24px),
+    calc(100% - var(--wing)) 100%,var(--wing) 100%,
+    var(--wing) calc(50% + 24px),0 calc(50% + 46px),0 calc(50% - 46px),var(--wing) calc(50% - 24px));
+}
+.is-on .panel{opacity:1;visibility:visible;transition:opacity .45s .55s,visibility 0s .55s}
+.panel--wide{left:50%;bottom:calc(var(--edge) + 14px);translate:-50% 0;width:min(620px,100vw - 2*var(--edge) - 2*var(--wing));text-align:center}
+.panel--left{left:calc(var(--edge) + var(--wing) + 16px);top:50%;translate:0 -50%;width:min(390px,30vw)}
+.panel--low{left:calc(var(--edge) + var(--wing) + 16px);bottom:calc(var(--edge) + 16px);width:440px}
+.panel--topright{right:calc(var(--edge) + var(--wing) + 26px);top:calc(var(--edge) + 26px);width:430px}
+.panel--centre{left:50%;top:50%;translate:-50% -50%;width:min(500px,100vw - 2*var(--edge) - 2*var(--wing));text-align:center}
+
+.panel>*{margin:0}
+.panel h2{font:400 clamp(32px,3vw,44px)/1.04 var(--head);letter-spacing:-.005em;text-wrap:balance;margin-bottom:12px}
+.panel p{text-wrap:pretty}
+.panel--wide p,.panel--centre p{text-wrap:balance}
+.panel .note{margin-top:12px;font-size:17px;color:var(--ink-2)}
+.foot{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center;margin-top:14px!important;font-size:17px;color:var(--ink-2)}
+.foot a{font-weight:700}
+
+/* Lay a word */
+#lay{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:12px}
+#lay label{font-weight:500;color:var(--ink-2)}
+#word{
+  width:11.5em;border:0;border-bottom:3px solid var(--gold);border-radius:0;background:none;padding:2px 2px 4px;
+  font:400 25px/1.1 var(--head);color:var(--ink);
+}
+#word::placeholder{color:#71769a;opacity:1}
+#word:focus{outline:none;border-bottom-color:var(--clay)}
+
+/* Effort: five tiles, set edge to edge */
+#levels{display:flex;gap:4px;border:0;padding:0;margin:18px 0 0}
+#levels label{flex:1 1 auto;position:relative;cursor:pointer}
+#levels input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+#levels span{display:block;padding:11px 4px 12px;text-align:center;font-weight:500;font-size:17px;line-height:1;background:#d9dee0;color:var(--ink);transition:background-color .15s}
+#levels label:hover span{background:#c6ced4}
+#levels input:checked+span{background:var(--gold);font-weight:700}
+#levels input:focus-visible+span{outline:3px solid var(--clay);outline-offset:2px}
+
+/* The feature dial */
+.dial{display:block;margin-top:16px!important;font-weight:500}
+.dial span{display:block;margin-bottom:8px;color:var(--ink-2)}
+#feature{appearance:none;-webkit-appearance:none;width:100%;height:32px;margin:0;background:none;cursor:grab;touch-action:pan-y}
+#feature:active{cursor:grabbing}
+#feature::-moz-range-track{height:10px;background:#d3d9dc}
+#feature::-moz-range-progress{height:10px;background:var(--clay)}
+#feature::-webkit-slider-runnable-track{height:10px;background:linear-gradient(90deg,var(--clay) calc(var(--v,0)*1%),#d3d9dc 0)}
+#feature::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-10px;background:var(--clay);border:3px solid var(--marble);box-shadow:0 0 0 2px var(--clay)}
+#feature::-moz-range-thumb{width:26px;height:26px;border-radius:0;background:var(--clay);border:3px solid var(--marble);box-shadow:0 0 0 2px var(--clay)}
+
+/* Price labels, placed over the canvas by js/main.js */
+.cols{position:fixed;inset:0;z-index:1;margin:0;padding:0;list-style:none;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .18s,visibility 0s .18s}
+.is-on .cols{opacity:1;visibility:visible;transition:opacity .5s .9s,visibility 0s .9s}
+.cols li{position:absolute;text-align:center;pointer-events:auto;outline-offset:6px}
+.cols .val,.cols .name{position:absolute;left:-12px;right:-12px;white-space:nowrap;line-height:1}
+.cols .val{bottom:calc(100% + 9px);font:400 clamp(17px,1.8vw,26px)/1 var(--head)}
+.cols .name{top:calc(100% + 12px);font-weight:500;font-size:clamp(13px,1.3vw,18px)}
+.cols .name i{font-style:normal}
+.cols li.bed .val{bottom:auto;top:50%;translate:0 -50%;left:0;right:0;white-space:normal;color:var(--ink-2);font:500 clamp(12px,1.2vw,16px)/1.1 var(--text)}
+.cols li.bed{background:linear-gradient(0deg,rgba(20,24,60,.16),rgba(20,24,60,0));box-shadow:inset 0 -2px 0 rgba(20,24,60,.5)}
+
+/* Picture tabs */
+.tiles{position:fixed;z-index:3;right:calc(var(--edge)/2 - 6px);top:50%;translate:0 -50%;display:grid;gap:3px;background:var(--marble);padding:5px}
+.tiles a{display:block;width:16px;height:16px;background:#c3cad6;transition:background-color .2s}
+.tiles a:hover{background:var(--clay)}
+.tiles a[aria-current]{background:var(--lapis)}
+
+@media (max-width:820px){
+  :root{--wing:0px;--edge:14px}
+  body{font-size:18px;line-height:1.32}
+  .panel{left:14px!important;right:14px!important;width:auto!important;max-width:none;translate:none!important;top:auto!important;bottom:calc(20px + env(safe-area-inset-bottom,0px))!important;padding:16px 18px 18px;text-align:left}
+  .panel::before{clip-path:none}
+  .panel h2{font-size:30px;margin-bottom:8px}
+  .panel--topright{top:20px!important;bottom:auto!important}
+  .panel--centre{bottom:auto!important;top:50%!important;translate:0 -50%!important;text-align:center}
+  #lay{flex-wrap:wrap;justify-content:flex-start;gap:2px 12px}
+  #word{flex:1 1 8em;width:auto;min-width:0}
+  .foot{justify-content:flex-start}
+  .panel--centre .foot{justify-content:center}
+  #levels span{font-size:15px;padding:13px 2px 14px}
+  .tiles,.cols .name i{display:none}
+  .cols .val,.cols .name{left:-4px;right:-4px}
+}
+@media (max-height:560px) and (min-width:821px){.panel{padding:12px 22px 14px}.panel h2{font-size:28px;margin-bottom:6px}body{font-size:16px}}
+
+/* No WebGL: plain pages */
+.no-gl #wall,.no-gl .tiles{display:none}
+.no-gl section{display:grid;place-items:center;background:#16246b}
+.no-gl .panel,.no-gl .cols{position:static!important;translate:none!important;opacity:1!important;visibility:visible!important}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .panel,.cols,.is-on .panel,.is-on .cols{transition:none}
+}

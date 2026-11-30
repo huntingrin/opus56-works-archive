@@ -1,0 +1,1 @@
+import{j as r,a5 as e}from"./index-DkYVn7w3.js";import{N as o,I as t}from"./useNoteManager-kEttg33e.js";import"./noteTemplates-NyhAEjyC.js";const p=()=>r.jsx(o,{children:r.jsx(t,{children:r.jsx(e,{})})});export{p as default};

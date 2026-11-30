@@ -1,0 +1,1148 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "periapsis",
+      "title": "PERIAPSIS",
+      "post_ids": [
+        "2125982268414136472"
+      ],
+      "source_url": "https://periapsis.robustonian.com/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/periapsis/index.html",
+          "bytes": 55283,
+          "sha256": "6cfdb33e03ed1e48ddcded3a0f8f0a7b7d5a924d6df2440c47898d0ab2a87388",
+          "source_url": "https://periapsis.robustonian.com/"
+        },
+        {
+          "path": "projects/web/periapsis/favicon.svg",
+          "bytes": 4534,
+          "sha256": "b9ea08da7cf128f1f05d0ce196bd7c469d0425ade6f042fcc93d3f1d9b681215",
+          "source_url": "https://periapsis.robustonian.com/favicon.svg"
+        },
+        {
+          "path": "projects/web/periapsis/favicon-32x32.png",
+          "bytes": 2330,
+          "sha256": "6b94c438c601c4cc04d98589dd1f7441851dcf3f6e53daea9a5bdcfc7c03a718",
+          "source_url": "https://periapsis.robustonian.com/favicon-32x32.png"
+        },
+        {
+          "path": "projects/web/periapsis/favicon.ico",
+          "bytes": 15086,
+          "sha256": "57cc0de0d2b5bf56669e59ae15b1daabfebec160f34caf9f2b4b4ca7c36a7598",
+          "source_url": "https://periapsis.robustonian.com/favicon.ico"
+        },
+        {
+          "path": "projects/web/periapsis/apple-touch-icon.png",
+          "bytes": 26694,
+          "sha256": "bf1a9d1649eb0a4213dc75e466b6d57059047a2d1b17b93ffc5f4319f7a5831a",
+          "source_url": "https://periapsis.robustonian.com/apple-touch-icon.png"
+        },
+        {
+          "path": "projects/web/periapsis/site.webmanifest",
+          "bytes": 605,
+          "sha256": "48a9b5ce126dcb79d8a78da127de49ab430ef99e5f755b9e6ecbaf2380e0f742",
+          "source_url": "https://periapsis.robustonian.com/site.webmanifest"
+        }
+      ],
+      "original_page_sha256": "348befdb0e61ab0fa1fb07019a8f3f7ab8fc1befa61b782a226b8cf616c721ca",
+      "entrypoint": "projects/web/periapsis/index.html",
+      "note": "Published game HTML includes the game logic and canvas. Optional external fonts/analytics removed; runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/periapsis.zip",
+        "bytes": 57439,
+        "sha256": "49f28978f1d37b2afbf72d9a89880af5e5fd3ca0f63e8e6828ef2a5a643446cc",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "meadow",
+      "title": "Meadow",
+      "post_ids": [
+        "2125583440859037877"
+      ],
+      "source_url": "https://tests.jazii.dev/tests/opus-next-meadow/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/meadow/index.html",
+          "bytes": 162693,
+          "sha256": "116271e8911ed6772b901fe5edf121672e066848790a8e9009fc7ce6e9d1a8cc",
+          "source_url": "https://tests.jazii.dev/tests/opus-next-meadow/"
+        },
+        {
+          "path": "projects/web/meadow/vendor/three/build/three.module.min.js",
+          "bytes": 691648,
+          "sha256": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
+        },
+        {
+          "path": "projects/web/meadow/vendor/three/LICENSE",
+          "bytes": 1081,
+          "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE"
+        }
+      ],
+      "original_page_sha256": "bd45fb1cf53eaf0ee778a640d1f5e483750cdd15b7a18531ff16ecc76f6e5f63",
+      "entrypoint": "projects/web/meadow/index.html",
+      "note": "Published scene and version-pinned Three.js. Removed Cloudflare analytics. ES modules require a static HTTP server; runtime not executed. Model attribution remains disputed.",
+      "bundle": {
+        "path": "projects/web/bundles/meadow.zip",
+        "bytes": 227520,
+        "sha256": "df558c497c48a406a7ba293ae1daf0f83545ad6007309541922a8f4974cf0403",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "skyshard",
+      "title": "SKYSHARD",
+      "post_ids": [
+        "2116099540155768870"
+      ],
+      "source_url": "https://mdhasibul35.github.io/skyshard/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/skyshard/index.html",
+          "bytes": 109115,
+          "sha256": "d0c70e2e6beb74d1db38c727d791e2ddb76c2fea1f888b34d04e3dd14f2da795",
+          "source_url": "https://mdhasibul35.github.io/skyshard/"
+        },
+        {
+          "path": "projects/web/skyshard/vendor/three/build/three.min.js",
+          "bytes": 603445,
+          "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+          "source_url": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+        },
+        {
+          "path": "projects/web/skyshard/vendor/three/LICENSE",
+          "bytes": 1081,
+          "sha256": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.128.0/LICENSE"
+        }
+      ],
+      "original_page_sha256": "4b61afed4e78c603840be9e7069972eaa8b72ccdbb61894d3fa7de3b3f5841c4",
+      "entrypoint": "projects/web/skyshard/index.html",
+      "note": "Published game HTML and exact Three.js release. Optional fonts removed; runtime not executed. The upstream project repository is archived separately.",
+      "bundle": {
+        "path": "projects/web/bundles/skyshard.zip",
+        "bytes": 187683,
+        "sha256": "cdc17a254c6951257fd0994719663919dd68a89b84b138be119976ba6b4832f8",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "glasswood",
+      "title": "Glasswood",
+      "post_ids": [
+        "2120720293417431310"
+      ],
+      "source_url": "https://superlative-selkie-28ad54.netlify.app/Glasswood.html",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/glasswood/index.html",
+          "bytes": 37185,
+          "sha256": "d9d349101101b56c9291d7fb554c3bc0a46dc641207571385fedf6408e9135a5",
+          "source_url": "https://superlative-selkie-28ad54.netlify.app/glasswood"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/build/three.module.js",
+          "bytes": 1272972,
+          "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/controls/OrbitControls.js",
+          "bytes": 29868,
+          "sha256": "5a44a9e86a2a0fb11933eed69bc2cd33c76a496854c1aed6ed776efa87d7b064",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+          "bytes": 4651,
+          "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/EffectComposer.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+          "bytes": 2398,
+          "sha256": "13817fc7a87f662d29d2c5e00f44d3a4588c9afac4a372de0cacb0e44e368ffd",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/OutputPass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+          "bytes": 1915,
+          "sha256": "1c90c085312871c4bcdccfcf519499c6276dd503363fcf7cb7f703add45cf4a2",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/RenderPass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+          "bytes": 1576,
+          "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/ShaderPass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+          "bytes": 12406,
+          "sha256": "8f09315c0cec117a0ca2494d3e3586035b3c4323d6dcb037537cc51b04c3cdba",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/UnrealBloomPass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+          "bytes": 31906,
+          "sha256": "9be041e96308775d00e2695cc607645b9a9b64fd7c0e759dd8f7c00a8d92becb",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/shaders/CopyShader.js",
+          "bytes": 571,
+          "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/shaders/CopyShader.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+          "bytes": 2231,
+          "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/MaskPass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/Pass.js",
+          "bytes": 1706,
+          "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/Pass.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/shaders/OutputShader.js",
+          "bytes": 1393,
+          "sha256": "53a52e430c27bc36ceaab8ae90a2b4af7b02672d7ee4b29d6ba3c28e09c92c2a",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/shaders/OutputShader.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+          "bytes": 1192,
+          "sha256": "3d841cc594a0c1767d1b0185720b32761a0133c5f1b70b56658e28f2fb9b7900",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/shaders/LuminosityHighPassShader.js"
+        },
+        {
+          "path": "projects/web/glasswood/vendor/three/LICENSE",
+          "bytes": 1081,
+          "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/LICENSE"
+        }
+      ],
+      "resolved_url": "https://superlative-selkie-28ad54.netlify.app/glasswood",
+      "original_page_sha256": "9fe220ada0f632b969b1c15679c53ac053cedef081e18c848eda75f489833f9c",
+      "entrypoint": "projects/web/glasswood/index.html",
+      "note": "Published scene and recursively linked Three.js modules. Optional fonts removed. ES modules require a static HTTP server; runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/glasswood.zip",
+        "bytes": 296101,
+        "sha256": "b9b7181200f3ab31dbe545318c655f290f8704f6ba38651ec0c81f2b01f657f6",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "opus-in-tiles",
+      "title": "Opus 5.6, in tiles",
+      "post_ids": [
+        "2125189502700597647"
+      ],
+      "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/opus-in-tiles/index.html",
+          "bytes": 4921,
+          "sha256": "1e6e275cb1b74ee541485164918673b3c1f9ae060680db50049812dfe5c61fcb",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/"
+        },
+        {
+          "path": "projects/web/opus-in-tiles/style.css",
+          "bytes": 7601,
+          "sha256": "05db3e59bc0926a5a2f31c462507b0ee2b916cf9b3328ac89f30ccfedc2e5a03",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/style.css"
+        },
+        {
+          "path": "projects/web/opus-in-tiles/js/bed.js",
+          "bytes": 11387,
+          "sha256": "9a81368e9418c9826138fe15f60dacb478e031e8d010f44188d09dc05e146292",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/js/bed.js"
+        },
+        {
+          "path": "projects/web/opus-in-tiles/js/scenes.js",
+          "bytes": 31619,
+          "sha256": "f75e491ed0d0382c96b9dda75d9171645f96704d131cce9519bb3a335d3eaa9d",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/js/scenes.js"
+        },
+        {
+          "path": "projects/web/opus-in-tiles/js/wall.js",
+          "bytes": 16179,
+          "sha256": "2063e8e42e6494e3cd77a9a17392f801c24fc555e587976ea00b8421a924fa81",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/js/wall.js"
+        },
+        {
+          "path": "projects/web/opus-in-tiles/js/main.js",
+          "bytes": 6147,
+          "sha256": "fc354a92d5d9ff2384c3da0028ea673caf145c29cfe8c389bce90d8532e95b88",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/js/main.js"
+        }
+      ],
+      "original_page_sha256": "f949f55473d118bb415c85cdc46b67ef776576082c603b08aec1efb60260919e",
+      "entrypoint": "projects/web/opus-in-tiles/index.html",
+      "note": "As-published client HTML, CSS, and four JavaScript files. Optional hosted fonts omitted; no generator/server project claimed. Runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/opus-in-tiles.zip",
+        "bytes": 28099,
+        "sha256": "52f746dada08fdd94034e57fd5640633d3f2b7143f33012131a588309b16ceaf",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "trick-or-tear",
+      "title": "Trick or Tear",
+      "post_ids": [
+        "2116566493999792324"
+      ],
+      "source_url": "https://iamtechartist.com/trick-or-tear/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/trick-or-tear/index.html",
+          "bytes": 12631,
+          "sha256": "44a778c3be17c67b080a688961703a8ebe87157fc2e98b924ea642165fde5f9d",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/index-H80tkUGK.js",
+          "bytes": 926861,
+          "sha256": "4f972e5fb772ed1292c16c8684be5894e3e78cd1d68e47567fb46092700d51aa",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/index-H80tkUGK.js"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/index-D-F44Jce.css",
+          "bytes": 10778,
+          "sha256": "b2acb84ae2e1cb74358096ebc83b90ed191f12a88702ceb8400c8d9e3372c498",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/index-D-F44Jce.css"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/bagel-CB1T13M1.woff2",
+          "bytes": 24376,
+          "sha256": "115ac5b80f2bd487ab5d5af59dd374261b6e81d00eda8361dd70e671d5aa35e4",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/bagel-CB1T13M1.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/dmmono-DRMDZjhP.woff2",
+          "bytes": 14988,
+          "sha256": "9964608a849396bd00c4bfd7034afe03486469dcf20b4f6b8cbdfdd310369951",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/dmmono-DRMDZjhP.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/fraunces-CFFu7zhK.woff2",
+          "bytes": 121016,
+          "sha256": "7e744849028e2219e2aa1bc467dc4032980dc4487c9c3da3010081cd72d3b103",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/fraunces-CFFu7zhK.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/griffy-i6EZju_L.woff2",
+          "bytes": 70004,
+          "sha256": "f1f5e5e8b780fd222504f4df5b2aa565872625864f716252c86ff2eca17f58b0",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/griffy-i6EZju_L.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/inter-BwkfbSeq.woff2",
+          "bytes": 72920,
+          "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/inter-BwkfbSeq.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/assets/syne800-EehdNYzx.woff2",
+          "bytes": 13684,
+          "sha256": "1a340e84b78c7e1e7ed24306d682fdcd6dc8cc6cb52b158fbaf22c03f7f001c3",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/assets/syne800-EehdNYzx.woff2"
+        },
+        {
+          "path": "projects/web/trick-or-tear/favicon.ico",
+          "bytes": 3227,
+          "sha256": "81c62f71b416b01fe35a4065003279fdcd29e371c44eac065f1675eee594a9c4",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/favicon.ico"
+        },
+        {
+          "path": "projects/web/trick-or-tear/favicon.svg",
+          "bytes": 8738,
+          "sha256": "78932e70e1529756abbf1330ea50cf29fda5e1397b025740c5ddfd96d6334483",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/favicon.svg"
+        },
+        {
+          "path": "projects/web/trick-or-tear/apple-touch-icon.png",
+          "bytes": 10125,
+          "sha256": "e5a7936d2372663a7f30bca855d8226270016f6cc680d1fefe2b8b1dac0d2c27",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/apple-touch-icon.png"
+        },
+        {
+          "path": "projects/web/trick-or-tear/site.webmanifest",
+          "bytes": 634,
+          "sha256": "bb48f3707151a9e7f032130a3762e7f15e08109da183a1b8193316679fe90e35",
+          "source_url": "https://iamtechartist.com/Apps/trick-or-tear/site.webmanifest"
+        }
+      ],
+      "runtime_url": "https://iamtechartist.com/Apps/trick-or-tear/",
+      "original_page_sha256": "44a778c3be17c67b080a688961703a8ebe87157fc2e98b924ea642165fde5f9d",
+      "entrypoint": "projects/web/trick-or-tear/index.html",
+      "note": "The author's separate public demo frame, not the WordPress landing page. Saves published bundled client code, not unbundled source. Runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/trick-or-tear.zip",
+        "bytes": 598582,
+        "sha256": "6c2c8d04a8997b14fb606cda45292e7cc2b433d4f32e44b3d9f6a5dffdcaabea",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "the-last-boring-slide",
+      "title": "The Last Boring Slide",
+      "post_ids": [
+        "2125622238481371372",
+        "2125701190872915996"
+      ],
+      "source_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/the-last-boring-slide/index.html",
+          "bytes": 5077528,
+          "sha256": "fec7c9681935d2aa5ff7e68faf0d08704237313f24152cec47b87e11563c71a9",
+          "source_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
+        }
+      ],
+      "public_version_path": "/_f/1795622139-d6d1/",
+      "original_page_sha256": "fec7c9681935d2aa5ff7e68faf0d08704237313f24152cec47b87e11563c71a9",
+      "entrypoint": "projects/web/the-last-boring-slide/index.html",
+      "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+    },
+    {
+      "id": "we-taught-sand-to-talk",
+      "title": "We Taught Sand to Talk",
+      "post_ids": [
+        "2126678246100234372",
+        "2126678247375307243"
+      ],
+      "source_url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/we-taught-sand-to-talk/index.html",
+          "bytes": 198614,
+          "sha256": "c6b5075c72e0ff1554d16c38aeba41b4870c7606e1474d8abcb7814326477671",
+          "source_url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5"
+        },
+        {
+          "path": "projects/web/we-taught-sand-to-talk/vendor/three/build/three.min.js",
+          "bytes": 603445,
+          "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+          "source_url": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+        },
+        {
+          "path": "projects/web/we-taught-sand-to-talk/vendor/three/LICENSE",
+          "bytes": 1081,
+          "sha256": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.128.0/LICENSE"
+        }
+      ],
+      "public_version_path": "/_f/1795873138-05f2/",
+      "original_page_sha256": "b52b713674ed450c9c5db2a9239bb95983f18905dd28102635f862d680965393",
+      "entrypoint": "projects/web/we-taught-sand-to-talk/index.html",
+      "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/we-taught-sand-to-talk.zip",
+        "bytes": 212327,
+        "sha256": "c148cd28fc729e9bebb82e24139a195a39d06ade51ab5fe5e320b89bc8f6d303",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "one-prompt",
+      "title": "One Prompt",
+      "post_ids": [
+        "2126404452106285563"
+      ],
+      "source_url": "https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/one-prompt/index.html",
+          "bytes": 1503169,
+          "sha256": "d36f5dfba7ba392b9fe216bf0598a38472a13923c3fb288dae30654d718aced2",
+          "source_url": "https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB"
+        }
+      ],
+      "public_version_path": "/_f/1795808950-4fce/",
+      "original_page_sha256": "d36f5dfba7ba392b9fe216bf0598a38472a13923c3fb288dae30654d718aced2",
+      "entrypoint": "projects/web/one-prompt/index.html",
+      "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+    },
+    {
+      "id": "minecraft-clone",
+      "title": "Minecraft Clone",
+      "post_ids": [
+        "2125203763581370459",
+        "2125203950232363354"
+      ],
+      "source_url": "https://claude.ai/artifact/2ZVNzZYcZ1bUUC1AY8zS3J",
+      "status": "not_saved",
+      "files": [],
+      "note": "Author’s viewer shell was public HTTP 200, but its content request returned 401 without authentication. Actual source therefore unavailable on the public route checked."
+    },
+    {
+      "id": "flow-obsidian",
+      "title": "FLO.W Obsidian",
+      "post_ids": [
+        "2105227570862284961"
+      ],
+      "source_url": "https://21obsidian.com",
+      "status": "not_saved",
+      "files": [],
+      "note": "Creator’s product landing page, not a download of the Blender animation in the post. Post media remains separately archived when retrievable."
+    },
+    {
+      "id": "redraft-landing",
+      "title": "Redraft",
+      "post_ids": [
+        "2118469887941030027"
+      ],
+      "source_url": "https://getredraft.vercel.app",
+      "status": "not_saved",
+      "files": [],
+      "note": "Public product landing page, not the extension package. Check the separate GitHub source index for the code."
+    },
+    {
+      "id": "pcmag-windows-opinion",
+      "title": "Windows multi-display workaround",
+      "post_ids": [
+        "2109013686203408655"
+      ],
+      "source_url": "https://www.pcmag.com/opinions/microsoft-left-this-windows-bug-broken-for-10-years-i-fixed-it-in-an-afternoon",
+      "status": "not_saved",
+      "files": [],
+      "note": "Article reference, not a first-party project package."
+    },
+    {
+      "id": "pirate-ship-sunset",
+      "title": "Pirate Ship Sunset",
+      "post_ids": [
+        "2125249122685129131"
+      ],
+      "source_url": "https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/pirate-ship-sunset/index.html",
+          "bytes": 1212403,
+          "sha256": "acd3752ed8c6b520bc4284d56638e98f0333a04071f300a0d21bde79995bb5c6",
+          "source_url": "https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv"
+        },
+        {
+          "path": "projects/web/pirate-ship-sunset/poster.jpg",
+          "bytes": 337281,
+          "sha256": "bf6ec41a857fd35a9dc26876e0c2d514172541f42714b7f5761d77c398a35e6e",
+          "source_url": "https://5cfa4d63-0368-450e-9f33-d2ea80108721.frame.claudeusercontent.com/_f/1795529771-402e/poster.jpg"
+        }
+      ],
+      "public_version_path": "/_f/1795529771-402e/",
+      "original_page_sha256": "acd3752ed8c6b520bc4284d56638e98f0333a04071f300a0d21bde79995bb5c6",
+      "entrypoint": "projects/web/pirate-ship-sunset/index.html",
+      "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed.",
+      "evidence_url": "https://x.com/notjazii/status/2125334261024825855",
+      "bundle": {
+        "path": "projects/web/bundles/pirate-ship-sunset.zip",
+        "bytes": 729829,
+        "sha256": "8e69c155546000d2b71b55af4e58b04f691b88cb9b756264457f1c55a7227cee",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "i-make-boxes-move",
+      "title": "I Make Boxes Move",
+      "post_ids": [
+        "2125298800646602976"
+      ],
+      "source_url": "https://tests.jazii.dev/tests/opus-next-portfolio/index.html",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/i-make-boxes-move/index.html",
+          "bytes": 1629816,
+          "sha256": "1cac102bd8a1a48536856edcc80812342547bfe023a2c8ed5a80e1024002463a",
+          "source_url": "https://tests.jazii.dev/tests/opus-next-portfolio/index.html"
+        }
+      ],
+      "original_page_sha256": "82162a42e4073bb8d3d12e086e12ccb6ea199ad6fff6a9f06176c1942779b29e",
+      "entrypoint": "projects/web/i-make-boxes-move/index.html",
+      "note": "Published bundled demo from the author’s test catalogue, which links the Opus Next version under this title. Does not assert the comparison’s 5.5 variant was obtained. Removed analytics; runtime not executed.",
+      "evidence_url": "https://tests.jazii.dev/"
+    },
+    {
+      "id": "lantern-isle",
+      "title": "Lantern Isle",
+      "post_ids": [
+        "2116002264460705897"
+      ],
+      "source_url": "https://mdhasibul35.github.io/lantern-isle/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/lantern-isle/index.html",
+          "bytes": 86229,
+          "sha256": "d13614020c1614de8dfe99add00f1e526c4f24f0da3cbf29f1bf198f059dc1b6",
+          "source_url": "https://mdhasibul35.github.io/lantern-isle/"
+        },
+        {
+          "path": "projects/web/lantern-isle/vendor/three/build/three.module.js",
+          "bytes": 1272972,
+          "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        },
+        {
+          "path": "projects/web/lantern-isle/vendor/three/LICENSE",
+          "bytes": 1081,
+          "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+          "source_url": "https://cdn.jsdelivr.net/npm/three@0.160.0/LICENSE"
+        }
+      ],
+      "original_page_sha256": "016a8eb432c05c944626e9c06867078ae1fd7043932ba05c4d18ad8407de0afe",
+      "entrypoint": "projects/web/lantern-isle/index.html",
+      "note": "The author’s deployed HTML and pinned Three.js asset. Upstream source is also archived separately. ES modules require static HTTP serving; runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/lantern-isle.zip",
+        "bytes": 288088,
+        "sha256": "fdb3398f3355f88553b8d147012979e84da20a0c249b35adf4efba410accc868",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "random-eyes",
+      "title": "Random-eyes",
+      "post_ids": [
+        "2114728309661851962"
+      ],
+      "source_url": "https://random-eyes.vercel.app/",
+      "status": "saved",
+      "files": [
+        {
+          "path": "projects/web/random-eyes/index.html",
+          "bytes": 2496,
+          "sha256": "5012249aeffd33832a19aa42cd249a87f9e8c8a4593f1c96f7ad2e66552f40c9",
+          "source_url": "https://random-eyes.vercel.app/"
+        },
+        {
+          "path": "projects/web/random-eyes/apple-touch-icon.png",
+          "bytes": 68148,
+          "sha256": "18012a4129e5d473e01449d3f0bf9420135f979ab0be306daae80e259a7e515e",
+          "source_url": "https://random-eyes.vercel.app/apple-touch-icon.png"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/index-BBlOdKb3.js",
+          "bytes": 1158450,
+          "sha256": "a3f3d458c24ffbef9f029e0e789999996930dfbd69715d27b74fed38b412a122",
+          "source_url": "https://random-eyes.vercel.app/assets/index-BBlOdKb3.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/index-WvMhlMbe.css",
+          "bytes": 22350,
+          "sha256": "4a27077dd7f5597f8722da1df5ed41d510a41de0a2c0320391438983c216db6f",
+          "source_url": "https://random-eyes.vercel.app/assets/index-WvMhlMbe.css"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/paramSchema-DdcvVU5c.js",
+          "bytes": 37193,
+          "sha256": "3873fd0375c4951556543abe790494c3bfdec6bcade2e4b845adfcd1c0ac5375",
+          "source_url": "https://random-eyes.vercel.app/assets/paramSchema-DdcvVU5c.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/populationPriors-B-WTmNax.js",
+          "bytes": 46279,
+          "sha256": "272122653ab3953083d9c033f87c92dca3fb4e8666188388ceda70e06a566735",
+          "source_url": "https://random-eyes.vercel.app/assets/populationPriors-B-WTmNax.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/preload-helper-BLdHbfdN.js",
+          "bytes": 1519,
+          "sha256": "8aec9ff75ffa86a03d51268b63126abadb3754aa5a6b6c5bb16e4e2446a63dee",
+          "source_url": "https://random-eyes.vercel.app/assets/preload-helper-BLdHbfdN.js"
+        },
+        {
+          "path": "projects/web/random-eyes/favicon.ico",
+          "bytes": 9250,
+          "sha256": "81a86d6e91d2293590a6f89856f4bbaf3b6dcffaf45b10167d1a392676ca7a64",
+          "source_url": "https://random-eyes.vercel.app/favicon.ico"
+        },
+        {
+          "path": "projects/web/random-eyes/icon-192.png",
+          "bytes": 68016,
+          "sha256": "96f0292199a420bb9c4e20c8fd87986c6902b240dbe5c416b30b24bbbf2230c7",
+          "source_url": "https://random-eyes.vercel.app/icon-192.png"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/GSDevTools-CMlQ70Fa.js",
+          "bytes": 60625,
+          "sha256": "54baf6effc943138cb0085bc5808aa45d849dcf5366ee90a4aa7121ff453a7ef",
+          "source_url": "https://random-eyes.vercel.app/assets/GSDevTools-CMlQ70Fa.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/devTools-Cbrltugo.js",
+          "bytes": 7152,
+          "sha256": "aabd6a6da900816f4498a7d7c240ce63a1ad6e4b5428850d2788ed4f3a8347a9",
+          "source_url": "https://random-eyes.vercel.app/assets/devTools-Cbrltugo.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/pngMetadata-CfYo9b5v.js",
+          "bytes": 643,
+          "sha256": "a39f3234be1a84a63bb306f37a303f4bd2674076f942ad16c06f7dc5d04fb73b",
+          "source_url": "https://random-eyes.vercel.app/assets/pngMetadata-CfYo9b5v.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/presets-Mw9HXhNr.js",
+          "bytes": 48,
+          "sha256": "8cf5235167ca10ef380630da38bd37b5f5203ee3e82e10a6131f1914ca545aaa",
+          "source_url": "https://random-eyes.vercel.app/assets/presets-Mw9HXhNr.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/meshTree-CYDtzc0f.js",
+          "bytes": 1268,
+          "sha256": "ebfb9b5cfff169a8ae36ca3662c71f0a7a455c1e07dc56d56061273617c6d383",
+          "source_url": "https://random-eyes.vercel.app/assets/meshTree-CYDtzc0f.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/panel-DE4Nr-hR.js",
+          "bytes": 3468,
+          "sha256": "d1e302b94f0d0bda0a6e5a8e90006d64c2d7395a9299ccca6d5f395dfefba530",
+          "source_url": "https://random-eyes.vercel.app/assets/panel-DE4Nr-hR.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/presets-CHnL423p.js",
+          "bytes": 4877,
+          "sha256": "46522365635fe967e5a5211be05e7267e699bad8ae515f38662e33e6af9e6aed",
+          "source_url": "https://random-eyes.vercel.app/assets/presets-CHnL423p.js"
+        },
+        {
+          "path": "projects/web/random-eyes/assets/tweakpane-B9yL4GGH.js",
+          "bytes": 148242,
+          "sha256": "dc4452cfde401d130cf32465f3b729babe33ba76d35fc3832e09be3e19d02e4a",
+          "source_url": "https://random-eyes.vercel.app/assets/tweakpane-B9yL4GGH.js"
+        }
+      ],
+      "original_page_sha256": "e54662c53dbdeb30ee0e49fcd76c31d39498c88cc586511a9c7bea318bbcaa65",
+      "entrypoint": "projects/web/random-eyes/index.html",
+      "note": "Archived the original public visual configurator HTML and the referenced Vite files, including its documented client population/parameter files. Runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/random-eyes.zip",
+        "bytes": 572133,
+        "sha256": "95658b57fad363848c093b67c044ea9cd07f8c29aa9bd2473dbb3269ee12251e",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "butterfly-meadow",
+      "title": "Butterfly Meadow",
+      "post_ids": [
+        "2114717745443127698"
+      ],
+      "source_url": "https://www.bubbbly.com/butterfly-meadow",
+      "status": "partial",
+      "files": [
+        {
+          "path": "projects/web/butterfly-meadow/index.html",
+          "bytes": 12974,
+          "sha256": "0ab8573f0c997d38aa9e58d0fab0fcbd428c5fe187fded7fcd51f4c18521a257",
+          "source_url": "https://www.bubbbly.com/butterfly-meadow"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_buildManifest.js",
+          "bytes": 5784,
+          "sha256": "a7429a7ae6f0a13e6d45e96dcfc56d214dc821ade1868bd3e5331d946b93ef74",
+          "source_url": "https://www.bubbbly.com/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_buildManifest.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_ssgManifest.js",
+          "bytes": 169,
+          "sha256": "74d2f2897285afede250102d8c80cf7b9bc969a45b8ce04323acbe6870f78c81",
+          "source_url": "https://www.bubbbly.com/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_ssgManifest.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/3869-e2a0f2be42f10a31.js",
+          "bytes": 17549,
+          "sha256": "d9cfe18c36c9d7c596e04f2bcf546c19b3ea88378f6dc0f46405d9207b387685",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/3869-e2a0f2be42f10a31.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/8fe9ca81-38bbccc8c60f0cb0.js",
+          "bytes": 263439,
+          "sha256": "eda2ee82b336edf1e049036c33ecb8831d23ae81bd2b6249cdc9f74b6837cdaf",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/8fe9ca81-38bbccc8c60f0cb0.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/dafad590-e58b8486b7905780.js",
+          "bytes": 348181,
+          "sha256": "c725661009d6113c3e625d7991b1c16835def614561748809f26d3c16bdd0b8d",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/dafad590-e58b8486b7905780.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/framework-e46c28bb576a7e1f.js",
+          "bytes": 182710,
+          "sha256": "671dc0a774bd3e7e2c5292c09c51318bc7d734a9a137115b47b3732f6df8eb51",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/framework-e46c28bb576a7e1f.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/main-f3f94ff53e000b1b.js",
+          "bytes": 128261,
+          "sha256": "5eeb55f31c32b3b1965704d6931fda0bdc7284471e71fbc395c448d70056f0c9",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/main-f3f94ff53e000b1b.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/pages/_app-dc7ffb1340830197.js",
+          "bytes": 430,
+          "sha256": "bfdbba7af0d8dcd95f01e02fd1f59fa3073a37e00de9469a12f8496da3509e74",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/pages/_app-dc7ffb1340830197.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/pages/butterfly-meadow-a83feaf813c76236.js",
+          "bytes": 81312,
+          "sha256": "4676f91651742b1f5f58ebd15e69fab51c6eb41116cd9d36d28afd8f3b284849",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/pages/butterfly-meadow-a83feaf813c76236.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "bytes": 112594,
+          "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/polyfills-42372ed130431b0a.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/chunks/webpack-0b26e37055082569.js",
+          "bytes": 3909,
+          "sha256": "780a7ffa23148cbddbc9ffeb996ada17725a7018a4230be1883c5385b484608d",
+          "source_url": "https://www.bubbbly.com/_next/static/chunks/webpack-0b26e37055082569.js"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/_next/static/css/4144ecfad0b338b1.css",
+          "bytes": 66914,
+          "sha256": "e424e8d0220bbb965aeeaf2a78d6f0c3b88d4380b561ed9a718f5aef343213c1",
+          "source_url": "https://www.bubbbly.com/_next/static/css/4144ecfad0b338b1.css"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/android-icon-192x192.png",
+          "bytes": 4250,
+          "sha256": "1382abfd1d51cb29f1cb9a6e272ed4b7257e9dc9026f50e538898f42c5fed83c",
+          "source_url": "https://www.bubbbly.com/android-icon-192x192.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/apple-icon-152x152.png",
+          "bytes": 3160,
+          "sha256": "3c942d15ea1012bc3640167cd769984ca4e818102a06eee5716c80cc9923cdd2",
+          "source_url": "https://www.bubbbly.com/apple-icon-152x152.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/apple-icon-180x180.png",
+          "bytes": 3966,
+          "sha256": "ae872683663071cc3118d522f0718e764fac0302b83d1840f730462dd3df9b16",
+          "source_url": "https://www.bubbbly.com/apple-icon-180x180.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/favicon-16x16.png",
+          "bytes": 302,
+          "sha256": "e1a4c932e1a9e08024dcbd689362fd2f1c3d39b76bc2805673b8dd419e6ad591",
+          "source_url": "https://www.bubbbly.com/favicon-16x16.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/favicon-32x32.png",
+          "bytes": 550,
+          "sha256": "badf47108759b498d7e2c283e78fad13e10a8294e0cc39802fc89a8a3b39c290",
+          "source_url": "https://www.bubbbly.com/favicon-32x32.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/favicon-96x96.png",
+          "bytes": 1686,
+          "sha256": "3036a2c44d277dc1c6f6ed42907ffa11ed48836fa3d74c89d96fdfd2d2260518",
+          "source_url": "https://www.bubbbly.com/favicon-96x96.png"
+        },
+        {
+          "path": "projects/web/butterfly-meadow/manifest.json",
+          "bytes": 274,
+          "sha256": "b9a898a5bd652dc411f144df5d02c4005c8926164062300b62d357e2eb888dfc",
+          "source_url": "https://www.bubbbly.com/manifest.json"
+        }
+      ],
+      "original_page_sha256": "fdd6849d4c383c56f50e66bf39de0289cd818e571e4b9a528198237109c27667",
+      "entrypoint": "projects/web/butterfly-meadow/index.html",
+      "note": "Archived public Next.js route response and directly referenced client bundles. Dynamic routes, Next image optimization and hosting runtime were not mirrored or tested.",
+      "bundle": {
+        "path": "projects/web/bundles/butterfly-meadow.zip",
+        "bytes": 359141,
+        "sha256": "be92db6fc6a5f4faf52156ef796d2cc1558e4231c29c211fab0411ab39214cf7",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "jotseed",
+      "title": "Jotseed",
+      "post_ids": [
+        "2106296299129823630"
+      ],
+      "source_url": "https://jotseed.com/",
+      "status": "partial",
+      "files": [
+        {
+          "path": "projects/web/jotseed/index.html",
+          "bytes": 5088,
+          "sha256": "e3749fce984af8d4712910c54b4840ab175795deee0f09af17397d1dc438cd2c",
+          "source_url": "https://jotseed.com/"
+        },
+        {
+          "path": "projects/web/jotseed/apple-touch-icon.png",
+          "bytes": 2838,
+          "sha256": "9d7103cff12296f759730f15a816e2e3a94b842219a8c8b003033f9a43952cd0",
+          "source_url": "https://jotseed.com/apple-touch-icon.png"
+        },
+        {
+          "path": "projects/web/jotseed/assets/index-DkYVn7w3.js",
+          "bytes": 452942,
+          "sha256": "4b5da0425b3ffd5478489ad6c6408af06659cb760f6c3adf80aea1d9c8ee13a6",
+          "source_url": "https://jotseed.com/assets/index-DkYVn7w3.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/index-DmeFycyP.css",
+          "bytes": 153404,
+          "sha256": "45d269c511808a137e96c405bb5a4be6f184f44dfc9bf42bdb7032ee400fb9a0",
+          "source_url": "https://jotseed.com/assets/index-DmeFycyP.css"
+        },
+        {
+          "path": "projects/web/jotseed/favicon.ico",
+          "bytes": 3395,
+          "sha256": "abe5f22472751dc3a4904925bef4d5e1ab600cfc74b6387563d87cd932e911eb",
+          "source_url": "https://jotseed.com/favicon.ico"
+        },
+        {
+          "path": "projects/web/jotseed/favicon.svg",
+          "bytes": 2432,
+          "sha256": "60f9dbb1a1e9dd2cf38eda93fb4dc7fbbaf80180bf20ea5a362f4dbe41897a59",
+          "source_url": "https://jotseed.com/favicon.svg"
+        },
+        {
+          "path": "projects/web/jotseed/manifest.json",
+          "bytes": 682,
+          "sha256": "cba47c24e37022ca0bc521bdae1bd4f9f04274e106268b12c8079de80155f8e0",
+          "source_url": "https://jotseed.com/manifest.json"
+        },
+        {
+          "path": "projects/web/jotseed/assets/AppShell-mq0gvgF4.js",
+          "bytes": 226,
+          "sha256": "e6f00d43a92e934122af8aef600e738a8b41e5455679f93519b2a145fe16cc51",
+          "source_url": "https://jotseed.com/assets/AppShell-mq0gvgF4.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/Index-DGnRP1FC.js",
+          "bytes": 190128,
+          "sha256": "b8ce0e28cdfcdf1f739be61e177553358f43018661c93bb0ed53dd5388b9ab9d",
+          "source_url": "https://jotseed.com/assets/Index-DGnRP1FC.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/NotFound-D4tMGodN.js",
+          "bytes": 618,
+          "sha256": "e76cc4564ceec75b3e0eac7fc02c4fcfbda4c74af3cdacb25b4b8a624d489ad9",
+          "source_url": "https://jotseed.com/assets/NotFound-D4tMGodN.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/Privacy-Czp21PA9.js",
+          "bytes": 6283,
+          "sha256": "b002c552de4d75c939f80ffa03548a03c5f66d3e3f05ec9105d8d1c0ceb7445a",
+          "source_url": "https://jotseed.com/assets/Privacy-Czp21PA9.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/Settings-DpI1PAaD.js",
+          "bytes": 31601,
+          "sha256": "bf8ec62f9cf515401138dddf95b360c7da6014ab736c809268be76cfc6b15650",
+          "source_url": "https://jotseed.com/assets/Settings-DpI1PAaD.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/Terms-Qgwo7ydH.js",
+          "bytes": 1766,
+          "sha256": "66101e4d2b75cf0edeeb6728e085d294f388f1ac7b74789cc8cfcd8e0d29a32e",
+          "source_url": "https://jotseed.com/assets/Terms-Qgwo7ydH.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/WysiwygEditor-BHKC91-X.js",
+          "bytes": 577449,
+          "sha256": "aecbb93ca490eabf19a87b234ae233df9412a5f33389541b0f642f3622faf46c",
+          "source_url": "https://jotseed.com/assets/WysiwygEditor-BHKC91-X.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/motionFeatures-B7L_15wq.js",
+          "bytes": 133,
+          "sha256": "699c1088b9d863efc5b26fe29cfda154270888e04f9ab250397506b30c7f7a8f",
+          "source_url": "https://jotseed.com/assets/motionFeatures-B7L_15wq.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/DictationSetupDialog-DoT4AZG4.js",
+          "bytes": 66243,
+          "sha256": "40fe49a23606389bcca71a1bcbc4e319d6e75a77aefa9a7e14fa7bf4ddfb5664",
+          "source_url": "https://jotseed.com/assets/DictationSetupDialog-DoT4AZG4.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/LegalPage-CS8Ap5Ty.js",
+          "bytes": 886,
+          "sha256": "30fa5bfab1e51ccdd8282f90ef7afd22e073d29805baf3944f28e53a89b11349",
+          "source_url": "https://jotseed.com/assets/LegalPage-CS8Ap5Ty.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/MarkdownPreview-HzsADGAD.js",
+          "bytes": 7723,
+          "sha256": "3feffa9cfbc4ca356382cd7a5511e0b25d887a48460126ab678ed459e93ce1ba",
+          "source_url": "https://jotseed.com/assets/MarkdownPreview-HzsADGAD.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/OnboardingLayer-pQ41ssHN.js",
+          "bytes": 44372,
+          "sha256": "b4793bad14038201a5897e31e518fd1add58bbbc2bf8a7e0e1e66a5f026b1f48",
+          "source_url": "https://jotseed.com/assets/OnboardingLayer-pQ41ssHN.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/ReviewDeck-DIANaXOM.js",
+          "bytes": 11662,
+          "sha256": "1b2a497c7c4b6253ad47ea1e47c4c5dbc7ecf1d8154deb985ac4dfc3ff82e150",
+          "source_url": "https://jotseed.com/assets/ReviewDeck-DIANaXOM.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/TourThumb-CEtf2cBp.js",
+          "bytes": 781,
+          "sha256": "82d0c5d2ac569b17e971fc9cbd575d4f7842c86b0ae6f3771887d27d6457e944",
+          "source_url": "https://jotseed.com/assets/TourThumb-CEtf2cBp.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/arrow-left-1-RInApd.js",
+          "bytes": 333,
+          "sha256": "9784f36a2e21b38316f896f7c76f0bd97f626c595398477bd5001cc6cf9a777b",
+          "source_url": "https://jotseed.com/assets/arrow-left-1-RInApd.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/dictationTarget-DlyGadbR.js",
+          "bytes": 7253,
+          "sha256": "cfdb93c55cb6ef9ae1e26c8391006a8a1fb8113171e2c6bd0a89e19581169b02",
+          "source_url": "https://jotseed.com/assets/dictationTarget-DlyGadbR.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/features-animation-iipr8CXW.js",
+          "bytes": 16340,
+          "sha256": "ee23ead9e0464323e684ed40b4e61b327196c8f98010661a6041969a22adb445",
+          "source_url": "https://jotseed.com/assets/features-animation-iipr8CXW.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/index-3oDUaA30.js",
+          "bytes": 110955,
+          "sha256": "02ac57840e3c0ace59602bb4ba474c5fcac89fedd11842092caed4eee730f201",
+          "source_url": "https://jotseed.com/assets/index-3oDUaA30.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/measure-CLFjuh7P.js",
+          "bytes": 15772,
+          "sha256": "6383e66ff4504ef02877b1669e152702b1c6a715011ff4e0ed86f7ab42d4a657",
+          "source_url": "https://jotseed.com/assets/measure-CLFjuh7P.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/noteTemplates-NyhAEjyC.js",
+          "bytes": 1837,
+          "sha256": "0eeab0fccd519607a1c92488e741ba2a5af96a35b4d6d22694aed0c8afa09277",
+          "source_url": "https://jotseed.com/assets/noteTemplates-NyhAEjyC.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/printNote-DH8wR43G.js",
+          "bytes": 1667,
+          "sha256": "0f988572fd279e046b6483e85b5e97822e0c62c45e76eb6863053f626b26e863",
+          "source_url": "https://jotseed.com/assets/printNote-DH8wR43G.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/switch-BWVy0C9t.js",
+          "bytes": 3816,
+          "sha256": "82aed7282b0498118c5e42c2f32d6d44676534ad977c24c3c0507212a28967ff",
+          "source_url": "https://jotseed.com/assets/switch-BWVy0C9t.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/useNoteManager-kEttg33e.js",
+          "bytes": 34995,
+          "sha256": "dce71638d4d5cecc656095c6f5e4adf14fe97c0e8ca22961f87e7608ad9504c0",
+          "source_url": "https://jotseed.com/assets/useNoteManager-kEttg33e.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/voiceCommands-mkqeaCsY.js",
+          "bytes": 4374,
+          "sha256": "f66ae8fafe9f3bae2e028f7aee447b3b5535f27b2d4a2e245551a431adf51419",
+          "source_url": "https://jotseed.com/assets/voiceCommands-mkqeaCsY.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/copy-Cwqq259J.js",
+          "bytes": 2190,
+          "sha256": "147d375de7fb453e1b283fde5cdfb3f7c5fda96248e336454c2787149087ed5e",
+          "source_url": "https://jotseed.com/assets/copy-Cwqq259J.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/index-Cd5qq6hp.js",
+          "bytes": 45657,
+          "sha256": "e99ba8bb4abed1bd0cde7c9e03565c64ec5fd3ed6ff863493950cb23a7733b82",
+          "source_url": "https://jotseed.com/assets/index-Cd5qq6hp.js"
+        },
+        {
+          "path": "projects/web/jotseed/assets/motionFeatures-BWg9bH-p.js",
+          "bytes": 46022,
+          "sha256": "47e784898ce0b0cea5a6cafe14b1214dcb607d134fc836e1df6514de4fc59609",
+          "source_url": "https://jotseed.com/assets/motionFeatures-BWg9bH-p.js"
+        }
+      ],
+      "original_page_sha256": "58e03fe444964ca8db278677aab39c5f7ea53a3c70d323d869f26daf410ee559",
+      "entrypoint": "projects/web/jotseed/index.html",
+      "note": "Archived frontend shell and public linked client bundles where available. Backend, account data and service behavior are not mirrored. Runtime not executed.",
+      "bundle": {
+        "path": "projects/web/bundles/jotseed.zip",
+        "bytes": 597020,
+        "sha256": "39741053980a79c6395acf0f2c00f72b0081d8cb27dfea661299c79f29c4e20b",
+        "entrypoint": "index.html"
+      }
+    },
+    {
+      "id": "voxel-pagoda",
+      "title": "Voxel Pagoda",
+      "post_ids": [
+        "2125203763581370459"
+      ],
+      "source_url": "https://claude.ai/artifact/UnX468CB6rKmKQC8sZR4u4",
+      "status": "not_saved",
+      "files": [],
+      "note": "Author reply linked this related case; the anonymous Artifact content manifest returned HTTP 401."
+    },
+    {
+      "id": "pelican-scene",
+      "title": "Pelican scene",
+      "post_ids": [
+        "2125203763581370459"
+      ],
+      "source_url": "https://claude.ai/artifact/EMPNXWd9MEsFPCMH7zAehM",
+      "status": "not_saved",
+      "files": [],
+      "note": "Author reply linked this related case; the anonymous Artifact content manifest returned HTTP 401."
+    },
+    {
+      "id": "pele-art-diagrams",
+      "title": "Pele art diagrams",
+      "post_ids": [
+        "2114055708937421113"
+      ],
+      "source_url": "https://pele-art-diagrams.vercel.app/",
+      "status": "not_saved",
+      "files": [],
+      "note": "Anonymous production site did not deliver a verifiable project page: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "notes": [
+    "Artifacts here are archived originals or minimally adapted read-only public snapshots. Client code was collected, not executed.",
+    "To preview an app with ES modules after inspecting it, serve that app folder via a local-only static server.",
+    "Bundled third-party libraries are recorded in each file provenance. Original projects keep their original authorship and licensing terms."
+  ]
+}

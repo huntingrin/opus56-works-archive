@@ -1,0 +1,92 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Jotseed · Seed your thoughts</title>
+
+    <!-- PWA + SEO Meta Tags -->
+    <meta name="description" content="Writing is how a thought becomes clear. Jot it down, read it back tonight, and let the good ones grow into what you do next. Free, and your words stay on your device." />
+    <meta name="theme-color" content="#141416" />
+    <!-- Paint the saved theme before anything loads, so dark users never see a white flash (see src/lib/theme.ts). -->
+    <script>
+      (function () {
+        try {
+          var root = document.documentElement;
+          var cache = JSON.parse(localStorage.getItem('zerofuss-theme-cache') || 'null');
+          var prefs = JSON.parse(localStorage.getItem('zerofuss-theme') || 'null');
+          var mode = (cache && cache.mode) || (prefs && prefs.mode) || localStorage.getItem('editpad-theme') || 'dark';
+          // Dark is the default: a "system" saved before that was the case counts as dark, once (see loadThemePrefs).
+          if (mode === 'system' && !localStorage.getItem('jotseed-dark-default')) mode = 'dark';
+          var dark = mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (cache) {
+            var tokens = dark ? cache.dark : cache.light;
+            for (var k in tokens) root.style.setProperty(k, tokens[k]);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.content = dark ? cache.darkPage : cache.lightPage;
+          }
+          if (dark) root.classList.add('dark', 'theme-dark');
+          root.style.colorScheme = dark ? 'dark' : 'light';
+          // The home and sign-in pages are always dark: paint them so from the first frame (they remove the class when
+          // you leave). The app is for signed-in people, so anyone else heading for it is about to see the sign-in
+          // page: with nobody remembered, and nobody on their way back from Google, paint that dark too (the same two
+          // keys as src/lib/auth.ts).
+          var path = location.pathname;
+          var night = path === '/' || path === '/login';
+          if (!night && /^\/(app|settings|auth|account)$/.test(path)) {
+            night = !localStorage.getItem('jotseed-user') && !(Date.now() - (+localStorage.getItem('jotseed-signing-in') || 0) < 9e5);
+          }
+          if (night) {
+            root.classList.add('zf-home');
+            root.style.colorScheme = 'dark';
+            var homeMeta = document.querySelector('meta[name="theme-color"]');
+            if (homeMeta) homeMeta.content = '#141416';
+          }
+        } catch (e) { /* storage blocked: CSS defaults */ }
+      })();
+    </script>
+
+    <style>html.zf-home, html.zf-home body { background: #141416; color: #EDEDF0; }</style>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Jotseed · Seed your thoughts" />
+    <meta property="og:description" content="Jot it down, read it back tonight, and let the good ones grow into what you do next. Free, and private by design." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jotseed.com/" />
+    <meta property="og:site_name" content="Jotseed" />
+    <meta property="og:image" content="https://jotseed.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jotseed: Seed your thoughts." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jotseed · Seed your thoughts" />
+    <meta name="twitter:description" content="Jot it down, read it back tonight, and let the good ones grow into what you do next. Free, and private by design." />
+    <meta name="twitter:image" content="https://jotseed.com/og.png" />
+
+    <!-- JSON-LD: Organization + WebSite -->
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[
+        {"@type":"Organization","name":"Jotseed","url":"https://jotseed.com/"},
+        {"@type":"WebSite","name":"Jotseed","url":"https://jotseed.com/"}
+      ]}
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Jotseed" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Manifest -->
+    <link rel="manifest" href="./manifest.json" />
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-DkYVn7w3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DmeFycyP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
