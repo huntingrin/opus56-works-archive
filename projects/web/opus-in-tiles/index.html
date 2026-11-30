@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opus 5.6, in tiles</title>
+<meta name="description" content="A fan-made mosaic of Opus 5.6 and Anthropic. One wall of tiles, laid again for every picture.">
+<meta name="theme-color" content="#0d1440">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="wall" aria-hidden="true"></canvas>
+
+<nav class="tiles" aria-label="Pictures">
+  <a href="#opus" aria-label="Opus 5.6"></a>
+  <a href="#effort" aria-label="Effort"></a>
+  <a href="#anthropic" aria-label="Anthropic"></a>
+  <a href="#bridge" aria-label="Golden Gate"></a>
+  <a href="#price" aria-label="Price"></a>
+  <a href="#end" aria-label="About this site"></a>
+</nav>
+
+<main>
+  <section id="opus">
+    <div class="panel panel--wide">
+      <h1 class="sr">Opus 5.6 and Anthropic</h1>
+      <p>Tessera is Latin for tile, and for token. An Opus is made of them.</p>
+      <form id="lay" autocomplete="off">
+        <label for="word">Lay a word of your own</label>
+        <input id="word" type="text" maxlength="22" spellcheck="false" enterkeyhint="done" placeholder="Opus 5.6">
+      </form>
+      <p class="foot"><a href="#effort">See it think</a> <span>Fan site, not made by Anthropic.</span></p>
+    </div>
+  </section>
+
+  <section id="effort">
+    <div class="panel panel--left">
+      <h2>It thinks before it answers</h2>
+      <p>Effort sets how far. Low takes the short path. Max takes the long one.</p>
+      <fieldset id="levels">
+        <legend class="sr">Effort level</legend>
+        <label><input type="radio" name="effort" value="3"><span>low</span></label>
+        <label><input type="radio" name="effort" value="5" checked><span>medium</span></label>
+        <label><input type="radio" name="effort" value="7"><span>high</span></label>
+        <label><input type="radio" name="effort" value="9"><span>xhigh</span></label>
+        <label><input type="radio" name="effort" value="11"><span>max</span></label>
+      </fieldset>
+      <p class="note">These are the levels Opus 5.5 takes.</p>
+    </div>
+  </section>
+
+  <section id="anthropic">
+    <div class="panel panel--wide">
+      <h2>The name means human</h2>
+      <p>Anthropic comes from the Greek <i lang="grc-Latn">anthropos</i>. The company began in 2021 as a public benefit corporation and publishes the constitution it trains Claude on.</p>
+    </div>
+  </section>
+
+  <section id="bridge">
+    <div class="panel panel--low">
+      <h2>One idea, turned all the way up</h2>
+      <p>In 2024 Anthropic found the part of Claude that stood for the Golden Gate Bridge and turned it up. Claude started saying it was the bridge.</p>
+      <label class="dial" for="feature"><span>Golden Gate feature</span>
+        <input id="feature" type="range" min="0" max="100" value="0"></label>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="panel panel--topright">
+      <h2>One tile is one dollar</h2>
+      <p id="pricenote">The price of a million output tokens. Nothing is laid for 5.6.</p>
+      <p class="note">API list prices, 3 November 2026.</p>
+    </div>
+    <ol class="cols" id="cols" aria-label="Output price per million tokens, by model"></ol>
+  </section>
+
+  <section id="end">
+    <div class="panel panel--centre">
+      <h2>The next tile is still in the hand</h2>
+      <p>This is a fan-made portrait. It claims nothing about what Opus 5.6 is or when it comes.</p>
+      <p class="foot"><a href="https://www.anthropic.com" rel="noopener">Visit Anthropic</a> <a href="#opus">Back to the top</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="js/bed.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/wall.js"></script>
+<script src="js/main.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6279dc20f03919c',t:'MTc5NjAxODI2Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6279dc20f03919c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
