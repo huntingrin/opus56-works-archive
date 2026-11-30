@@ -1,0 +1,22 @@
+{
+  "name": "PERIAPSIS",
+  "short_name": "PERIAPSIS",
+  "description": "惑星の重力を借りて、探査機をビーコンへ。スイングバイ、ブラックホール、ワームホールをめぐる全12ステージの軌道パズル。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b2a30",
+  "theme_color": "#0b2a30",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

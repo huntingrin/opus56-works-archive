@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30T06:00:20.464079+00:00",
+  "archives": [
+    {
+      "github_repo": "0xCodez/redraft",
+      "source_url": "https://github.com/0xCodez/redraft",
+      "author": "0xCodez",
+      "relation": "author_project",
+      "post_ids": [
+        "2118469887941030027"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/0xCodez/redraft",
+          "post_id": "2118469887941030027",
+          "evidence": "author_post_project_name_verified_against_repo"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "Redesign any website live. A swarm of Claude agents rebuilds the page in front of you.",
+      "commit": "26ec731a4c78deff5609b86e3797045ebfe99e94",
+      "commit_date": "2026-11-05T20:49:04Z",
+      "commit_url": "https://github.com/0xCodez/redraft/commit/26ec731a4c78deff5609b86e3797045ebfe99e94",
+      "archive_endpoint": "https://codeload.github.com/0xCodez/redraft/zip/26ec731a4c78deff5609b86e3797045ebfe99e94",
+      "status": "archived",
+      "archive_file": "projects/github/0xCodez--redraft--26ec731a4c78.zip",
+      "bytes": 366744,
+      "sha256": "90d091d5061c01e7b19e8049595890f351e55713033ca004421f9a28d06a6883",
+      "file_count": 54,
+      "license_paths": [
+        "redraft-26ec731a4c78deff5609b86e3797045ebfe99e94/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": [],
+      "extra_files": [
+        {
+          "kind": "official_release",
+          "name": "redraft.zip",
+          "tag": "v0.1.0",
+          "source_url": "https://github.com/0xCodez/redraft/releases/download/v0.1.0/redraft.zip",
+          "release_url": "https://github.com/0xCodez/redraft/releases/tag/v0.1.0",
+          "archive_file": "projects/github/0xCodez--redraft--v0.1.0--release.zip",
+          "bytes": 232348,
+          "sha256": "8ead96fafd9c4301d3500b8195cb59bbca42912bbb00f0874913975a15da27b4"
+        }
+      ]
+    },
+    {
+      "github_repo": "anstapnever/blackout",
+      "source_url": "https://github.com/anstapnever/blackout",
+      "author": "anstapnever",
+      "relation": "author_project",
+      "post_ids": [
+        "2126408347759128770"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/anstapnever/blackout",
+          "post_id": "2126408347759128770",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "A 79-second anime short made entirely from code with three.js, by Claude Fable 5.2",
+      "commit": "fb5b47ea39147b4d42d42c519a08efb6344b19a1",
+      "commit_date": "2026-11-09T20:27:01Z",
+      "commit_url": "https://github.com/anstapnever/blackout/commit/fb5b47ea39147b4d42d42c519a08efb6344b19a1",
+      "archive_endpoint": "https://codeload.github.com/anstapnever/blackout/zip/fb5b47ea39147b4d42d42c519a08efb6344b19a1",
+      "status": "archived",
+      "archive_file": "projects/github/anstapnever--blackout--fb5b47ea3914.zip",
+      "bytes": 91344425,
+      "sha256": "0ab60b9e1fd69c219ce7a0c53b36bd2b5eabea65000e885fa42356e8d4ca1b7c",
+      "file_count": 112,
+      "license_paths": [
+        "blackout-fb5b47ea39147b4d42d42c519a08efb6344b19a1/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "anstapnever/dynamo",
+      "source_url": "https://github.com/anstapnever/dynamo",
+      "author": "anstapnever",
+      "relation": "author_project",
+      "post_ids": [
+        "2126775685859721314"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/anstapnever/dynamo",
+          "post_id": "2126775685859721314",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "A 50-second painted animated short where every frame is made by code",
+      "commit": "e1fbabd1d9d7221d10cba36b33becd7c468e4b3f",
+      "commit_date": "2026-11-28T20:06:30Z",
+      "commit_url": "https://github.com/anstapnever/dynamo/commit/e1fbabd1d9d7221d10cba36b33becd7c468e4b3f",
+      "archive_endpoint": "https://codeload.github.com/anstapnever/dynamo/zip/e1fbabd1d9d7221d10cba36b33becd7c468e4b3f",
+      "status": "archived",
+      "archive_file": "projects/github/anstapnever--dynamo--e1fbabd1d9d7.zip",
+      "bytes": 68689374,
+      "sha256": "904ec69df0444382456eb5a9136fc86e5b8c3c744a0c65ff698eb4ff202aff09",
+      "file_count": 82,
+      "license_paths": [
+        "dynamo-e1fbabd1d9d7221d10cba36b33becd7c468e4b3f/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "anstapnever/one-sweep",
+      "source_url": "https://github.com/anstapnever/one-sweep",
+      "author": "anstapnever",
+      "relation": "author_project",
+      "post_ids": [
+        "2125334916305231885"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/anstapnever/one-sweep",
+          "post_id": "2125334916305231885",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "A 78-second anime short made entirely from code with three.js, by Claude Opus 5.5",
+      "commit": "f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4",
+      "commit_date": "2026-11-09T12:30:14Z",
+      "commit_url": "https://github.com/anstapnever/one-sweep/commit/f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4",
+      "archive_endpoint": "https://codeload.github.com/anstapnever/one-sweep/zip/f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4",
+      "status": "archived",
+      "archive_file": "projects/github/anstapnever--one-sweep--f0344d0f840c.zip",
+      "bytes": 90587201,
+      "sha256": "39c4e8f3c28a26feb1982a539e13d65a4d655203956fe3d685135e37818baf98",
+      "file_count": 108,
+      "license_paths": [
+        "one-sweep-f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "ChetasLua/bide",
+      "source_url": "https://github.com/ChetasLua/bide",
+      "author": "ChetasLua",
+      "relation": "author_project",
+      "post_ids": [
+        "2125288009990103316",
+        "2126345165485072895"
+      ],
+      "comparison_post_ids": [
+        "2124226316753162597"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72",
+          "post_id": "2124226316753162597",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72",
+          "post_id": "2125288009990103316",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72",
+          "post_id": "2126345165485072895",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "Danny Boy, sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries. One HTML file.",
+      "commit": "d581a308b9ff88f1ce58b03de5167c1c658ad671",
+      "commit_date": "2026-11-24T17:48:07Z",
+      "commit_url": "https://github.com/ChetasLua/bide/commit/d581a308b9ff88f1ce58b03de5167c1c658ad671",
+      "archive_endpoint": "https://codeload.github.com/ChetasLua/bide/zip/d581a308b9ff88f1ce58b03de5167c1c658ad671",
+      "status": "archived",
+      "archive_file": "projects/github/ChetasLua--bide--d581a308b9ff.zip",
+      "bytes": 10773461,
+      "sha256": "022ac3e338696970c053ae1e14e146a9732a5036faa134d30a0d893d0473e8ee",
+      "file_count": 70,
+      "license_paths": [
+        "bide-d581a308b9ff88f1ce58b03de5167c1c658ad671/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "ChetasLua/don-film",
+      "source_url": "https://github.com/ChetasLua/don-film",
+      "author": "ChetasLua",
+      "relation": "author_project",
+      "post_ids": [
+        "2125590864043082001",
+        "2125595392276607315"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/ChetasLua/don-film",
+          "post_id": "2125590864043082001",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/don-film",
+          "post_id": "2125595392276607315",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": "DON! A 106-second One Piece fan film drawn, scored and sung entirely in code",
+      "commit": "ce359eb2b66c11922188848b28f6915de12a2c89",
+      "commit_date": "2026-11-25T13:47:36Z",
+      "commit_url": "https://github.com/ChetasLua/don-film/commit/ce359eb2b66c11922188848b28f6915de12a2c89",
+      "archive_endpoint": "https://codeload.github.com/ChetasLua/don-film/zip/ce359eb2b66c11922188848b28f6915de12a2c89",
+      "status": "archived",
+      "archive_file": "projects/github/ChetasLua--don-film--ce359eb2b66c.zip",
+      "bytes": 1171592,
+      "sha256": "f5973bdca2e713cc0a25cf3733adc349f93e41e10a9ba97e4a0dc04e7fe78e4a",
+      "file_count": 151,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "ChetasLua/noroi-iwai",
+      "source_url": "https://github.com/ChetasLua/noroi-iwai",
+      "author": "ChetasLua",
+      "relation": "author_project",
+      "post_ids": [
+        "2125331978891461023"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/ChetasLua/noroi-iwai/commit/5a23e30b257eaa0b9842534ef11d20ce612be413",
+          "post_id": "2125331978891461023",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": "A 114-second anime fan film drawn, animated, scored and sung entirely in code (Python picture, zero-dependency JavaScript sound)",
+      "commit": "5a23e30b257eaa0b9842534ef11d20ce612be413",
+      "commit_date": "2026-11-24T20:06:56Z",
+      "commit_url": "https://github.com/ChetasLua/noroi-iwai/commit/5a23e30b257eaa0b9842534ef11d20ce612be413",
+      "archive_endpoint": "https://codeload.github.com/ChetasLua/noroi-iwai/zip/5a23e30b257eaa0b9842534ef11d20ce612be413",
+      "status": "archived",
+      "archive_file": "projects/github/ChetasLua--noroi-iwai--5a23e30b257e.zip",
+      "bytes": 1515578,
+      "sha256": "fde2a3f0ab430a76eaee438670991650bfbe7cb7071fabd5c281f732908e332e",
+      "file_count": 193,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "ChetasLua/the-last-page",
+      "source_url": "https://github.com/ChetasLua/the-last-page",
+      "author": "ChetasLua",
+      "relation": "author_project",
+      "post_ids": [
+        "2125226204764733481",
+        "2125226218362663193"
+      ],
+      "comparison_post_ids": [
+        "2117224839010459987"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run",
+          "post_id": "2117224839010459987",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run",
+          "post_id": "2125226204764733481",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run",
+          "post_id": "2125226218362663193",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+          "post_id": "2117224839010459987",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+          "post_id": "2125226204764733481",
+          "evidence": "report"
+        },
+        {
+          "url": "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+          "post_id": "2125226218362663193",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": "The Last Page: a 65-second hand-drawn-style anime short painted and scored in pure Python. Code and prompt.",
+      "commit": "c41fef30b607a2498ee325f9549729d9a8e940c0",
+      "commit_date": "2026-11-24T13:46:12Z",
+      "commit_url": "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+      "archive_endpoint": "https://codeload.github.com/ChetasLua/the-last-page/zip/c41fef30b607a2498ee325f9549729d9a8e940c0",
+      "status": "archived",
+      "archive_file": "projects/github/ChetasLua--the-last-page--c41fef30b607.zip",
+      "bytes": 524378,
+      "sha256": "1dfaaee9e864319f4f934e23e74fb6878c0d2c161260cbcdd71c3e6ca0940e1f",
+      "file_count": 69,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "ChetasLua/the-tea-ride",
+      "source_url": "https://github.com/ChetasLua/the-tea-ride",
+      "author": "ChetasLua",
+      "relation": "author_project",
+      "post_ids": [
+        "2125253343480275008"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/ChetasLua/the-tea-ride/commit/84912273179ebe54d8a4746a3e83845cfaf4e4d8",
+          "post_id": "2125253343480275008",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": "The Tea Ride: an 81.6 s film in one HTML file where one score drives both the synth and the picture. Pure three.js, every mesh, texture and note is code, zero assets.",
+      "commit": "84912273179ebe54d8a4746a3e83845cfaf4e4d8",
+      "commit_date": "2026-11-24T15:15:16Z",
+      "commit_url": "https://github.com/ChetasLua/the-tea-ride/commit/84912273179ebe54d8a4746a3e83845cfaf4e4d8",
+      "archive_endpoint": "https://codeload.github.com/ChetasLua/the-tea-ride/zip/84912273179ebe54d8a4746a3e83845cfaf4e4d8",
+      "status": "archived",
+      "archive_file": "projects/github/ChetasLua--the-tea-ride--84912273179e.zip",
+      "bytes": 6588890,
+      "sha256": "5cf63eb8c57c45db789df7d00d15e8bd2a0aca52ffef7c3b2575e87b59d886af",
+      "file_count": 58,
+      "license_paths": [
+        "the-tea-ride-84912273179ebe54d8a4746a3e83845cfaf4e4d8/vendor/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "mdhasibul35/lantern-isle",
+      "source_url": "https://github.com/mdhasibul35/lantern-isle",
+      "author": "mdhasibul35",
+      "relation": "author_project",
+      "post_ids": [
+        "2116002264460705897"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/mdhasibul35/lantern-isle",
+          "post_id": "2116002264460705897",
+          "evidence": "exact_developer_project_matched_by_original_post_and_demo"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": null,
+      "commit": "d50ac82ea2a19c5e4248c7dddaddd64b0a2ed46a",
+      "commit_date": "2026-10-30T03:03:41Z",
+      "commit_url": "https://github.com/mdhasibul35/lantern-isle/commit/d50ac82ea2a19c5e4248c7dddaddd64b0a2ed46a",
+      "archive_endpoint": "https://codeload.github.com/mdhasibul35/lantern-isle/zip/d50ac82ea2a19c5e4248c7dddaddd64b0a2ed46a",
+      "status": "archived",
+      "archive_file": "projects/github/mdhasibul35--lantern-isle--d50ac82ea2a1.zip",
+      "bytes": 59533,
+      "sha256": "e794f9b85494605f96a4f206261494d84728f54b9e2655accc361412c78f27da",
+      "file_count": 3,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "mdhasibul35/skyshard",
+      "source_url": "https://github.com/mdhasibul35/skyshard",
+      "author": "mdhasibul35",
+      "relation": "author_project",
+      "post_ids": [
+        "2116099540155768870"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/mdhasibul35/skyshard",
+          "post_id": "2116099540155768870",
+          "evidence": "author_post_url"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": null,
+      "commit": "ccc9f9fba2dd05e68c8c53ef68f33f51348d696b",
+      "commit_date": "2026-10-30T03:22:16Z",
+      "commit_url": "https://github.com/mdhasibul35/skyshard/commit/ccc9f9fba2dd05e68c8c53ef68f33f51348d696b",
+      "archive_endpoint": "https://codeload.github.com/mdhasibul35/skyshard/zip/ccc9f9fba2dd05e68c8c53ef68f33f51348d696b",
+      "status": "archived",
+      "archive_file": "projects/github/mdhasibul35--skyshard--ccc9f9fba2dd.zip",
+      "bytes": 38335,
+      "sha256": "e577b1b33927a681ce3b54913a1503398174a0baae33f9e6c0c63a31b18d7e1a",
+      "file_count": 2,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "noclipepe/blender-ai-autopilot",
+      "source_url": "https://github.com/noclipepe/blender-ai-autopilot",
+      "author": "noclipepe",
+      "relation": "workflow_template",
+      "post_ids": [
+        "2126381294569292123"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/noclipepe/blender-ai-autopilot",
+          "post_id": "2126381294569292123",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": "MIT",
+      "description": "AI agent builds 3D models in Blender from one line. Works with Claude Code, Codex, Cursor, Gemini CLI.",
+      "commit": "e2413747014967eb28af61ca8fd949a967a74d65",
+      "commit_date": "2026-11-27T19:29:59Z",
+      "commit_url": "https://github.com/noclipepe/blender-ai-autopilot/commit/e2413747014967eb28af61ca8fd949a967a74d65",
+      "archive_endpoint": "https://codeload.github.com/noclipepe/blender-ai-autopilot/zip/e2413747014967eb28af61ca8fd949a967a74d65",
+      "status": "archived",
+      "archive_file": "projects/github/noclipepe--blender-ai-autopilot--e24137470149.zip",
+      "bytes": 4005756,
+      "sha256": "b75793e8c6f3addbe57996741ff15c6434648303081261e45dfd36d3ca9b9e33",
+      "file_count": 10,
+      "license_paths": [
+        "blender-ai-autopilot-e2413747014967eb28af61ca8fd949a967a74d65/LICENSE"
+      ],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [],
+      "omissions": []
+    },
+    {
+      "github_repo": "RezAIT00/agent-demos",
+      "source_url": "https://github.com/RezAIT00/agent-demos",
+      "author": "RezAIT00",
+      "relation": "linked_generation_source",
+      "post_ids": [
+        "2125766502985224495"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/creates-everything/generations/opus-5.5-claude-code/generation.json",
+          "post_id": "2125766502985224495",
+          "evidence": "report"
+        }
+      ],
+      "scope": "prompts/creates-everything",
+      "license_spdx": null,
+      "description": "Fixed prompts for coding agents, and what different models built from them",
+      "commit": "07d123413524b17f82089cda18b252fc2150d67b",
+      "commit_date": "2026-11-29T20:21:18Z",
+      "commit_url": "https://github.com/RezAIT00/agent-demos/commit/07d123413524b17f82089cda18b252fc2150d67b",
+      "archive_endpoint": "https://codeload.github.com/RezAIT00/agent-demos/zip/07d123413524b17f82089cda18b252fc2150d67b",
+      "status": "archived",
+      "archive_file": "projects/github/RezAIT00--agent-demos--prompts-creates-everything--07d123413524.zip",
+      "bytes": 80135377,
+      "sha256": "9526c84bef447418c08f83bb89a7ff74696458acfd41fcaebe076a8fbd4a97cf",
+      "file_count": 43,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_scoped_git_tree",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot",
+        "snapshot is limited to the linked subdirectory and top-level license files"
+      ],
+      "omissions": []
+    },
+    {
+      "github_repo": "RezAIT00/the-city-stands-up",
+      "source_url": "https://github.com/RezAIT00/the-city-stands-up",
+      "author": "RezAIT00",
+      "relation": "author_project",
+      "post_ids": [
+        "2125584762710466881"
+      ],
+      "comparison_post_ids": [],
+      "references": [
+        {
+          "url": "https://github.com/RezAIT00/the-city-stands-up",
+          "post_id": "2125584762710466881",
+          "evidence": "report"
+        }
+      ],
+      "scope": null,
+      "license_spdx": null,
+      "description": "A 66 s 3D film and playable fight in one three.js HTML file: a city stands up as a 600 m robot and fights a sea titan. Built by Claude Opus 5.5.",
+      "commit": "b301e252a4ce6f75ee313c6f64c069be8c965104",
+      "commit_date": "2026-11-25T14:24:36Z",
+      "commit_url": "https://github.com/RezAIT00/the-city-stands-up/commit/b301e252a4ce6f75ee313c6f64c069be8c965104",
+      "archive_endpoint": "https://codeload.github.com/RezAIT00/the-city-stands-up/zip/b301e252a4ce6f75ee313c6f64c069be8c965104",
+      "status": "archived",
+      "archive_file": "projects/github/RezAIT00--the-city-stands-up--b301e252a4ce.zip",
+      "bytes": 19170756,
+      "sha256": "6454fb9ba0348067f3b0afde939fe7ebeef6a5db25390c89a027187cca0db9e8",
+      "file_count": 53,
+      "license_paths": [],
+      "submodule_manifest_paths": [],
+      "git_lfs_pointer_count": 0,
+      "method": "github_codeload",
+      "limitations": [
+        "no LICENSE/COPYING/NOTICE file found in archived snapshot"
+      ],
+      "omissions": []
+    }
+  ]
+}
