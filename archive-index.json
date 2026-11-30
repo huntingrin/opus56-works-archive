@@ -1,0 +1,3346 @@
+{
+  "schema_version": 1,
+  "collected_at": "2026-11-30 14:03（北京时间）",
+  "report_updated_at": "2026-11-30 11:32（北京时间）",
+  "stats": {
+    "source_archives": 14,
+    "official_release_files": 1,
+    "web_captures": 15,
+    "web_bundles": 12,
+    "posts_with_media": 122,
+    "posts_with_video": 105,
+    "posts_with_project_files": 32,
+    "media_only": 98,
+    "links_only": 2,
+    "archived_posts": 130,
+    "unique_media_files": 139,
+    "archive_file_bytes": 1099961787
+  },
+  "sources": {
+    "post_media": "media/index.json",
+    "github": "projects/github/index.json",
+    "web": "projects/web/index.json"
+  },
+  "posts": [
+    {
+      "post_id": "2125639426416202093",
+      "post_url": "https://x.com/fluxxrider/status/2125639426416202093",
+      "title": "递归自我改进（RSI）科普短片",
+      "summary": "作者在回复给出提示词，称一次生成，出片约一小时，部分场景另用本机显卡渲染。",
+      "author": "fluxxrider",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/6eeda24f522693053a89638bac4d880e5ef9012d758d51d9f434314a87808c66.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125590864043082001",
+      "post_url": "https://x.com/chetaslua/status/2125590864043082001",
+      "title": "《海贼王》纯代码动画",
+      "summary": "作者称歌曲和画面都是代码。原帖误写《一拳超人》，作者回复及仓库均确认为《海贼王》。",
+      "author": "chetaslua",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/5bfcea08ef5aa9e445b6ff05436833ce6f20fdf42ef1ea826702ce15f7f95a12.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--don-film--ce359eb2b66c.zip",
+          "repo": "ChetasLua/don-film",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "ce359eb2b66c11922188848b28f6915de12a2c89"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/don-film"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126671870447817084",
+      "post_url": "https://x.com/pr0mptcat/status/2126671870447817084",
+      "title": "雪地铲雪车 Three.js 对照",
+      "summary": "作者报自称 5.6 版 37 分钟、GPT-6.2 Astra 版 20 分钟。",
+      "author": "pr0mptcat",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/3ac9a7ddb08472871c74408024e36ace8788d70c0ee22cefded3253e1d4f0656.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125591947649876297",
+      "post_url": "https://x.com/fluxxrider/status/2125591947649876297",
+      "title": "让模型自己展示动画能力",
+      "summary": "作者贴出所生成的代码动效，没有另指同一作者的演示文稿。",
+      "author": "fluxxrider",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/0364de51ee39b8c47f96057dfcc57c600c69904a060e71a61abed98f7069bdac.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126435377409921507",
+      "post_url": "https://x.com/ChrisGPT/status/2126435377409921507",
+      "title": "Blender 做的「人在模拟中使用 Claude」短片",
+      "summary": "作者称全部用代码、没有手点 Blender，片内有两个玩法演示，不当成可试玩游戏。",
+      "author": "ChrisGPT",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/a6384e874838afc4488042d0fc6249ef741c769047f80422b10b8d02a0204d39.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126790233543123361",
+      "post_url": "https://x.com/pr0mptcat/status/2126790233543123361",
+      "title": "夜间跑道客机对照",
+      "summary": "作者报自称 5.6 版 26 分钟、5.5 版 13 分钟。11 月 30 日出现的转传不重复计数。",
+      "author": "pr0mptcat",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2e214c7c23102bf4d7769c89c8a97166eed7aa3c583728c85aadb226bb32c463.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125578816529805529",
+      "post_url": "https://x.com/pankajkumar_dev/status/2125578816529805529",
+      "title": "《编辑现实》纯代码短片",
+      "summary": "作者让模型做一段编辑现实的影像，原帖展示转场和运镜。",
+      "author": "pankajkumar_dev",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/a1523fcef7dad52c0748b0feb199501baabac0a395f2f41e75a78de44971b00e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125651441322733608",
+      "post_url": "https://x.com/RezAIT00/status/2125651441322733608",
+      "title": "巨型机械角色 Three.js 动画",
+      "summary": "同一作品的无色稿和上色稿，作者称没有外部素材，合计一项。",
+      "author": "RezAIT00",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/3e6accd864af6d244a891047da885fafe9f1c56dc90a2bf2dc92b39e8b3d2d4a.mp4",
+        "media/files/42ffa7aaecc1259c25718495f028ebba915ecaa7aae9214d33e08dcb66b1ad72.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126806687852150815",
+      "post_url": "https://x.com/N1njaCodex/status/2126806687852150815",
+      "title": "Blender 青铜头盔对照",
+      "summary": "作者展示同参考下的两种材质效果，报自称 5.6 版 46 分钟、GPT-6.2 Astra 版 32 分钟，与尖刺头盔不是同一参考。",
+      "author": "N1njaCodex",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b41020ade53ee59300ea7ddbcac3b9a1838b29418e1f0d044be40cb47f03853e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125768540800311688",
+      "post_url": "https://x.com/LeeLinAI123/status/2125768540800311688",
+      "title": "夕阳水面上的机械与怪兽动画",
+      "summary": "作者称以 Python 逐帧绘制，没有图像或视频生成模型。",
+      "author": "LeeLinAI123",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/fdd1bb3161d56546be116848291564cb2396110cdd887382601f2f538054e0bf.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126328315602452812",
+      "post_url": "https://x.com/pr0mptcat/status/2126328315602452812",
+      "title": "夜空飞行画面对照",
+      "summary": "作者报自称 5.6 单跑 45 分钟，Fable 5.2 加 GPT-6.2 Astra 为 83 分钟，分工不同，不能当公平测速。",
+      "author": "pr0mptcat",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/aa5b864ba7a485a703707137f14e1c142c2bd4d4149877acaf503b23898c11de.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127084673738133825",
+      "post_url": "https://x.com/pr0mptcat/status/2127084673738133825",
+      "title": "冻雨夜路撒盐车对照",
+      "summary": "作者报自称 5.6 版 47 分钟、5.5 版 14 分钟。转传以此帖为准。",
+      "author": "pr0mptcat",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/dcd6a638f5f44a4d0a58b74e877d17aeb60dda1dd4f0f5d1060001bcfa43078b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126775685859721314",
+      "post_url": "https://x.com/anstapnever/status/2126775685859721314",
+      "title": "《DYNAMO》50 秒手绘风动画",
+      "summary": "作者称用多个代理逐帧生成，公开仓库有源码和正片，和存疑的《BLACKOUT》不同。",
+      "author": "anstapnever",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/7cf08cce00b9789975a6c38e1a4577b6f1cf8098f9b4600290e55469c6039ffe.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/anstapnever--dynamo--e1fbabd1d9d7.zip",
+          "repo": "anstapnever/dynamo",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "e1fbabd1d9d7221d10cba36b33becd7c468e4b3f"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/anstapnever/dynamo"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://github.com/anstapnever/dynamo",
+          "reply_url": "https://x.com/anstapnever/status/2126775689538081186"
+        }
+      ]
+    },
+    {
+      "post_id": "2125766986344862095",
+      "post_url": "https://x.com/vib3coded/status/2125766986344862095",
+      "title": "日本安宅船",
+      "summary": "与自称 5.5 的版本用同一提示词，作者同时保留「如果这真是 5.6」的限定。",
+      "author": "vib3coded",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/784213c00e8040a8fcb52822af737b3c82d6cc35b69d10f368100bdf34a8c4ec.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126661030931505641",
+      "post_url": "https://x.com/exploraX_/status/2126661030931505641",
+      "title": "Blender 办公室漫游",
+      "summary": "作者称用一条提示词约一小时完成布局、家具和场景，提示词放在回复。",
+      "author": "exploraX_",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/ad4ad70ebaed02664fa410d1d2d577ff1057f86cb495ee7645e7060281a8b17b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126381294569292123",
+      "post_url": "https://x.com/noclipepe/status/2126381294569292123",
+      "title": "DeLorean 跑车的 Blender 对照",
+      "summary": "作者称模型写 Python 驱动 Blender、未手动操作或使用现成 3D 资产，5.6 路由版 21 分钟，另有方法模板。",
+      "author": "noclipepe",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/f15e5875e94e47d45ab9995079d9ff5131efce0d33547fab22c4bab7b16fa618.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/noclipepe--blender-ai-autopilot--e24137470149.zip",
+          "repo": "noclipepe/blender-ai-autopilot",
+          "status": "archived",
+          "relation": "workflow_template",
+          "commit": "e2413747014967eb28af61ca8fd949a967a74d65"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/noclipepe/blender-ai-autopilot"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127073670430445753",
+      "post_url": "https://x.com/andreysuperior/status/2127073670430445753",
+      "title": "Blender 大型货机同提示词对照",
+      "summary": "作者称获取早期访问，报自称 5.6 版 44 分钟，Fable 5.2 版 75 分钟且额外迭代 11 轮。",
+      "author": "andreysuperior",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9294c630914c220f676e81c43a2f39564908c57ca2fbc6b3912471d8b5184989.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126689636147765736",
+      "post_url": "https://x.com/andreysuperior/status/2126689636147765736",
+      "title": "Blender 武士建模对照",
+      "summary": "同提示词和参考，作者报自称 5.6 版 60 分钟、15.90 美元，Fable 5.2 版 115 分钟、33.97 美元。",
+      "author": "andreysuperior",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/16ff5532ce36bcd97ca146ff43e1b252b521e449d5476d35dcb5b29262a4977f.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125747485029306424",
+      "post_url": "https://x.com/LeeLinAI123/status/2125747485029306424",
+      "title": "苍鹭指挥贝多芬《田园》",
+      "summary": "作者称使用 Python，让闪电配合节拍。虽引用前作，原帖附的是不同视频。",
+      "author": "LeeLinAI123",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/19f5094b5d4d49a850a2e8df3ab24e6d0e4b768eddd2d487bbc842f1f25a9c9f.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127007209557045563",
+      "post_url": "https://x.com/N1njaCodex/status/2127007209557045563",
+      "title": "Blender 深红角斗士头盔对照",
+      "summary": "另一组参考和成品，作者报自称 5.6 版 52 分钟、GPT-6.2 Astra 版 29 分钟。",
+      "author": "N1njaCodex",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/3412597faff8cf1e7618dbe014a320e48488d1de30838a8b7b8579e7ebb86717.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125995142842593766",
+      "post_url": "https://x.com/LeeLinAI123/status/2125995142842593766",
+      "title": "JavaScript 逐帧绘制短片",
+      "summary": "作者称没有使用图像或视频生成模型。原帖附新的独立视频。",
+      "author": "LeeLinAI123",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cd0f92f8109558950cf726ec5a6ca489046cdbdd1690177b7588abaa186a8d15.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126477464712904994",
+      "post_url": "https://x.com/N1njaCodex/status/2126477464712904994",
+      "title": "儿童画变成跳动的毛绒老鼠",
+      "summary": "作者称用儿童画作参考，15 分钟生成演示，保留大眼睛和手绘尾巴。",
+      "author": "N1njaCodex",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/5fe86d2f0400d98ea47e916732a502f0019d33f453541a5b40d31ae0ffa5771b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126609502170485147",
+      "post_url": "https://x.com/noclipepe/status/2126609502170485147",
+      "title": "Three.js 可翻页立体书",
+      "summary": "使用同一提示词且不加载现成资产，作者报自称 5.6 版 49 分钟，GPT-6.2 Astra 版 21 分钟。",
+      "author": "noclipepe",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/84d9c43771cc6aadc2977949f263b305e0f2d79813dde95aa35f1c8dcd748385.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126658066963927525",
+      "post_url": "https://x.com/N1njaCodex/status/2126658066963927525",
+      "title": "儿童画变成长颈毛绒狮子",
+      "summary": "作者展示另一张儿童画及相应的 3D 成品，报 15 分钟。",
+      "author": "N1njaCodex",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9db9ab981bb6f611553714c8ade2a9b5f496b15811519c5b34e1c03c279c1cf0.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126253248155705814",
+      "post_url": "https://x.com/noclipepe/status/2126253248155705814",
+      "title": "Blender 防毒面具雕刻对照",
+      "summary": "两版使用同一参考和提示词，两段展示附在同一原帖。",
+      "author": "noclipepe",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/27edca61b8f1fb3c454760a3b4a4948d4fb7466a0fb89995a3e2a1c8d8975983.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125709018320769326",
+      "post_url": "https://x.com/LeeLinAI123/status/2125709018320769326",
+      "title": "深海教堂与黄铜潜艇",
+      "summary": "作者称 Python 和 Blender 生成画面，没有用图像或视频模型。",
+      "author": "LeeLinAI123",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/18d22dbeba4a55711df6722cacacd1ef78a4e1fdfc19fef317e8c8e639eed9e6.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127134354958668129",
+      "post_url": "https://x.com/N1njaCodex/status/2127134354958668129",
+      "title": "Blender 白色尖刺头盔对照",
+      "summary": "作者称给两模型同一参考，报自称 5.6 版 43 分钟、GPT-6.2 Astra 版 29 分钟。",
+      "author": "N1njaCodex",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/ab754709e9931ac7dfbcc564d7ce47a8a7df8a1bcf827823ca4810aeb6573d2b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125697347749589023",
+      "post_url": "https://x.com/anstapnever/status/2125697347749589023",
+      "title": "Vox 风格地图解说动画",
+      "summary": "作者称一条提示词加旁白完成，原帖分享做法。",
+      "author": "anstapnever",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/d16c375b04e5718c31c457532f24ea2e6abecb2c6e333ba0acad7be7083c8083.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125935039338955119",
+      "post_url": "https://x.com/qingzhoucloud/status/2125935039338955119",
+      "title": "埃菲尔铁塔施工过程",
+      "summary": "中文原帖展示零外部资产、零贴图的单页 HTML 逐帧回放。",
+      "author": "qingzhoucloud",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/22738dc8b351233b077dc141b7094acf34fab643ce02174426fbb3d1b0bad988.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125571095298453797",
+      "post_url": "https://x.com/Herolias/status/2125571095298453797",
+      "title": "纯代码演唱《Daisy Bell》",
+      "summary": "作者称用 Python 合成歌声，视频与声音都由代码生成。与 ChetasLua 的同曲作品不是同一条。",
+      "author": "Herolias",
+      "group": "new",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/3e2140ece1bee6fe2653669f2c27e347cb912a4aa8202c0d259bd402f593a948.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125622238481371372",
+      "post_url": "https://x.com/fluxxrider/status/2125622238481371372",
+      "title": "《The Last Boring Slide》互动演示",
+      "summary": "围绕「让演示文稿自我更新」设计的互动网页，作者在回复补了提示词及 xhigh 路由自述。",
+      "author": "fluxxrider",
+      "group": "new",
+      "category": "网页／交互演示",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/the-last-boring-slide/index.html",
+          "bundle": null,
+          "status": "saved",
+          "title": "The Last Boring Slide",
+          "source_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+          "files": [
+            "projects/web/the-last-boring-slide/index.html"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+        "https://youtu.be/dHWll-sc0Ss"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://youtu.be/dHWll-sc0Ss",
+          "reply_url": "https://x.com/fluxxrider/status/2126018437428474176"
+        }
+      ]
+    },
+    {
+      "post_id": "2126678246100234372",
+      "post_url": "https://x.com/jayypatel18/status/2126678246100234372",
+      "title": "《We Taught Sand to Talk》互动演示",
+      "summary": "从沙粒讲到 AI 芯片，共 12 个互动段落。措辞沿用热门演示帖的句式，但 Artifact ID 不同，作者在回复贴了自己的单页 HTML 提示词。提示词里出现 5.5 字样，本轮未获得可验的后台模型 ID。",
+      "author": "jayypatel18",
+      "group": "new",
+      "category": "网页／交互演示",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/we-taught-sand-to-talk/index.html",
+          "bundle": "projects/web/bundles/we-taught-sand-to-talk.zip",
+          "status": "saved",
+          "title": "We Taught Sand to Talk",
+          "source_url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5",
+          "files": [
+            "projects/web/we-taught-sand-to-talk/index.html",
+            "projects/web/we-taught-sand-to-talk/vendor/three/build/three.min.js",
+            "projects/web/we-taught-sand-to-talk/vendor/three/LICENSE"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125982268414136472",
+      "post_url": "https://x.com/gosrum/status/2125982268414136472",
+      "title": "《PERIAPSIS》轨道重力解谜",
+      "summary": "作者说是「疑似 Opus 5.6」，不是明确识别出的版本。公开站点有 12 关。",
+      "author": "gosrum",
+      "group": "new",
+      "category": "游戏／可玩原型",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/092e165ba6c8ea1fbe893798e583a1109311d52d26713730b097e90bd80f296a.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/periapsis/index.html",
+          "bundle": "projects/web/bundles/periapsis.zip",
+          "status": "saved",
+          "title": "PERIAPSIS",
+          "source_url": "https://periapsis.robustonian.com/",
+          "files": [
+            "projects/web/periapsis/index.html",
+            "projects/web/periapsis/favicon.svg",
+            "projects/web/periapsis/favicon-32x32.png",
+            "projects/web/periapsis/favicon.ico",
+            "projects/web/periapsis/apple-touch-icon.png",
+            "projects/web/periapsis/site.webmanifest"
+          ],
+          "note": "Published game HTML includes the game logic and canvas. Optional external fonts/analytics removed; runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://periapsis.robustonian.com/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://periapsis.robustonian.com/",
+          "reply_url": "https://x.com/gosrum/status/2125982374836261146"
+        }
+      ]
+    },
+    {
+      "post_id": "2125650902321344775",
+      "post_url": "https://x.com/sshayahmet/status/2125650902321344775",
+      "title": "Three.js 特斯拉座舱泊车原型",
+      "summary": "作者称其账号被路由，展示可在座舱里选车位的玩法。原帖有视频，未核实公开试玩，回复提到 5.5 xhigh 做规划、High 做构建。",
+      "author": "sshayahmet",
+      "group": "new",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/358f9fa42b67d73b0f7a6f4f35ada15e03c87b7fefb7206f26dd2a9f42525d30.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125710068133794178",
+      "post_url": "https://x.com/blueemi99/status/2125710068133794178",
+      "title": "天空景色对照",
+      "summary": "同帖展示作者标为 5.5／5.6 的两张画面。耗时没有控制变量，不作为速度证据。",
+      "author": "blueemi99",
+      "group": "new",
+      "category": "静态视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b796f1825c42a59a61320b8693293d8a18f106197539fa98c0dda62acbe918e9.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125620073448575345",
+      "post_url": "https://x.com/blueemi99/status/2125620073448575345",
+      "title": "纯代码像素画组",
+      "summary": "同一原帖直接附四幅图，作为一组作品收录。",
+      "author": "blueemi99",
+      "group": "new",
+      "category": "静态视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/fd97a3a1017692384058eba7c9fbd4668bbc6a21f0fe02a59c8e6ff307dc29e9.png",
+        "media/files/e195037bf0f2b99c9bb28818f6b4c0f90ebf509a0ff8f54eeb69d9423a1bc46f.png",
+        "media/files/adbbf81c40ee8a702f7e5b6e32ad15a36b79f6e57aff6db58ee26316d431e733.png",
+        "media/files/38c5cc8f7f6c7a403626dd4a5e13c748de5ca544f531fbf583ec22b5c3063d40.png"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125301257439170740",
+      "post_url": "https://x.com/pr0mptcat/status/2125301257439170740",
+      "title": "风雨中的海上救援直升机",
+      "summary": "作者称同任务 17／47 分钟。提示词为单页 HTML、WebGL2 与 Web Audio。晚些时候 @Klonzu 的上传是同一片，未另计。",
+      "author": "pr0mptcat",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/87d3912cb43d01f2da881055ac35a192cd612c76246d5abfcb4e7181b6368fba.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125368341002924390",
+      "post_url": "https://x.com/RezAIT00/status/2125368341002924390",
+      "title": "纯 Three.js 第一人称射击游戏",
+      "summary": "作者报约三小时，原帖有演示，未核实公开试玩。",
+      "author": "RezAIT00",
+      "group": "backfill",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/52b6fa73b55d027c974654c9461a72529ec3720a42a4a4a4ecb625249f1c3d9e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125410894939111807",
+      "post_url": "https://x.com/lucian__03/status/2125410894939111807",
+      "title": "3D 挖掘机模拟器",
+      "summary": "两版同一提示词，不用外部模型、图像或贴图，单 HTML。",
+      "author": "lucian__03",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/688224e27a753e98605432f19dd481bd127688ec0df11c4e95b54099f2b21c1e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125345032697999523",
+      "post_url": "https://x.com/ishuagra02/status/2125345032697999523",
+      "title": "跨历史文化动画",
+      "summary": "作者称被路由，在回复说明按帧生成的 JavaScript 和 xHigh 设置。",
+      "author": "ishuagra02",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/96675c26fe6cbce6cab5a156cc5d45b2baaf98ebfa324387a3e685f1114ff514.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://teapawt.net/ishuagra02/status/2125345032697999523"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125517704031621562",
+      "post_url": "https://x.com/notjazii/status/2125517704031621562",
+      "title": "公版歌曲纯代码动效",
+      "summary": "作者让模型自选公版歌曲，用单 HTML 重做，与之后草地场景不是同一作品。",
+      "author": "notjazii",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9ceeb4411d112aa5e6c8d4c269ced76a76cc714158c126ed4e73dbea66793080.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125222399809409109",
+      "post_url": "https://x.com/Mr_Salio/status/2125222399809409109",
+      "title": "20 词提示的塔防游戏",
+      "summary": "作者称一次生成可玩版本，公开原帖展示预告片，未核实试玩。",
+      "author": "Mr_Salio",
+      "group": "backfill",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b9f9c0016aa4c0deb4708e301c5f1ac7618139d5d636dcf6584e92640f2ddf5f.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125364841858953393",
+      "post_url": "https://x.com/lucian__03/status/2125364841858953393",
+      "title": "机械表拆装动画",
+      "summary": "作者给出齿轮、发条和拆解再组装的演示。",
+      "author": "lucian__03",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cdbfdd0449931626efcdc5ce6585948d3d51a22a0a1f3dbe9bdb9558f63d5417.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125214401343128023",
+      "post_url": "https://x.com/RJasonHA/status/2125214401343128023",
+      "title": "章鱼细节演示",
+      "summary": "作者明确说是自己的 5.6 灰度实测，原帖带视频。",
+      "author": "RJasonHA",
+      "group": "backfill",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2d86d6c9532923fc9c3ed735a193b7c85f732ae9f406b22930497519eab4ba10.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125323535224815793",
+      "post_url": "https://x.com/Herolias/status/2125323535224815793",
+      "title": "写实 3D 龙",
+      "summary": "首帖为静态展示，窗口内追加的动画算同一件作品。",
+      "author": "Herolias",
+      "group": "backfill",
+      "category": "静态视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b145a3fdcde7ebca56573fc03167ea7be2ab7e8fb2dcd153607ed5852103cc8c.jpg",
+        "media/files/d55b4a0785ea7664c7e6b62aa45b0fee3b6230139ee76005f3899b128a066a50.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125203763581370459",
+      "post_url": "https://x.com/Herolias/status/2125203763581370459",
+      "title": "Minecraft Clone 网页原型",
+      "summary": "已定位原作者测试串。较热的后续视频由另一个账号转述，未另计。",
+      "author": "Herolias",
+      "group": "backfill",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/d7b5f44cbc32586fdc714364b8ad7cdb285e6a2c4f24e2c4bf4dc8a8b2302566.jpg",
+        "media/files/65315ccf8c7cdfd1644ccbb8de527387d18eeba1e6a8ce3fc6d7bddd765d5a0c.jpg",
+        "media/files/a84b64db8900a6398283779216c3e2214a7ad6e8f7a0581bc525637eb282f1c8.jpg",
+        "media/files/f6de49c4068d8b1844c321287a982c59fb6bd6d9038d07a4f7fd3119deb32c4c.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/2ZVNzZYcZ1bUUC1AY8zS3J",
+        "https://claude.ai/artifact/UnX468CB6rKmKQC8sZR4u4",
+        "https://claude.ai/artifact/EMPNXWd9MEsFPCMH7zAehM"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://claude.ai/artifact/2ZVNzZYcZ1bUUC1AY8zS3J",
+          "reply_url": "https://x.com/Herolias/status/2125203950232363354"
+        },
+        {
+          "url": "https://claude.ai/artifact/UnX468CB6rKmKQC8sZR4u4",
+          "reply_url": "https://x.com/Herolias/status/2125204675179745401"
+        },
+        {
+          "url": "https://claude.ai/artifact/EMPNXWd9MEsFPCMH7zAehM",
+          "reply_url": "https://x.com/Herolias/status/2125205664150499343"
+        }
+      ]
+    },
+    {
+      "post_id": "2125018875217547382",
+      "post_url": "https://x.com/synthwavedd/status/2125018875217547382",
+      "title": "灰度测试对照演示",
+      "summary": "灰度测试对照演示：作者称相对 Opus 5.5 有明显跃升，并写明对比和检测提示词在回复中。这是 11 月 24 日这波灰度讨论的源头帖之一",
+      "author": "synthwavedd",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/96f9c292b196fd84bcf015bc2c6c3bb16fb5f996cc35f82e7a8ac69d213824fb.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://discord.gg/rag-tag"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://discord.gg/rag-tag",
+          "reply_url": "https://x.com/synthwavedd/status/2125019827912003646"
+        }
+      ]
+    },
+    {
+      "post_id": "2125249122685129131",
+      "post_url": "https://x.com/notjazii/status/2125249122685129131",
+      "title": "可交互三维海盗船",
+      "summary": "让自称的 Opus 5.6 做可交互海盗船航海三维场景，纯代码、无外部素材",
+      "author": "notjazii",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/35d47d5c0f8ac4e3f162f9590ade4ad4d1697f29a69df9354f2f398d6eb16f06.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/pirate-ship-sunset/index.html",
+          "bundle": "projects/web/bundles/pirate-ship-sunset.zip",
+          "status": "saved",
+          "title": "Pirate Ship Sunset",
+          "source_url": "https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv",
+          "files": [
+            "projects/web/pirate-ship-sunset/index.html",
+            "projects/web/pirate-ship-sunset/poster.jpg"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv",
+        "https://tests.jazii.dev/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://tests.jazii.dev/",
+          "reply_url": "https://x.com/notjazii/status/2125350434181435687"
+        },
+        {
+          "url": "https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv",
+          "reply_url": "https://x.com/notjazii/status/2125334261024825855"
+        }
+      ]
+    },
+    {
+      "post_id": "2125235869716287677",
+      "post_url": "https://x.com/notjazii/status/2125235869716287677",
+      "title": "鹈鹕骑车三维短片",
+      "summary": "鹈鹕骑车三维短片，作者称被路由到新模型后效果明显强于 5.5",
+      "author": "notjazii",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/68bb76c578e6e81193063c8482c378a9ca3791b5254851a1e2d08328698ed71d.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://tests.jazii.dev/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://tests.jazii.dev/",
+          "reply_url": "https://x.com/notjazii/status/2125257445610283058"
+        }
+      ]
+    },
+    {
+      "post_id": "2125023277441810892",
+      "post_url": "https://x.com/synthwavedd/status/2125023277441810892",
+      "title": "夸张的鹈鹕 SVG",
+      "summary": "同一讨论线程里，作者又称做了自己见过最夸张的鹈鹕 SVG（接在灰度对照帖的回复中）",
+      "author": "synthwavedd",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/492fbeb28b57bffc5ff43fe7352f894ef49e7b59f4eea741055132d9ae8c75b3.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125403314221142191",
+      "post_url": "https://x.com/LeeLinAI123/status/2125403314221142191",
+      "title": "Python 逐帧动画",
+      "summary": "用 Python 逐帧绘制的动画，未使用图像或视频生成模型",
+      "author": "LeeLinAI123",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/4fc547f16e0a07323ea512af5e74b078f4b2ad3c7d3aeb44b530a87068905563.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125069082093359527",
+      "post_url": "https://x.com/RezAIT00/status/2125069082093359527",
+      "title": "东京街景模型对照",
+      "summary": "同一提示词、xhigh 模式下的东京场景 one-shot：对比自称 Opus 5.6(next) 与 Opus 5.5",
+      "author": "RezAIT00",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b582085f328d988363e4f5a803d9373567c8b12149bd98e5c5659fe1923d8c6c.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125313222488252689",
+      "post_url": "https://x.com/vib3coded/status/2125313222488252689",
+      "title": "Three.js 坦克模型对照",
+      "summary": "用 Three.js 做的 M1 Abrams 坦克对照：先用 Opus 5.5 做过一版，再用自称的 Opus 5.6 跑同一提示词",
+      "author": "vib3coded",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/1bd58615538d0ca8281b803656c1f79090440550125bc7c39a67b0ae46255b0a.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125250592243155013",
+      "post_url": "https://x.com/lemomo_ai/status/2125250592243155013",
+      "title": "会写书法的机器",
+      "summary": "one-shot 灰度测试：让模型自选有把握的题材，做成一台真实书法机器的视频，作者称未再修改",
+      "author": "lemomo_ai",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/be889dc28c1a5d6d6a71e904dbaf10a1550eeb01e5532ac6bfd803b59999a681.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125232783631216905",
+      "post_url": "https://x.com/blueemi99/status/2125232783631216905",
+      "title": "逼真的鹈鹕 SVG",
+      "summary": "自称被从 Opus 5.5 路由到 5.6 后画出的鹈鹕 SVG，作者称是见过最逼真的一版",
+      "author": "blueemi99",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cce66b88eedb1e6eb5efc394eab78b036b94011dbddbe7162173d7ad7fed6683.jpg",
+        "media/files/266641e9bef7eea5946c9f00ca5b279998d0efb5d9a308019550e5a18fae0aa2.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125362983278682164",
+      "post_url": "https://x.com/LeeLinAI123/status/2125362983278682164",
+      "title": "30 秒看纽约 400 年变迁",
+      "summary": "30 秒呈现纽约 400 年变迁，约 15.8 万个立方体点亮；作者写明纯代码、无视频模型",
+      "author": "LeeLinAI123",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/ee7cb5a6cceccf3bb54dfbd06255c3e0769da01b913dab0421fea4fac8f7a8e5.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125476206615351408",
+      "post_url": "https://x.com/RJasonHA/status/2125476206615351408",
+      "title": "霸王龙手办细节对照",
+      "summary": "霸王龙手办级细节对照测试，作者感觉自称的 Opus 5.6 在细节上好于 5.5",
+      "author": "RJasonHA",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b2ca0cdfe7b7a686edb0a17eafe3c5b2ab15e914f67badec6f3875165123be85.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125267084959695292",
+      "post_url": "https://x.com/ai_funss/status/2125267084959695292",
+      "title": "同提示词动画对照",
+      "summary": "同一提示词的动画对照，作者称 Opus 5.6 效果已接近可直接出动画片",
+      "author": "ai_funss",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/0aa3f67fa8401e588fce9352fc3fb16070aa5f5f669209b058ddce91bbbd427e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125189939100872886",
+      "post_url": "https://x.com/cfenghub/status/2125189939100872886",
+      "title": "Three.js 纯代码跑车",
+      "summary": "xhigh、零外部资产，用 Three.js 纯代码手搓跑车：左为自称灰度中的 Opus 5.6（约 30 分钟），右为 Opus 5.5（约 50 分钟）",
+      "author": "cfenghub",
+      "group": "earlier",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2fe2e4bf50a4e7cb4896e059219a8d5157b5ea244e0a2df37828f46c5f7d0d5a.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125298800646602976",
+      "post_url": "https://x.com/notjazii/status/2125298800646602976",
+      "title": "创意前端开发者网站对照",
+      "summary": "用自称被路由的 Opus 5.6 与 Opus 5.5 各做一份创意前端开发者网站（不允许使用 skills），作者称 5.6 明显更强",
+      "author": "notjazii",
+      "group": "earlier",
+      "category": "网页／交互演示",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cb1a5d6b9e5847fbf5e7456b3aeeb3c00ce17021916dc516231ad64600438cdb.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/i-make-boxes-move/index.html",
+          "bundle": null,
+          "status": "saved",
+          "title": "I Make Boxes Move",
+          "source_url": "https://tests.jazii.dev/tests/opus-next-portfolio/index.html",
+          "files": [
+            "projects/web/i-make-boxes-move/index.html"
+          ],
+          "note": "Published bundled demo from the author’s test catalogue, which links the Opus Next version under this title. Does not assert the comparison’s 5.5 variant was obtained. Removed analytics; runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://tests.jazii.dev/tests/opus-next-portfolio/index.html",
+        "https://tests.jazii.dev/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://tests.jazii.dev/",
+          "reply_url": "https://x.com/notjazii/status/2125300796569100309"
+        }
+      ]
+    },
+    {
+      "post_id": "2125189502700597647",
+      "post_url": "https://x.com/fluxxrider/status/2125189502700597647",
+      "title": "一条提示生成网站",
+      "summary": "作者称用即将到来的 / 灰度中的 Opus 5.6 one-shot 做了一个网站",
+      "author": "fluxxrider",
+      "group": "earlier",
+      "category": "网页／交互演示",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/opus-in-tiles/index.html",
+          "bundle": "projects/web/bundles/opus-in-tiles.zip",
+          "status": "saved",
+          "title": "Opus 5.6, in tiles",
+          "source_url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site/",
+          "files": [
+            "projects/web/opus-in-tiles/index.html",
+            "projects/web/opus-in-tiles/style.css",
+            "projects/web/opus-in-tiles/js/bed.js",
+            "projects/web/opus-in-tiles/js/scenes.js",
+            "projects/web/opus-in-tiles/js/wall.js",
+            "projects/web/opus-in-tiles/js/main.js"
+          ],
+          "note": "As-published client HTML, CSS, and four JavaScript files. Optional hosted fonts omitted; no generator/server project claimed. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://opus-56-in-tiles.fluxxrider.chatgpt.site/",
+        "https://opus-56-in-tiles.fluxxrider.chatgpt.site"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125381249476821442",
+      "post_url": "https://x.com/HadijafriAI/status/2125381249476821442",
+      "title": "Three.js「蚁群」构建工作流",
+      "summary": "把工作流做成 Three.js「蚁群」可视化：橙蚁构建、白蚁审查、红灯返工；作者称不是 one-shot，改了 8 轮。互动很低，但正文是明确的第一人称作品",
+      "author": "HadijafriAI",
+      "group": "earlier",
+      "category": "Agent 工作流",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/09bde6ae3d2c3b80aa6269528c437f982fe2d8f37c76200fc965a52d86effb5b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125253343480275008",
+      "post_url": "https://x.com/chetaslua/status/2125253343480275008",
+      "title": "《The Tea Ride》原帖",
+      "summary": "X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。署名并不是后台模型日志。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/55031899800c0a492019fcf10af913d626babaa3f7610fe99ea6f4fe10af95de.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--the-tea-ride--84912273179e.zip",
+          "repo": "ChetasLua/the-tea-ride",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "84912273179ebe54d8a4746a3e83845cfaf4e4d8"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/the-tea-ride",
+        "https://github.com/ChetasLua/the-tea-ride/commit/84912273179ebe54d8a4746a3e83845cfaf4e4d8"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125226204764733481",
+      "post_url": "https://x.com/chetaslua/status/2125226204764733481",
+      "title": "《The Last Page》原帖",
+      "summary": "X 帖归于 5.6，提交署名是 5.5。制作提示词要求片尾改写成 5.6，截图是 Opus 5.5 Extra 客户端标签。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cb53d2d7b80888c57508a4841d7ead4004f6501ec1d66bd6edb940596710ef3e.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--the-last-page--c41fef30b607.zip",
+          "repo": "ChetasLua/the-last-page",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "c41fef30b607a2498ee325f9549729d9a8e940c0"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/the-last-page",
+        "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+        "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125331978891461023",
+      "post_url": "https://x.com/chetaslua/status/2125331978891461023",
+      "title": "《Noroi / Iwai》原帖",
+      "summary": "X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2507caa0e77445115e1e26a152c4c8aa39fc1603079661b60edeaca5da2a9c82.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--noroi-iwai--5a23e30b257e.zip",
+          "repo": "ChetasLua/noroi-iwai",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "5a23e30b257eaa0b9842534ef11d20ce612be413"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/noroi-iwai",
+        "https://github.com/ChetasLua/noroi-iwai/commit/5a23e30b257eaa0b9842534ef11d20ce612be413"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125288009990103316",
+      "post_url": "https://x.com/chetaslua/status/2125288009990103316",
+      "title": "《bide / Danny Boy》原帖",
+      "summary": "X 帖归于 Opus 5.6，项目 README 写明 Opus 5.5 和子代理。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9657defd8057b507716d844cd4a5f8ad61b479e76411d27ad1f5084b505c34f4.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--bide--d581a308b9ff.zip",
+          "repo": "ChetasLua/bide",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "d581a308b9ff88f1ce58b03de5167c1c658ad671"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/bide",
+        "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126345165485072895",
+      "post_url": "https://x.com/chetaslua/status/2126345165485072895",
+      "title": "《bide / Danny Boy》11 月 27 日重发",
+      "summary": "X 媒体引用指回原作者此前的 151.75 秒短片，不是独立新作品。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9657defd8057b507716d844cd4a5f8ad61b479e76411d27ad1f5084b505c34f4.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--bide--d581a308b9ff.zip",
+          "repo": "ChetasLua/bide",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "d581a308b9ff88f1ce58b03de5167c1c658ad671"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/bide",
+        "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126408347759128770",
+      "post_url": "https://x.com/anstapnever/status/2126408347759128770",
+      "title": "《BLACKOUT》79 秒动画",
+      "summary": "X 帖写 Opus 5.6，作者的 GitHub 仓库写 Claude Fable 5.2。不是《DYNAMO》。",
+      "author": "anstapnever",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/aef1c65095740e295e77ed539ce7d0815b17379af9a974183d44ff2d3eef6efa.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/anstapnever--blackout--fb5b47ea3914.zip",
+          "repo": "anstapnever/blackout",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "fb5b47ea39147b4d42d42c519a08efb6344b19a1"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/anstapnever/blackout"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125334916305231885",
+      "post_url": "https://x.com/anstapnever/status/2125334916305231885",
+      "title": "《One Sweep》78 秒 Three.js 动画",
+      "summary": "这支片更早公开过。作者仓库写 Opus 5.5，不计入 5.6 主案例。",
+      "author": "anstapnever",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/1ae8f7c1b2f1297256f1821cd4a59b875de57a0305cad69b41b3a3a90760ba71.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/anstapnever--one-sweep--f0344d0f840c.zip",
+          "repo": "anstapnever/one-sweep",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/anstapnever/one-sweep"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125658847323017291",
+      "post_url": "https://x.com/shneural/status/2125658847323017291",
+      "title": "《Claude Pelican 1》仿发布片",
+      "summary": "原帖写 5.6/6，版本不明确。片中模仿官方发布的 Claude Pelican 1 本身是虚构模型。",
+      "author": "shneural",
+      "group": "review",
+      "category": "版本不明确",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/f1603ca2feeabde57d9a7986361837ace83f4714531f6b5eced41c46f06b65eb.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125583440859037877",
+      "post_url": "https://x.com/notjazii/status/2125583440859037877",
+      "title": "第一人称草地场景",
+      "summary": "原作者最初称是 5.6，后来表示也可能是 Fable 5.5 或别的模型。",
+      "author": "notjazii",
+      "group": "review",
+      "category": "版本不明确",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/c015e7a15ee84eef0de033e8f0ab08e4c31c46d2bc0d13e34bbb80116f597fbd.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/meadow/index.html",
+          "bundle": "projects/web/bundles/meadow.zip",
+          "status": "saved",
+          "title": "Meadow",
+          "source_url": "https://tests.jazii.dev/tests/opus-next-meadow/",
+          "files": [
+            "projects/web/meadow/index.html",
+            "projects/web/meadow/vendor/three/build/three.module.min.js",
+            "projects/web/meadow/vendor/three/LICENSE"
+          ],
+          "note": "Published scene and version-pinned Three.js. Removed Cloudflare analytics. ES modules require a static HTTP server; runtime not executed. Model attribution remains disputed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://tests.jazii.dev/tests/opus-next-meadow/",
+        "https://tests.jazii.dev",
+        "https://tests.jazii.dev/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://tests.jazii.dev",
+          "reply_url": "https://x.com/notjazii/status/2125590817356288372"
+        },
+        {
+          "url": "https://tests.jazii.dev/",
+          "reply_url": "https://x.com/notjazii/status/2125721437168152579"
+        }
+      ]
+    },
+    {
+      "post_id": "2126404452106285563",
+      "post_url": "https://x.com/fluxxrider/status/2126404452106285563",
+      "title": "只标为 Opus-Next 的活动网站",
+      "summary": "作者只用了 Opus-Next 标签，不能与 5.6 等同。",
+      "author": "fluxxrider",
+      "group": "review",
+      "category": "版本不明确",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/one-prompt/index.html",
+          "bundle": null,
+          "status": "saved",
+          "title": "One Prompt",
+          "source_url": "https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB",
+          "files": [
+            "projects/web/one-prompt/index.html"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2119109057046892802",
+      "post_url": "https://x.com/AndrewOnXYZ/status/2119109057046892802",
+      "title": "Andrew 的未明确型号原帖",
+      "summary": "作者没有确定使用的是 Opus 还是 Fable。",
+      "author": "AndrewOnXYZ",
+      "group": "review",
+      "category": "版本不明确",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b73a07b5f27fb635db4a176391a1f2f1b2f8de73b7bd437a87c04cb957162e5f.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125910807943037163",
+      "post_url": "https://x.com/chetaslua/status/2125910807943037163",
+      "title": "互动演示《The Last Boring Slide》的引用帖",
+      "summary": "展示的是 @fluxxrider 的同一份演示，没有另做一份。",
+      "author": "chetaslua",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/f8dde34fce18c97b487f8ec0cd921cf27d88ee99edf71de75351ec013bfba3f5.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126724878908760221",
+      "post_url": "https://x.com/Klonzu/status/2126724878908760221",
+      "title": "海上救援直升机对照的重传",
+      "summary": "与 @pr0mptcat 更早发出的直升机对照逐帧对上，虽然重传后媒体 ID 不同。",
+      "author": "Klonzu",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/6fb27b33a5d4d04a9ae9f3e7aef6d15fb7ef4b46e4774c11c9931020490ff669.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127191280224731576",
+      "post_url": "https://x.com/RealFedeURU/status/2127191280224731576",
+      "title": "11 月 30 日模型对照重传一",
+      "summary": "@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。",
+      "author": "RealFedeURU",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2e214c7c23102bf4d7769c89c8a97166eed7aa3c583728c85aadb226bb32c463.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127189701186769027",
+      "post_url": "https://x.com/RealFedeURU/status/2127189701186769027",
+      "title": "11 月 30 日模型对照重传二",
+      "summary": "@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。",
+      "author": "RealFedeURU",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/dcd6a638f5f44a4d0a58b74e877d17aeb60dda1dd4f0f5d1060001bcfa43078b.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2127189799077314671",
+      "post_url": "https://x.com/RealFedeURU/status/2127189799077314671",
+      "title": "11 月 30 日模型对照重传三",
+      "summary": "@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。",
+      "author": "RealFedeURU",
+      "group": "review",
+      "category": "重发与引用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/192ca48a1eafc1382b53b2f0104c065eb66ed901c9de6fdfb530c6b2f1955640.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126727842767540693",
+      "post_url": "https://x.com/N1njaCodex/status/2126727842767540693",
+      "title": "飞船素材原帖",
+      "summary": "背后的运行者和模型没有从帖子中核实，不能作为新版模型独立案例。",
+      "author": "N1njaCodex",
+      "group": "review",
+      "category": "来源未明",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/192ca48a1eafc1382b53b2f0104c065eb66ed901c9de6fdfb530c6b2f1955640.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126748393070575687",
+      "post_url": "https://x.com/Ananth7e/status/2126748393070575687",
+      "title": "VoxelBench 榜单流传帖",
+      "summary": "榜单不是该发帖人发布的创作，未计入作品案例。",
+      "author": "Ananth7e",
+      "group": "review",
+      "category": "榜单与对照",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/d7e67c5bd6aec56f1d63b45ca6e126f9c0c08de4d2da4fda17bdc349bc53dd36.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125972266273943911",
+      "post_url": "https://x.com/theaidesk_/status/2125972266273943911",
+      "title": "缺少署名的模型对照",
+      "summary": "对照贴没有一手制作归因，不计作创作案例。",
+      "author": "theaidesk_",
+      "group": "review",
+      "category": "来源未明",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/067bb61a8996c1e7ab3cf539a6dbd31689d0a49c64921c0e0996cae8225d313c.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125584762710466881",
+      "post_url": "https://x.com/RezAIT00/status/2125584762710466881",
+      "title": "《The City Stands Up》原帖",
+      "summary": "X 帖归于 5.6／Next，作者仓库写 Opus 5.5，最终仓库版的声音和片尾又经过迭代。",
+      "author": "RezAIT00",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/6593a0359e67cdf457a515755b393cb5097eeefbe42d6adc9033d362e6630a9c.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/RezAIT00--the-city-stands-up--b301e252a4ce.zip",
+          "repo": "RezAIT00/the-city-stands-up",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "b301e252a4ce6f75ee313c6f64c069be8c965104"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/RezAIT00/the-city-stands-up"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://github.com/RezAIT00/the-city-stands-up",
+          "reply_url": "https://x.com/RezAIT00/status/2125597458910658724"
+        }
+      ]
+    },
+    {
+      "post_id": "2125766502985224495",
+      "post_url": "https://x.com/RezAIT00/status/2125766502985224495",
+      "title": "《Opus Creates》原帖",
+      "summary": "X 帖归于 5.6／Next，公开记录只证明请求 claude-opus-5-5，没有记录实际提供服务的模型。",
+      "author": "RezAIT00",
+      "group": "review",
+      "category": "归因冲突",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/9cd30d4ef2ec59a085c93efae0abd13ef1eaf39ef91fc235f6e2c7231c03fab0.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/RezAIT00--agent-demos--prompts-creates-everything--07d123413524.zip",
+          "repo": "RezAIT00/agent-demos",
+          "status": "archived",
+          "relation": "linked_generation_source",
+          "commit": "07d123413524b17f82089cda18b252fc2150d67b"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/RezAIT00/agent-demos",
+        "https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/creates-everything/generations/opus-5.5-claude-code/generation.json",
+        "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything",
+          "reply_url": "https://x.com/RezAIT00/status/2125767279900328055"
+        }
+      ]
+    },
+    {
+      "post_id": "2114585876160455057",
+      "post_url": "https://x.com/WaterrrMiao/status/2114585876160455057",
+      "title": "代码复刻 Kurzgesagt 风格讲解片",
+      "summary": "用 Opus 5.5 + HyperFrames Studio、全程代码复刻 Kurzgesagt 风格的约 11 分钟讲解片（作者称约 2 小时内完成）",
+      "author": "WaterrrMiao",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/a23333c2a59d312e7317d0cda9430948f4fcdd07f7d0e17e60ce49901eb48dae.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://hyperframes.dev/studio"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://hyperframes.dev/studio",
+          "reply_url": "https://x.com/WaterrrMiao/status/2114585879302029730"
+        }
+      ]
+    },
+    {
+      "post_id": "2106324239121100905",
+      "post_url": "https://x.com/viktoroddy/status/2106324239121100905",
+      "title": "GPT-6 Astra 与 Opus 5.5 的同提示词对照",
+      "summary": "同一提示词对比 GPT-6 Astra 与 Claude Opus 5.5 的生成结果（附演示）",
+      "author": "viktoroddy",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/1be0574e7b811112daa2fe56a8dc27f1368291eaf8f5e2741b743bd13b8bd3de.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2123507543544680797",
+      "post_url": "https://x.com/ivanainai/status/2123507543544680797",
+      "title": "三款模型的纯代码飞机场景",
+      "summary": "无预制 3D 资产、纯代码生成的飞机场景：对比 Opus 5.5、Gemini 4 Neon、GPT-6.2 Astra（帖内给出大致 API 成本）",
+      "author": "ivanainai",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b73be86e04a541134d3e771f698096e8510e25bdac4387f2320a3e474abaa36f.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2111109914055803222",
+      "post_url": "https://x.com/tripoai/status/2111109914055803222",
+      "title": "森林里漫步的鹿",
+      "summary": "森林里漫步的鹿：Tripo API 负责角色生成，Claude Opus 5.5 编写可交互环境，约 1 小时 vibe coded",
+      "author": "tripoai",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/88317d4eb863575eb1cd5a76a4b5a412348c96d85056db394f28e9eecc272d01.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2119527377109672111",
+      "post_url": "https://x.com/EnvolDev/status/2119527377109672111",
+      "title": "Three.js 三维场景对照",
+      "summary": "Claude Opus 5.5 对 GPT-6 Astra 的 Three.js 三维场景对比（帖内写了耗时与费用）",
+      "author": "EnvolDev",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/15b179b4bfcaf0202e47002f4cb4eee85cd77786ce82fc80e9422ed17debfb51.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2105311415636836842",
+      "post_url": "https://x.com/threeaus/status/2105311415636836842",
+      "title": "视频制作教程与演示",
+      "summary": "作者用 Opus 5.5 做了一批视频并写成教程，连讲解视频本身也是用 Opus 5.5 做的",
+      "author": "threeaus",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/7c7a1b7bce6a6a9c6656fd1eb6728b4f22c51df809d4dae1b24a882f7be87cbd.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2116566493999792324",
+      "post_url": "https://x.com/techartist_/status/2116566493999792324",
+      "title": "Trick or Treat 三维场景",
+      "summary": "受 Shirota 启发的 Trick or Treat 场景，用 Claude Opus 5.5 + Three.js 制作",
+      "author": "techartist_",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/7d96eee1f5f3bb814fa838ac58dc594ed5112f8bea1bdbf634cd47637fa0b022.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/trick-or-tear/index.html",
+          "bundle": "projects/web/bundles/trick-or-tear.zip",
+          "status": "saved",
+          "title": "Trick or Tear",
+          "source_url": "https://iamtechartist.com/trick-or-tear/",
+          "files": [
+            "projects/web/trick-or-tear/index.html",
+            "projects/web/trick-or-tear/assets/index-H80tkUGK.js",
+            "projects/web/trick-or-tear/assets/index-D-F44Jce.css",
+            "projects/web/trick-or-tear/assets/bagel-CB1T13M1.woff2",
+            "projects/web/trick-or-tear/assets/dmmono-DRMDZjhP.woff2",
+            "projects/web/trick-or-tear/assets/fraunces-CFFu7zhK.woff2",
+            "projects/web/trick-or-tear/assets/griffy-i6EZju_L.woff2",
+            "projects/web/trick-or-tear/assets/inter-BwkfbSeq.woff2",
+            "projects/web/trick-or-tear/assets/syne800-EehdNYzx.woff2",
+            "projects/web/trick-or-tear/favicon.ico",
+            "projects/web/trick-or-tear/favicon.svg",
+            "projects/web/trick-or-tear/apple-touch-icon.png",
+            "projects/web/trick-or-tear/site.webmanifest"
+          ],
+          "note": "The author's separate public demo frame, not the WordPress landing page. Saves published bundled client code, not unbundled source. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://iamtechartist.com/trick-or-tear/"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2102572196623487072",
+      "post_url": "https://x.com/higgsfield_ai/status/2102572196623487072",
+      "title": "Higgsfield 宇宙场景",
+      "summary": "只用一条提示词、用 Claude Opus 5.5 vibe coded 出的 Higgsfield 宇宙场景",
+      "author": "higgsfield_ai",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/28cc1eed20749b3adf9f962f072a8066280458e7e90deee9e0d836b6b8d34dff.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125269438115012808",
+      "post_url": "https://x.com/Haleeeemahh/status/2125269438115012808",
+      "title": "SkillSync 介绍视频",
+      "summary": "用 Opus 5.5 和预先保存的 Paper Trails skill 制作的 SkillSync 介绍视频",
+      "author": "Haleeeemahh",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cb8938cb4ee2a5b4b3a216c443f5073ea2c4097e42534118eb314cde753e3d7a.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2105227570862284961",
+      "post_url": "https://x.com/eryidebiji/status/2105227570862284961",
+      "title": "Obsidian 模板 Logo 动画",
+      "summary": "用 Opus 5.5 + Blender 为自己的 Obsidian 模板 Logo 做的小动画（作者称改了 82 次，并非 one-shot）",
+      "author": "eryidebiji",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b598721c9cc04f282c0097a43e9879004926685f0d061fb29535ebdb57513a11.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://21obsidian.com"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2114728309661851962",
+      "post_url": "https://x.com/__rockbiter/status/2114728309661851962",
+      "title": "用实测人口数据生成随机眼睛",
+      "summary": "基于实测人口数据、可用按钮随机生成的眼睛；Three.js + Claude Opus 5.5，161 次提交、4455 行 GLSL",
+      "author": "__rockbiter",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/random-eyes/index.html",
+          "bundle": "projects/web/bundles/random-eyes.zip",
+          "status": "saved",
+          "title": "Random-eyes",
+          "source_url": "https://random-eyes.vercel.app/",
+          "files": [
+            "projects/web/random-eyes/index.html",
+            "projects/web/random-eyes/apple-touch-icon.png",
+            "projects/web/random-eyes/assets/index-BBlOdKb3.js",
+            "projects/web/random-eyes/assets/index-WvMhlMbe.css",
+            "projects/web/random-eyes/assets/paramSchema-DdcvVU5c.js",
+            "projects/web/random-eyes/assets/populationPriors-B-WTmNax.js",
+            "projects/web/random-eyes/assets/preload-helper-BLdHbfdN.js",
+            "projects/web/random-eyes/favicon.ico",
+            "projects/web/random-eyes/icon-192.png",
+            "projects/web/random-eyes/assets/GSDevTools-CMlQ70Fa.js",
+            "projects/web/random-eyes/assets/devTools-Cbrltugo.js",
+            "projects/web/random-eyes/assets/pngMetadata-CfYo9b5v.js",
+            "projects/web/random-eyes/assets/presets-Mw9HXhNr.js",
+            "projects/web/random-eyes/assets/meshTree-CYDtzc0f.js",
+            "projects/web/random-eyes/assets/panel-DE4Nr-hR.js",
+            "projects/web/random-eyes/assets/presets-CHnL423p.js",
+            "projects/web/random-eyes/assets/tweakpane-B9yL4GGH.js"
+          ],
+          "note": "Archived the original public visual configurator HTML and the referenced Vite files, including its documented client population/parameter files. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://random-eyes.vercel.app/"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2111659007564026121",
+      "post_url": "https://x.com/lanshu/status/2111659007564026121",
+      "title": "账号解封失败的故事视频",
+      "summary": "用 Opus 5.5 做的账号解封失败故事视频（作者称下午就做完，对比此前用 Codex 迭代三天）",
+      "author": "lanshu",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/8ae4893d4eabd1126ff1b7867504beb109c39e8165cd2bbfd8bbe6595fbd89ed.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2121662880802046398",
+      "post_url": "https://x.com/kursormaxx/status/2121662880802046398",
+      "title": "爱国者 PAC-3 内部结构动画",
+      "summary": "用代码（无现成 3D 文件）拆解的爱国者 PAC-3 拦截弹内部结构",
+      "author": "kursormaxx",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/d4f5877e53565a6e4990b2ce407f41d650407bd59c3fda89864f360c4bf94132.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2117826069101502661",
+      "post_url": "https://x.com/thinkszyg/status/2117826069101502661",
+      "title": "《雪人》三十周年纪念 MV",
+      "summary": "范晓萱《雪人》三十周年纪念 MV：让 Claude Opus 5.5 写 Three.js，逐帧渲染，没有实拍",
+      "author": "thinkszyg",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/102b44c5163ab2ff0aae0ceed3dfb0317ea25abfeafc71f456e2a3c1849c8d65.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2122306022949957845",
+      "post_url": "https://x.com/nash9_09/status/2122306022949957845",
+      "title": "三维无人机拆解动画",
+      "summary": "一张图 + 一段脚本生成的三维无人机拆解动画，Claude Opus 5.5 + Three.js",
+      "author": "nash9_09",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "仅存原帖及证据链接",
+      "media_status": "metadata_unavailable",
+      "media_reason": "No matching X record through public embed, direct X and X oEmbed HTTP 404, FxEmbed HTTP 404, TikHub post detail HTTP 400.",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2116002264460705897",
+      "post_url": "https://x.com/hasibdreamer35/status/2116002264460705897",
+      "title": "三维海岛世界",
+      "summary": "约 3 小时用 Claude Opus 5.5 + Three.js 搭建的三维海岛世界（海浪、村庄、帆船等）",
+      "author": "hasibdreamer35",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/4bca7bf819f1bf3db7e8b9ba27178ec005738bb8f8add9426092c83df5e7c94b.jpg",
+        "media/files/ce00babe79507cfb3991094a1372c4983a5adc3a23d0c7a351ea0adc8b3a977d.jpg",
+        "media/files/9499f741db6c06f3f5b9a4a50c7c2badaae606da505373587736c4fda0082eca.jpg",
+        "media/files/9087f7014737b84a2777d8fdb7dcf42bcc4263b86ba111a7da0f8bac0ef4e955.jpg"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/mdhasibul35--lantern-isle--d50ac82ea2a1.zip",
+          "repo": "mdhasibul35/lantern-isle",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "d50ac82ea2a19c5e4248c7dddaddd64b0a2ed46a"
+        }
+      ],
+      "web_captures": [
+        {
+          "path": "projects/web/lantern-isle/index.html",
+          "bundle": "projects/web/bundles/lantern-isle.zip",
+          "status": "saved",
+          "title": "Lantern Isle",
+          "source_url": "https://mdhasibul35.github.io/lantern-isle/",
+          "files": [
+            "projects/web/lantern-isle/index.html",
+            "projects/web/lantern-isle/vendor/three/build/three.module.js",
+            "projects/web/lantern-isle/vendor/three/LICENSE"
+          ],
+          "note": "The author’s deployed HTML and pinned Three.js asset. Upstream source is also archived separately. ES modules require static HTTP serving; runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/mdhasibul35/lantern-isle",
+        "https://mdhasibul35.github.io/lantern-isle/"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2120720293417431310",
+      "post_url": "https://x.com/DadWhoBuilds/status/2120720293417431310",
+      "title": "Glasswood 玻璃森林",
+      "summary": "Glasswood：可交互的玻璃森林，按住吸气、松开让光波穿过树木；作者称 one-shot",
+      "author": "DadWhoBuilds",
+      "group": "appendix",
+      "category": "视频／3D",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/eff9056fd596ca5f2c0257b25f9865b22453136a6c15824f02b1b1d361c8d26e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/glasswood/index.html",
+          "bundle": "projects/web/bundles/glasswood.zip",
+          "status": "saved",
+          "title": "Glasswood",
+          "source_url": "https://superlative-selkie-28ad54.netlify.app/Glasswood.html",
+          "files": [
+            "projects/web/glasswood/index.html",
+            "projects/web/glasswood/vendor/three/build/three.module.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/controls/OrbitControls.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/shaders/CopyShader.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/postprocessing/Pass.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/shaders/OutputShader.js",
+            "projects/web/glasswood/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+            "projects/web/glasswood/vendor/three/LICENSE"
+          ],
+          "note": "Published scene and recursively linked Three.js modules. Optional fonts removed. ES modules require a static HTTP server; runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://superlative-selkie-28ad54.netlify.app/Glasswood.html"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2114173223281783215",
+      "post_url": "https://x.com/killahdev/status/2114173223281783215",
+      "title": "Roblox Simulator",
+      "summary": "用 Claude Opus 5.5 vibe coded 的 Roblox Simulator（动物和蛋素材包除外），作者称 3 天发布",
+      "author": "killahdev",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/745c0df33bae0b9d29230e6db46492a0b677fc7f456945d50f5870b61ebb1436.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2103622389573505119",
+      "post_url": "https://x.com/VORTEX_Promos/status/2103622389573505119",
+      "title": "赛博朋克肉鸽射击游戏",
+      "summary": "赛博朋克肉鸽射击游戏：Claude Opus 5.5 在 Claude Code 里经 MCP 调用 Meshy、Blender、ElevenLabs、Unity，从概念图做到可玩的 Windows 构建",
+      "author": "VORTEX_Promos",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/898e33bbc7256d4cb5f6b8356a31509e8a7723dd319883afddb57edd73223f2a.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2103669818926961133",
+      "post_url": "https://x.com/JaydenDavisNC/status/2103669818926961133",
+      "title": "Splatoon 风格的游戏与画廊",
+      "summary": "用 Claude Opus 5.5 做的 Splatoon 风格游戏与画廊，作者称将开源",
+      "author": "JaydenDavisNC",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/0257c5a00a993721ab4e0259339523d20e8350edb2f6240ee62f103550c2609d.jpg",
+        "media/files/2b714d07f726073ab3f4528f903ae6466dbc5610769ee3187afca6f1f72b9da5.jpg",
+        "media/files/f1c8d5209d06fa95427504b9b08bd2630383e2375dbf383932908c2fc06f0829.jpg",
+        "media/files/9ded99510bd77b0a691d7370e7a2cc0dc1b2086c2d78ba0008667c46f24eee18.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2121562182613967082",
+      "post_url": "https://x.com/Nenlyonis/status/2121562182613967082",
+      "title": "单 HTML 的可玩 3D 动漫 TPS",
+      "summary": "36 小时做出的可玩 3D 动漫 TPS，整个游戏打成一个 33 MB 离线 HTML；工具栈为 Fable 5.2 + Opus 5.5 + Tripo + Blender + GPT Image + Suno + Three.js，并非只用 Opus 5.5",
+      "author": "Nenlyonis",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b2454e2eea1436d7c9b74b51c332d79987f9da8bec7794ffa2312d9f1785004c.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2112619752606642371",
+      "post_url": "https://x.com/0xKense1/status/2112619752606642371",
+      "title": "可玩 3D 游戏原型",
+      "summary": "可玩 3D 游戏：绑定、动画和房间为代码生成，模型来自 Tripo；作者写了 2 天、31 次 Claude Code 会话",
+      "author": "0xKense1",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/a0e353c9e4d110209d8612eade1ebd48bf20addef14742057f0eb3cf4636fa36.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2116099540155768870",
+      "post_url": "https://x.com/hasibdreamer35/status/2116099540155768870",
+      "title": "SKYSHARD 可玩 3D 游戏",
+      "summary": "SKYSHARD：约 3 小时用 Three.js 和 Claude Opus 5.5 做的可玩 3D 游戏，帖内附试玩和源码链接",
+      "author": "hasibdreamer35",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2d557434f8ef0c662374b01b49624bcbba02fd97988306ca87d9b2b40c6a1288.jpg"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/mdhasibul35--skyshard--ccc9f9fba2dd.zip",
+          "repo": "mdhasibul35/skyshard",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "ccc9f9fba2dd05e68c8c53ef68f33f51348d696b"
+        }
+      ],
+      "web_captures": [
+        {
+          "path": "projects/web/skyshard/index.html",
+          "bundle": "projects/web/bundles/skyshard.zip",
+          "status": "saved",
+          "title": "SKYSHARD",
+          "source_url": "https://mdhasibul35.github.io/skyshard/",
+          "files": [
+            "projects/web/skyshard/index.html",
+            "projects/web/skyshard/vendor/three/build/three.min.js",
+            "projects/web/skyshard/vendor/three/LICENSE"
+          ],
+          "note": "Published game HTML and exact Three.js release. Optional fonts removed; runtime not executed. The upstream project repository is archived separately."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/mdhasibul35/skyshard",
+        "https://mdhasibul35.github.io/skyshard/"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2113321891322548580",
+      "post_url": "https://x.com/solotechdev/status/2113321891322548580",
+      "title": "纯代码手机游戏",
+      "summary": "手机游戏：代码由 Claude Opus 5.5 完成，语音和音效用 ElevenLabs，无游戏引擎和付费素材",
+      "author": "solotechdev",
+      "group": "appendix",
+      "category": "游戏／可玩原型",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/bed836ceb15c3fbc6181c2e918d83c957e621a49df762bb0ec1b9b5de408f941.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2114055708937421113",
+      "post_url": "https://x.com/kevin_t_ngo/status/2114055708937421113",
+      "title": "Pele 库的 JavaScript 图解",
+      "summary": "用 JavaScript 在 Pele 库上绘制的图表 / 图解，Made with Claude Opus 5.5",
+      "author": "kevin_t_ngo",
+      "group": "appendix",
+      "category": "网页／交互演示",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/44fb26df48e940538bc07c7e8c67d7ae34c6152fccaa946d3cc0a288f0f704bf.jpg",
+        "media/files/1a9feddb50b41987e86a8e74f6200f0f2087f6cd74f0dd95e6a985cbcecd2bd6.jpg",
+        "media/files/2739d6a142470a6be1435dafe299c2486fdcc087afedeccbad0f74a7b710c7c5.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://pele-art-diagrams.vercel.app/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://pele-art-diagrams.vercel.app/",
+          "reply_url": "https://x.com/kevin_t_ngo/status/2114063229970428177"
+        }
+      ]
+    },
+    {
+      "post_id": "2114717745443127698",
+      "post_url": "https://x.com/ann_nnng/status/2114717745443127698",
+      "title": "像素风互动作品集",
+      "summary": "可交互的像素风作品集网站（蝴蝶与花），made with Claude Opus 5.5",
+      "author": "ann_nnng",
+      "group": "appendix",
+      "category": "网页／交互演示",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/c2c2eb998c7d1753c1612ee1de3ea256f3629e66e95455f35cc171488e21ea26.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/butterfly-meadow/index.html",
+          "bundle": "projects/web/bundles/butterfly-meadow.zip",
+          "status": "partial",
+          "title": "Butterfly Meadow",
+          "source_url": "https://www.bubbbly.com/butterfly-meadow",
+          "files": [
+            "projects/web/butterfly-meadow/index.html",
+            "projects/web/butterfly-meadow/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_buildManifest.js",
+            "projects/web/butterfly-meadow/_next/static/Oebq-GIs2r0hYsJ5gy8-a/_ssgManifest.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/3869-e2a0f2be42f10a31.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/8fe9ca81-38bbccc8c60f0cb0.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/dafad590-e58b8486b7905780.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/framework-e46c28bb576a7e1f.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/main-f3f94ff53e000b1b.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/pages/_app-dc7ffb1340830197.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/pages/butterfly-meadow-a83feaf813c76236.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/polyfills-42372ed130431b0a.js",
+            "projects/web/butterfly-meadow/_next/static/chunks/webpack-0b26e37055082569.js",
+            "projects/web/butterfly-meadow/_next/static/css/4144ecfad0b338b1.css",
+            "projects/web/butterfly-meadow/android-icon-192x192.png",
+            "projects/web/butterfly-meadow/apple-icon-152x152.png",
+            "projects/web/butterfly-meadow/apple-icon-180x180.png",
+            "projects/web/butterfly-meadow/favicon-16x16.png",
+            "projects/web/butterfly-meadow/favicon-32x32.png",
+            "projects/web/butterfly-meadow/favicon-96x96.png",
+            "projects/web/butterfly-meadow/manifest.json"
+          ],
+          "note": "Archived public Next.js route response and directly referenced client bundles. Dynamic routes, Next image optimization and hosting runtime were not mirrored or tested."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://www.bubbbly.com/butterfly-meadow"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://www.bubbbly.com/butterfly-meadow",
+          "reply_url": "https://x.com/ann_nnng/status/2114718017062113358"
+        }
+      ]
+    },
+    {
+      "post_id": "2114542002142617626",
+      "post_url": "https://x.com/imbreakingblox/status/2114542002142617626",
+      "title": "Roblox 缩略图网站",
+      "summary": "用 Claude Opus 5.5 vibe coded 的 Roblox 缩略图网站，作者称约 2 天",
+      "author": "imbreakingblox",
+      "group": "appendix",
+      "category": "网页／交互演示",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/65fdf34f44d2c66a475cf8c987b814866d372a9f637dcc29cff160ff633e1113.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2114686833783382332",
+      "post_url": "https://x.com/uixhassan/status/2114686833783382332",
+      "title": "Mesa AI 的首页主视觉",
+      "summary": "Mesa AI 的 Hero 区块：Figma + Claude Opus 5.5，背景另用 nano banana 2.1",
+      "author": "uixhassan",
+      "group": "appendix",
+      "category": "网页／交互演示",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/f768673aeb0f4d41c2b4c777b3ef2f71ac9ba35bfc08f5fa62de9b92c41f1645.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://calendly.com/uixhassan"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://calendly.com/uixhassan",
+          "reply_url": "https://x.com/uixhassan/status/2114686840620081525"
+        }
+      ]
+    },
+    {
+      "post_id": "2119524077131981010",
+      "post_url": "https://x.com/KelvinOmoluyi/status/2119524077131981010",
+      "title": "科技公司官网",
+      "summary": "作者自己的科技公司官网：Claude Opus 5.5 + Three.js + Lenis",
+      "author": "KelvinOmoluyi",
+      "group": "appendix",
+      "category": "网页／交互演示",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/5dc0fc429892a320200c6cacbf8083c0192f972d4a2353a6407dcf809190c855.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2120140801619493000",
+      "post_url": "https://x.com/weswinder/status/2120140801619493000",
+      "title": "卡路里追踪应用",
+      "summary": "自己 vibe coded 的卡路里追踪应用，用来替代付费软件",
+      "author": "weswinder",
+      "group": "appendix",
+      "category": "应用",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/805d5bfd7a6e95b7bee39c51b86cb24a3a1ce5ccf39a4d726b3565e4f9f86412.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2106296299129823630",
+      "post_url": "https://x.com/tirthaexe/status/2106296299129823630",
+      "title": "Jotseed 想法管理应用",
+      "summary": "Jotseed：每日想法管理应用，Made with Claude Opus 5.5",
+      "author": "tirthaexe",
+      "group": "appendix",
+      "category": "应用",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/6a0dcfb897f45e133c6508c0b4b356d8c0961cb27ecfec6a1ecdda48480c8c15.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/jotseed/index.html",
+          "bundle": "projects/web/bundles/jotseed.zip",
+          "status": "partial",
+          "title": "Jotseed",
+          "source_url": "https://jotseed.com/",
+          "files": [
+            "projects/web/jotseed/index.html",
+            "projects/web/jotseed/apple-touch-icon.png",
+            "projects/web/jotseed/assets/index-DkYVn7w3.js",
+            "projects/web/jotseed/assets/index-DmeFycyP.css",
+            "projects/web/jotseed/favicon.ico",
+            "projects/web/jotseed/favicon.svg",
+            "projects/web/jotseed/manifest.json",
+            "projects/web/jotseed/assets/AppShell-mq0gvgF4.js",
+            "projects/web/jotseed/assets/Index-DGnRP1FC.js",
+            "projects/web/jotseed/assets/NotFound-D4tMGodN.js",
+            "projects/web/jotseed/assets/Privacy-Czp21PA9.js",
+            "projects/web/jotseed/assets/Settings-DpI1PAaD.js",
+            "projects/web/jotseed/assets/Terms-Qgwo7ydH.js",
+            "projects/web/jotseed/assets/WysiwygEditor-BHKC91-X.js",
+            "projects/web/jotseed/assets/motionFeatures-B7L_15wq.js",
+            "projects/web/jotseed/assets/DictationSetupDialog-DoT4AZG4.js",
+            "projects/web/jotseed/assets/LegalPage-CS8Ap5Ty.js",
+            "projects/web/jotseed/assets/MarkdownPreview-HzsADGAD.js",
+            "projects/web/jotseed/assets/OnboardingLayer-pQ41ssHN.js",
+            "projects/web/jotseed/assets/ReviewDeck-DIANaXOM.js",
+            "projects/web/jotseed/assets/TourThumb-CEtf2cBp.js",
+            "projects/web/jotseed/assets/arrow-left-1-RInApd.js",
+            "projects/web/jotseed/assets/dictationTarget-DlyGadbR.js",
+            "projects/web/jotseed/assets/features-animation-iipr8CXW.js",
+            "projects/web/jotseed/assets/index-3oDUaA30.js",
+            "projects/web/jotseed/assets/measure-CLFjuh7P.js",
+            "projects/web/jotseed/assets/noteTemplates-NyhAEjyC.js",
+            "projects/web/jotseed/assets/printNote-DH8wR43G.js",
+            "projects/web/jotseed/assets/switch-BWVy0C9t.js",
+            "projects/web/jotseed/assets/useNoteManager-kEttg33e.js",
+            "projects/web/jotseed/assets/voiceCommands-mkqeaCsY.js",
+            "projects/web/jotseed/assets/copy-Cwqq259J.js",
+            "projects/web/jotseed/assets/index-Cd5qq6hp.js",
+            "projects/web/jotseed/assets/motionFeatures-BWg9bH-p.js"
+          ],
+          "note": "Archived frontend shell and public linked client bundles where available. Backend, account data and service behavior are not mirrored. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://jotseed.com/"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://jotseed.com/",
+          "reply_url": "https://x.com/tirthaexe/status/2106296420584304757"
+        }
+      ]
+    },
+    {
+      "post_id": "2109013686203408655",
+      "post_url": "https://x.com/PCMag/status/2109013686203408655",
+      "title": "Windows 11 多设备切换方案",
+      "summary": "为解决 Windows 11 多显示器和接收器的问题，用 Claude Opus 5.5 vibe coded 的方案",
+      "author": "PCMag",
+      "group": "appendix",
+      "category": "应用",
+      "status_zh": "仅存原帖及证据链接",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://www.pcmag.com/opinions/microsoft-left-this-windows-bug-broken-for-10-years-i-fixed-it-in-an-afternoon",
+        "https://www.pcmag.com/opinions/microsoft-left-this-windows-bug-broken-for-10-years-i-fixed-it-in-an-afternoon?taid=6aca9bac8ff35e000139a4bf"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2118469887941030027",
+      "post_url": "https://x.com/0xCodez/status/2118469887941030027",
+      "title": "网页实时重设计浏览器扩展",
+      "summary": "基于 Claude Code CLI 的浏览器扩展：用 Opus 5.5 在任意网页上实时重设计，后开源",
+      "author": "0xCodez",
+      "group": "appendix",
+      "category": "工具",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b2fa8eeabc6f1da9381861d9a209fab9243bfad6fde3aaaaa93b31d924825a0f.mp4"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/0xCodez--redraft--26ec731a4c78.zip",
+          "repo": "0xCodez/redraft",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "26ec731a4c78deff5609b86e3797045ebfe99e94"
+        },
+        {
+          "path": "projects/github/0xCodez--redraft--v0.1.0--release.zip",
+          "repo": "0xCodez/redraft",
+          "status": "archived",
+          "relation": "official_release",
+          "commit": "26ec731a4c78deff5609b86e3797045ebfe99e94"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/0xCodez/redraft",
+        "https://getredraft.vercel.app"
+      ],
+      "same_author_reply_links": [
+        {
+          "url": "https://github.com/0xCodez/redraft",
+          "reply_url": "https://x.com/0xCodez/status/2118469890856120704"
+        }
+      ]
+    },
+    {
+      "post_id": "2115754048229933545",
+      "post_url": "https://x.com/MichaelSchuier/status/2115754048229933545",
+      "title": "自动调音插件",
+      "summary": "用 Opus 5.5 one-shot 做的自动调音（autotune）插件，并与音乐人一起继续打磨",
+      "author": "MichaelSchuier",
+      "group": "appendix",
+      "category": "工具",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/5232f1cf616f8e7764c358eda467ca68449b5c6251239b895739f8ff21d7086e.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2106020945462984798",
+      "post_url": "https://x.com/ann_nnng/status/2106020945462984798",
+      "title": "箔压风格卡片",
+      "summary": "用 Claude Opus 5.5 做的箔压风格卡片",
+      "author": "ann_nnng",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/cf3d92ba26887ad1428f62c9fc7ad4c662585bec2671f4354658a2dcc12179a5.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2116468079794545038",
+      "post_url": "https://x.com/ann_nnng/status/2116468079794545038",
+      "title": "万圣节贴纸包",
+      "summary": "用 Claude Opus 5.5 做的万圣节贴纸包",
+      "author": "ann_nnng",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/09cad749d14934f3a3f3d2fbbe0ad882a8b4151decbd869740acead715707663.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2105880513190007109",
+      "post_url": "https://x.com/WoodruffJared/status/2105880513190007109",
+      "title": "One Must Fall 2097 粉丝作品",
+      "summary": "为 One Must Fall 2097 粉丝制作的作品（正文只写 Made with Claude Opus 5.5，未写明是动画、页面还是其他媒介）",
+      "author": "WoodruffJared",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/4196666af04d6f6cc86287661d7ff871bed1c134600bf5da77fbe135134b4a96.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2116638949120647406",
+      "post_url": "https://x.com/devteamdrew/status/2116638949120647406",
+      "title": "万圣节主题作品",
+      "summary": "万圣节主题作品，Made with Claude Opus 5.5（正文未展开具体形态）",
+      "author": "devteamdrew",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/e16c14c096a4f16483204126c1a0de80471d11a621dd645d28dd34ea9c07b6ff.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2105654031570059335",
+      "post_url": "https://x.com/tirthaexe/status/2105654031570059335",
+      "title": "Joy of Building",
+      "summary": "Joy of Building，Made with Claude Opus 5.5（正文未展开具体形态）",
+      "author": "tirthaexe",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/07999df03affd84c84aa0038216e1c0e4d94042177b88548b0a3e86806697349.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2105398864652202332",
+      "post_url": "https://x.com/tirthaexe/status/2105398864652202332",
+      "title": "纸船 The Paper Boat",
+      "summary": "纸船 The Paper Boat，made with Claude Opus 5.5（正文未展开具体形态）",
+      "author": "tirthaexe",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/3af60b13526b133357ac291f4292d33759ec15ddd597de2a99340b5428832577.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2106123747036102812",
+      "post_url": "https://x.com/BennettWaisbren/status/2106123747036102812",
+      "title": "Does God answer back?",
+      "summary": "Does God answer back? Made with Claude Opus 5.5（正文未展开具体形态）",
+      "author": "BennettWaisbren",
+      "group": "appendix",
+      "category": "其他视觉",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/2c9c98f60efb5e2333be4588d8085e9091d1ded48655a85ddc435992d4d207e4.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125595392276607315",
+      "post_url": "https://x.com/chetaslua/status/2125595392276607315",
+      "title": "《海贼王》作者更正",
+      "summary": "原帖标题误称《一拳超人》，作者回复确认画面所指的是《海贼王》。",
+      "author": "chetaslua",
+      "group": "related",
+      "category": "作者说明",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--don-film--ce359eb2b66c.zip",
+          "repo": "ChetasLua/don-film",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "ce359eb2b66c11922188848b28f6915de12a2c89"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/don-film"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125701190872915996",
+      "post_url": "https://x.com/fluxxrider/status/2125701190872915996",
+      "title": "《The Last Boring Slide》作者提示词",
+      "summary": "作者在回复补充提示词及自述的 xhigh 路由情况。不是一件单独作品。",
+      "author": "fluxxrider",
+      "group": "related",
+      "category": "提示词与原作者回复",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/the-last-boring-slide/index.html",
+          "bundle": null,
+          "status": "saved",
+          "title": "The Last Boring Slide",
+          "source_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+          "files": [
+            "projects/web/the-last-boring-slide/index.html"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2126678247375307243",
+      "post_url": "https://x.com/jayypatel18/status/2126678247375307243",
+      "title": "《We Taught Sand to Talk》作者提示词",
+      "summary": "回复贴出了互动演示的单页 HTML 提示词，提示词中出现 5.5。未获得可验证的后台模型 ID。",
+      "author": "jayypatel18",
+      "group": "related",
+      "category": "提示词与原作者回复",
+      "status_zh": "项目文件或关联源码",
+      "media_status": "no_direct_media",
+      "media_reason": "source returned no directly attached public media",
+      "media_local": [],
+      "source_archives": [],
+      "web_captures": [
+        {
+          "path": "projects/web/we-taught-sand-to-talk/index.html",
+          "bundle": "projects/web/bundles/we-taught-sand-to-talk.zip",
+          "status": "saved",
+          "title": "We Taught Sand to Talk",
+          "source_url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5",
+          "files": [
+            "projects/web/we-taught-sand-to-talk/index.html",
+            "projects/web/we-taught-sand-to-talk/vendor/three/build/three.min.js",
+            "projects/web/we-taught-sand-to-talk/vendor/three/LICENSE"
+          ],
+          "note": "Genuine HTML delivered by the anonymous published Artifact view. The embedded app, not the Claude viewer shell, was saved. No session grant copied; optional fonts removed where applicable. Runtime not executed."
+        }
+      ],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125559502317461706",
+      "post_url": "https://x.com/Herolias/status/2125559502317461706",
+      "title": "写实 3D 龙的动画后续",
+      "summary": "同作者的动画后续，归于原帖展示的同一件作品，不重复计数。",
+      "author": "Herolias",
+      "group": "related",
+      "category": "作品后续",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/36d112a364c9380e9cce9e1749437224a93c8e2b95d8f81e5e67f540292d1aeb.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125203950232363354",
+      "post_url": "https://x.com/Herolias/status/2125203950232363354",
+      "title": "Minecraft Clone 原作者作品回复",
+      "summary": "原作者测试串内的作品回复，帮助确认被其他账号转述的同一原型来源。",
+      "author": "Herolias",
+      "group": "related",
+      "category": "提示词与原作者回复",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/473c7a3a0f0d72674fd2fd582b92900f0c765496f75aeb1e80cc665bca268d4b.jpg",
+        "media/files/d7b5f44cbc32586fdc714364b8ad7cdb285e6a2c4f24e2c4bf4dc8a8b2302566.jpg",
+        "media/files/a7402a573abaf0fdabeb338693e4748e0ecb8f3df2d334bb0303a165b3b84428.jpg",
+        "media/files/babefe83a21bd2556f0951ceb19aa6bb8acb9a31716a525349de3ff8deab2165.jpg",
+        "media/files/8b1eb377f4392ee2e5c59649a0ab802d7856b87a3ca0fa55f9185400becf1b6f.jpg",
+        "media/files/4c4622db73ce520a2d13c0c73634683c762643da048844f1eb0c3d64c1e0a248.jpg"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://claude.ai/artifact/2ZVNzZYcZ1bUUC1AY8zS3J"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2125226218362663193",
+      "post_url": "https://x.com/chetaslua/status/2125226218362663193",
+      "title": "《The Last Page》路由说明与截图",
+      "summary": "作者用截图说明路由。画面标的是 Opus 5.5 Extra 前端标签，不能用来确认后台服务模型。",
+      "author": "chetaslua",
+      "group": "related",
+      "category": "作者说明",
+      "status_zh": "项目文件或关联源码 + 媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/636175594f2f3ef2ed6edb0f52615d8ebeaea79b739cfbeda92c00643320c660.jpg"
+      ],
+      "source_archives": [
+        {
+          "path": "projects/github/ChetasLua--the-last-page--c41fef30b607.zip",
+          "repo": "ChetasLua/the-last-page",
+          "status": "archived",
+          "relation": "author_project",
+          "commit": "c41fef30b607a2498ee325f9549729d9a8e940c0"
+        }
+      ],
+      "web_captures": [],
+      "context_only": [],
+      "external_urls": [
+        "https://github.com/ChetasLua/the-last-page",
+        "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+        "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2117224839010459987",
+      "post_url": "https://x.com/chetaslua/status/2117224839010459987",
+      "title": "《The Last Page》更早同主题版本",
+      "summary": "有更早发布的同主题作品，但报告未把它认作相同视频。",
+      "author": "chetaslua",
+      "group": "related",
+      "category": "更早版本",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b2a33af5086ac6a6e129afded2c12030e067de6c3e0a0a9a04908f6a87f14242.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [
+        "https://github.com/ChetasLua/the-last-page"
+      ],
+      "external_urls": [
+        "https://github.com/ChetasLua/the-last-page/commit/c41fef30b607a2498ee325f9549729d9a8e940c0",
+        "https://github.com/ChetasLua/the-last-page/blob/c41fef30b607a2498ee325f9549729d9a8e940c0/PROMPT.md#2-mid-run"
+      ],
+      "same_author_reply_links": []
+    },
+    {
+      "post_id": "2124226316753162597",
+      "post_url": "https://x.com/chetaslua/status/2124226316753162597",
+      "title": "Fable 5.2《Daisy Bell》",
+      "summary": "《bide / Danny Boy》旧帖引用的另一首歌、另一支片，不是 Opus 5.6 案例。",
+      "author": "chetaslua",
+      "group": "related",
+      "category": "其他模型片例",
+      "status_zh": "仅取到原帖媒体",
+      "media_status": "downloaded",
+      "media_reason": null,
+      "media_local": [
+        "media/files/b92a5a37c30e914a1da47701512473c3e879ff529c5f6848eac7290db659d70e.mp4"
+      ],
+      "source_archives": [],
+      "web_captures": [],
+      "context_only": [
+        "https://github.com/ChetasLua/bide"
+      ],
+      "external_urls": [
+        "https://github.com/ChetasLua/bide/blob/d581a308b9ff88f1ce58b03de5167c1c658ad671/README.md#L72"
+      ],
+      "same_author_reply_links": []
+    }
+  ]
+}
