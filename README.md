@@ -1,8 +1,6 @@
 # Opus 5.6 灰度作品调研归档
 
-据创作者在 X 上的自述或推测，下面这 36 件作品用到了灰度测试中的 Claude Opus 5.6。有人用代码制作了《海贼王》的动画和配乐，有人把埃菲尔铁塔的施工过程做成可以逐帧回放的网页，还有人围绕轨道和引力设计了 12 关解谜游戏《PERIAPSIS》。
-
-[作品列表（36）](#作品列表) · [较早补录（10）](#较早补录) · [上一版保留（16）](#上一版保留) · [存疑与排除（21）](#存疑与排除) · [Opus 5.5 对照（39）](#opus-55-对照) · [补充引用（8）](#补充引用)
+多位创作者在 X 上分享了据称使用灰度版 Claude Opus 5.6 制作的作品。有人用代码制作了《海贼王》的动画和配乐，有人把埃菲尔铁塔的施工过程做成可以逐帧回放的网页，还有人围绕轨道和引力设计了 12 关解谜游戏《PERIAPSIS》。列表中也保留了其他模型的对照作品和作者的后续说明。
 
 ## 作品列表
 
@@ -402,8 +400,6 @@
   <img src="previews/2125620073448575345.gif" width="864" alt="纯代码像素画组 · 原图轮播">
 </picture>
 
-## 较早补录
-
 ### 风雨中的海上救援直升机
 
 作者称同任务 17／47 分钟。提示词为单页 HTML、WebGL2 与 Web Audio。晚些时候 X 用户 Klonzu 的上传是同一片，未另计。
@@ -513,8 +509,6 @@
   <source type="image/webp" srcset="previews/2125203763581370459.webp">
   <img src="previews/2125203763581370459.gif" width="864" alt="Minecraft Clone 网页原型 · 原图轮播">
 </picture>
-
-## 上一版保留
 
 ### 灰度测试对照演示
 
@@ -691,8 +685,6 @@ xhigh、零外部资产，用 Three.js 纯代码手搓跑车：左为自称灰�
   <source type="image/webp" srcset="previews/2125381249476821442.webp">
   <img src="previews/2125381249476821442.gif" width="864" alt="Three.js「蚁群」构建工作流 · 视频节选">
 </picture>
-
-## 存疑与排除
 
 ### 《The Tea Ride》原帖
 
@@ -925,8 +917,6 @@ X 帖归于 5.6／Next，公开记录只证明请求 claude-opus-5-5，没有记
   <img src="previews/2125766502985224495.gif" width="864" alt="《Opus Creates》原帖 · 视频节选">
 </picture>
 
-## Opus 5.5 对照
-
 ### 代码复刻 Kurzgesagt 风格讲解片
 
 用 Opus 5.5 + HyperFrames Studio、全程代码复刻 Kurzgesagt 风格的约 11 分钟讲解片（作者称约 2 小时内完成）
@@ -1061,7 +1051,7 @@ Claude Opus 5.5 对 GPT-6 Astra 的 Three.js 三维场景对比（帖内写了�
 
 ### 爱国者 PAC-3 内部结构动画
 
-用代码（无现成 3D 文件）拆解的爱国者 PAC-3 拦截弹内部结构。
+这条 Opus 5.5 案例用代码制作了爱国者 PAC-3 拦截弹的内部结构动画，作者称没有使用现成的 3D 文件。
 
 作者　Kursor（kursormaxx）　·　原帖　[x.com/kursormaxx/status/2121662880802046398](https://x.com/kursormaxx/status/2121662880802046398)
 
@@ -1094,7 +1084,7 @@ Claude Opus 5.5 对 GPT-6 Astra 的 Three.js 三维场景对比（帖内写了�
 
 ### Glasswood 玻璃森林
 
-Glasswood：可交互的玻璃森林，按住吸气、松开让光波穿过树木；作者称 one-shot。
+按住吸气，松开后光波会穿过玻璃树林。作者称这片互动森林是用 Opus 5.5 一次生成的。
 
 作者　Dad Who Builds 👨‍💻🚀（DadWhoBuilds）　·　原帖　[x.com/DadWhoBuilds/status/2120720293417431310](https://x.com/DadWhoBuilds/status/2120720293417431310)
 
@@ -1149,7 +1139,7 @@ Glasswood：可交互的玻璃森林，按住吸气、松开让光波穿过树�
 
 ### 可玩 3D 游戏原型
 
-可玩 3D 游戏：绑定、动画和房间为代码生成，模型来自 Tripo；作者写了 2 天、31 次 Claude Code 会话。
+这款 Opus 5.5 游戏原型用代码生成绑定、动画和房间，模型来自 Tripo。作者记录了两天内的 31 次 Claude Code 会话。
 
 作者　Kensei（0xKense1）　·　原帖　[x.com/0xKense1/status/2112619752606642371](https://x.com/0xKense1/status/2112619752606642371)
 
@@ -1237,7 +1227,7 @@ Mesa AI 的 Hero 区块：Figma + Claude Opus 5.5，背景另用 nano banana 2.1
 
 ### 卡路里追踪应用
 
-自己 vibe coded 的卡路里追踪应用，用来替代付费软件。 下图依次展示原图全貌与局部。
+作者用 Opus 5.5 为自己做了一款记录卡路里的应用，以替代原先的付费软件。下图依次展示原图全貌与局部。
 
 作者　Wes Winder（weswinder）　·　原帖　[x.com/weswinder/status/2120140801619493000](https://x.com/weswinder/status/2120140801619493000)
 
@@ -1356,8 +1346,6 @@ Does God answer back? Made with Claude Opus 5.5（正文未展开具体形态）
   <img src="previews/2106123747036102812.gif" width="451" alt="Does God answer back? · 视频节选">
 </picture>
 
-## 补充引用
-
 ### 《海贼王》作者更正
 
 原帖标题误称《一拳超人》，作者回复确认画面所指的是《海贼王》。 下方动图展示这条回复所指的作品。
@@ -1446,13 +1434,18 @@ Does God answer back? Made with Claude Opus 5.5（正文未展开具体形态）
   <img src="previews/2124226316753162597.gif" width="864" alt="Fable 5.2《Daisy Bell》 · 视频节选">
 </picture>
 
-## 仅有原帖链接的两条记录
+### 三维无人机拆解动画
 
-- 三维无人机拆解动画 · nash9\_09 · [x.com/nash9_09/status/2122306022949957845](https://x.com/nash9_09/status/2122306022949957845)
-- Windows 11 多设备切换方案 · PCMag · [x.com/PCMag/status/2109013686203408655](https://x.com/PCMag/status/2109013686203408655)
+作者用一张参考图和一段脚本，借助 Opus 5.5 和 Three.js 做出了三维无人机拆解动画。
 
-## 调研资料
+作者　nash9\_09　·　原帖　[x.com/nash9_09/status/2122306022949957845](https://x.com/nash9_09/status/2122306022949957845)
+
+### Windows 11 多设备切换方案
+
+作者用 Opus 5.5 为自己的 Windows 11 多显示器和接收器配置做了一套切换方案。
+
+作者　PCMag　·　原帖　[x.com/PCMag/status/2109013686203408655](https://x.com/PCMag/status/2109013686203408655)
+
+---
 
 [调研报告](report.md) · [逐帖归档清单](ARCHIVE.md) · [HTML 索引](opus56-archive.html) · [机器可读索引](archive-index.json)
-
-报告更新于 2026 年 11 月 30 日。完整索引共 132 条帖文，其中 62 条正文、41 条 Opus 5.5 对照、21 条存疑或排除，另有 8 条补充引用。
