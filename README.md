@@ -1,180 +1,1458 @@
 # Opus 5.6 灰度作品调研归档
 
-130 条有归档文件的 X 帖子。点动图看原素材或互动网页，点原帖地址查看发布者的说明。正文 62 条里的模型版本来自作者自述或推测。
+收录 130 条有影像或项目文件可查的 X 帖子。正文 62 条里的模型版本来自发帖人的自述或推测。
 
-[本轮新增 36](#本轮新增) · [较早补录 10](#较早补录) · [上一版保留 16](#上一版保留) · [存疑与排除 21](#存疑与排除) · [Opus 5.5 对照 39](#opus-55-对照) · [补充引用 8](#补充引用)
+[本轮新增（36）](#本轮新增) · [较早补录（10）](#较早补录) · [上一版保留（16）](#上一版保留) · [存疑与排除（21）](#存疑与排除) · [Opus 5.5 对照（39）](#opus-55-对照) · [补充引用（8）](#补充引用)
 
 ## 本轮新增
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/6eeda24f522693053a89638bac4d880e5ef9012d758d51d9f434314a87808c66.mp4"><img src="previews/2125639426416202093.webp" alt="递归自我改进（RSI）科普短片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>001 · 递归自我改进（RSI）科普短片</strong>　视频／3D<br>作者在回复给出提示词，称一次生成，出片约一小时，部分场景另用本机显卡渲染。<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2125639426416202093">x.com/fluxxrider/status/2125639426416202093</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125639267917729792/vid/avc1/640x360/bkuwGehSzlsUv16d.mp4">X 原视频</a> |
-| <a href="media/files/5bfcea08ef5aa9e445b6ff05436833ce6f20fdf42ef1ea826702ce15f7f95a12.mp4"><img src="previews/2125590864043082001.webp" alt="《海贼王》纯代码动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>002 · 《海贼王》纯代码动画</strong>　视频／3D<br>作者称歌曲和画面都是代码。原帖误写《一拳超人》，作者回复及仓库均确认为《海贼王》。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125590864043082001">x.com/chetaslua/status/2125590864043082001</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125590688180113408/vid/avc1/640x360/mJcQWYxW0bpnWjcv.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/don-film/tree/ce359eb2b66c11922188848b28f6915de12a2c89">源码 · ChetasLua/don-film</a> |
-| <a href="media/files/3ac9a7ddb08472871c74408024e36ace8788d70c0ee22cefded3253e1d4f0656.mp4"><img src="previews/2126671870447817084.webp" alt="雪地铲雪车 Three.js 对照 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>003 · 雪地铲雪车 Three.js 对照</strong>　视频／3D<br>作者报自称 5.6 版 37 分钟、GPT-6.2 Astra 版 20 分钟。<br>发帖 <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 原帖 <a href="https://x.com/pr0mptcat/status/2126671870447817084">x.com/pr0mptcat/status/2126671870447817084</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126671716277420032/vid/avc1/720x898/em1Y5tw0LQnEkjcJ.mp4">X 原视频</a> |
-| <a href="media/files/0364de51ee39b8c47f96057dfcc57c600c69904a060e71a61abed98f7069bdac.mp4"><img src="previews/2125591947649876297.webp" alt="让模型自己展示动画能力 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>004 · 让模型自己展示动画能力</strong>　视频／3D<br>作者贴出所生成的代码动效，没有另指同一作者的演示文稿。<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2125591947649876297">x.com/fluxxrider/status/2125591947649876297</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125591529897238528/vid/avc1/1280x720/jrWjUhASWktGcUkR.mp4">X 原视频</a> |
-| <a href="media/files/a6384e874838afc4488042d0fc6249ef741c769047f80422b10b8d02a0204d39.mp4"><img src="previews/2126435377409921507.webp" alt="Blender 做的「人在模拟中使用 Claude」短片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>005 · Blender 做的「人在模拟中使用 Claude」短片</strong>　视频／3D<br>作者称全部用代码、没有手点 Blender，片内有两个玩法演示，不当成可试玩游戏。<br>发帖 <a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 原帖 <a href="https://x.com/ChrisGPT/status/2126435377409921507">x.com/ChrisGPT/status/2126435377409921507</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126427880217292800/vid/avc1/1280x720/zG3py1N3ehXm6g-B.mp4">X 原视频</a> |
-| <a href="media/files/2e214c7c23102bf4d7769c89c8a97166eed7aa3c583728c85aadb226bb32c463.mp4"><img src="previews/2126790233543123361.webp" alt="夜间跑道客机对照 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>006 · 夜间跑道客机对照</strong>　视频／3D<br>作者报自称 5.6 版 26 分钟、5.5 版 13 分钟。11 月 30 日出现的转传不重复计数。<br>发帖 <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 原帖 <a href="https://x.com/pr0mptcat/status/2126790233543123361">x.com/pr0mptcat/status/2126790233543123361</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126764248457969664/vid/avc1/720x898/0B0XBbAgL0riBK3q.mp4">X 原视频</a> |
-| <a href="media/files/a1523fcef7dad52c0748b0feb199501baabac0a395f2f41e75a78de44971b00e.mp4"><img src="previews/2125578816529805529.webp" alt="《编辑现实》纯代码短片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>007 · 《编辑现实》纯代码短片</strong>　视频／3D<br>作者让模型做一段编辑现实的影像，原帖展示转场和运镜。<br>发帖 <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · 原帖 <a href="https://x.com/pankajkumar_dev/status/2125578816529805529">x.com/pankajkumar_dev/status/2125578816529805529</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125578333966733312/vid/avc1/1280x720/QNiR9Y6MlVAHU-aN.mp4">X 原视频</a> |
-| <a href="media/files/3e6accd864af6d244a891047da885fafe9f1c56dc90a2bf2dc92b39e8b3d2d4a.mp4"><img src="previews/2125651441322733608.webp" alt="巨型机械角色 Three.js 动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>008 · 巨型机械角色 Three.js 动画</strong>　视频／3D<br>同一作品的无色稿和上色稿，作者称没有外部素材，合计一项。<br>发帖 <a href="https://x.com/RezAIT00">@RezAIT00</a> · 原帖 <a href="https://x.com/RezAIT00/status/2125651441322733608">x.com/RezAIT00/status/2125651441322733608</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125650930838183936/vid/avc1/1280x720/Ni8QSXR0OwVurMhN.mp4">X 原视频 1</a> · <a href="https://video.twimg.com/amplify_video/2125650954099822592/vid/avc1/1280x720/ifAHgNiUCKNoWaB-.mp4">X 原视频 2</a> |
-| <a href="media/files/b41020ade53ee59300ea7ddbcac3b9a1838b29418e1f0d044be40cb47f03853e.mp4"><img src="previews/2126806687852150815.webp" alt="Blender 青铜头盔对照 · 视频节选" width="179"></a><br><sub>视频节选</sub> | <strong>009 · Blender 青铜头盔对照</strong>　视频／3D<br>作者展示同参考下的两种材质效果，报自称 5.6 版 46 分钟、GPT-6.2 Astra 版 32 分钟，与尖刺头盔不是同一参考。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2126806687852150815">x.com/N1njaCodex/status/2126806687852150815</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126806601046605824/vid/avc1/720x842/rDM7YXM1rPbvEvAd.mp4">X 原视频</a> |
-| <a href="media/files/fdd1bb3161d56546be116848291564cb2396110cdd887382601f2f538054e0bf.mp4"><img src="previews/2125768540800311688.webp" alt="夕阳水面上的机械与怪兽动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>010 · 夕阳水面上的机械与怪兽动画</strong>　视频／3D<br>作者称以 Python 逐帧绘制，没有图像或视频生成模型。<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125768540800311688">x.com/LeeLinAI123/status/2125768540800311688</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125768450328891392/vid/avc1/1280x720/2NEcL-5Hhp-_K2Tn.mp4">X 原视频</a> |
-| <a href="media/files/aa5b864ba7a485a703707137f14e1c142c2bd4d4149877acaf503b23898c11de.mp4"><img src="previews/2126328315602452812.webp" alt="夜空飞行画面对照 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>011 · 夜空飞行画面对照</strong>　视频／3D<br>作者报自称 5.6 单跑 45 分钟，Fable 5.2 加 GPT-6.2 Astra 为 83 分钟，分工不同，不能当公平测速。<br>发帖 <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 原帖 <a href="https://x.com/pr0mptcat/status/2126328315602452812">x.com/pr0mptcat/status/2126328315602452812</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126328118180782080/vid/avc1/720x898/u21ofv9PxnppCzaQ.mp4">X 原视频</a> |
-| <a href="media/files/dcd6a638f5f44a4d0a58b74e877d17aeb60dda1dd4f0f5d1060001bcfa43078b.mp4"><img src="previews/2127084673738133825.webp" alt="冻雨夜路撒盐车对照 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>012 · 冻雨夜路撒盐车对照</strong>　视频／3D<br>作者报自称 5.6 版 47 分钟、5.5 版 14 分钟。转传以此帖为准。<br>发帖 <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 原帖 <a href="https://x.com/pr0mptcat/status/2127084673738133825">x.com/pr0mptcat/status/2127084673738133825</a><br>来源　<a href="https://video.twimg.com/amplify_video/2127081151185514496/vid/avc1/720x898/feyrdLERvvAty8Yh.mp4">X 原视频</a> |
-| <a href="media/files/7cf08cce00b9789975a6c38e1a4577b6f1cf8098f9b4600290e55469c6039ffe.mp4"><img src="previews/2126775685859721314.webp" alt="《DYNAMO》50 秒手绘风动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>013 · 《DYNAMO》50 秒手绘风动画</strong>　视频／3D<br>作者称用多个代理逐帧生成，公开仓库有源码和正片，和存疑的《BLACKOUT》不同。<br>发帖 <a href="https://x.com/anstapnever">@anstapnever</a> · 原帖 <a href="https://x.com/anstapnever/status/2126775685859721314">x.com/anstapnever/status/2126775685859721314</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126768934246629376/vid/avc1/1280x720/UluXDct96zqjT8EM.mp4">X 原视频</a> · <a href="https://github.com/anstapnever/dynamo/tree/e1fbabd1d9d7221d10cba36b33becd7c468e4b3f">源码 · anstapnever/dynamo</a> |
-| <a href="media/files/784213c00e8040a8fcb52822af737b3c82d6cc35b69d10f368100bdf34a8c4ec.mp4"><img src="previews/2125766986344862095.webp" alt="日本安宅船 · 视频节选" width="170"></a><br><sub>视频节选</sub> | <strong>014 · 日本安宅船</strong>　视频／3D<br>与自称 5.5 的版本用同一提示词，作者同时保留「如果这真是 5.6」的限定。<br>发帖 <a href="https://x.com/vib3coded">@vib3coded</a> · 原帖 <a href="https://x.com/vib3coded/status/2125766986344862095">x.com/vib3coded/status/2125766986344862095</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125766882103799808/vid/avc1/720x884/wzCvmjWsdF9EWs9j.mp4">X 原视频</a> |
-| <a href="media/files/ad4ad70ebaed02664fa410d1d2d577ff1057f86cb495ee7645e7060281a8b17b.mp4"><img src="previews/2126661030931505641.webp" alt="Blender 办公室漫游 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>015 · Blender 办公室漫游</strong>　视频／3D<br>作者称用一条提示词约一小时完成布局、家具和场景，提示词放在回复。<br>发帖 <a href="https://x.com/exploraX_">@exploraX_</a> · 原帖 <a href="https://x.com/exploraX_/status/2126661030931505641">x.com/exploraX_/status/2126661030931505641</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126659465759895552/vid/avc1/1280x720/xESRAvWeZmOdGEjk.mp4">X 原视频</a> |
-| <a href="media/files/f15e5875e94e47d45ab9995079d9ff5131efce0d33547fab22c4bab7b16fa618.mp4"><img src="previews/2126381294569292123.webp" alt="DeLorean 跑车的 Blender 对照 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>016 · DeLorean 跑车的 Blender 对照</strong>　视频／3D<br>作者称模型写 Python 驱动 Blender、未手动操作或使用现成 3D 资产，5.6 路由版 21 分钟，另有方法模板。<br>发帖 <a href="https://x.com/noclipepe">@noclipepe</a> · 原帖 <a href="https://x.com/noclipepe/status/2126381294569292123">x.com/noclipepe/status/2126381294569292123</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126378780633485313/vid/avc1/720x720/t2xEkzA0lZ2DQtAa.mp4">X 原视频</a> · <a href="https://github.com/noclipepe/blender-ai-autopilot/tree/e2413747014967eb28af61ca8fd949a967a74d65">工作流模板 · noclipepe/blender-ai-autopilot</a> |
-| <a href="media/files/9294c630914c220f676e81c43a2f39564908c57ca2fbc6b3912471d8b5184989.mp4"><img src="previews/2127073670430445753.webp" alt="Blender 大型货机同提示词对照 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>017 · Blender 大型货机同提示词对照</strong>　视频／3D<br>作者称获取早期访问，报自称 5.6 版 44 分钟，Fable 5.2 版 75 分钟且额外迭代 11 轮。<br>发帖 <a href="https://x.com/andreysuperior">@andreysuperior</a> · 原帖 <a href="https://x.com/andreysuperior/status/2127073670430445753">x.com/andreysuperior/status/2127073670430445753</a><br>来源　<a href="https://video.twimg.com/amplify_video/2127073490285002752/vid/avc1/1280x720/U_iMzUxP67w0i7n1.mp4">X 原视频</a> |
-| <a href="media/files/16ff5532ce36bcd97ca146ff43e1b252b521e449d5476d35dcb5b29262a4977f.mp4"><img src="previews/2126689636147765736.webp" alt="Blender 武士建模对照 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>018 · Blender 武士建模对照</strong>　视频／3D<br>同提示词和参考，作者报自称 5.6 版 60 分钟、15.90 美元，Fable 5.2 版 115 分钟、33.97 美元。<br>发帖 <a href="https://x.com/andreysuperior">@andreysuperior</a> · 原帖 <a href="https://x.com/andreysuperior/status/2126689636147765736">x.com/andreysuperior/status/2126689636147765736</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126689550592270336/vid/avc1/720x1280/-9ddh1L6MNSJYyc9.mp4">X 原视频</a> |
-| <a href="media/files/19f5094b5d4d49a850a2e8df3ab24e6d0e4b768eddd2d487bbc842f1f25a9c9f.mp4"><img src="previews/2125747485029306424.webp" alt="苍鹭指挥贝多芬《田园》 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>019 · 苍鹭指挥贝多芬《田园》</strong>　视频／3D<br>作者称使用 Python，让闪电配合节拍。虽引用前作，原帖附的是不同视频。<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125747485029306424">x.com/LeeLinAI123/status/2125747485029306424</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125747284625211392/vid/avc1/1280x720/AQUU3TAlth5Y9i-A.mp4">X 原视频</a> |
-| <a href="media/files/3412597faff8cf1e7618dbe014a320e48488d1de30838a8b7b8579e7ebb86717.mp4"><img src="previews/2127007209557045563.webp" alt="Blender 深红角斗士头盔对照 · 视频节选" width="179"></a><br><sub>视频节选</sub> | <strong>020 · Blender 深红角斗士头盔对照</strong>　视频／3D<br>另一组参考和成品，作者报自称 5.6 版 52 分钟、GPT-6.2 Astra 版 29 分钟。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2127007209557045563">x.com/N1njaCodex/status/2127007209557045563</a><br>来源　<a href="https://video.twimg.com/amplify_video/2127007177768312832/vid/avc1/720x842/0zXfdXYYcnyxCMlx.mp4">X 原视频</a> |
-| <a href="media/files/cd0f92f8109558950cf726ec5a6ca489046cdbdd1690177b7588abaa186a8d15.mp4"><img src="previews/2125995142842593766.webp" alt="JavaScript 逐帧绘制短片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>021 · JavaScript 逐帧绘制短片</strong>　视频／3D<br>作者称没有使用图像或视频生成模型。原帖附新的独立视频。<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125995142842593766">x.com/LeeLinAI123/status/2125995142842593766</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125994783109754881/vid/avc1/1280x720/G91qt4I8QscNS7MT.mp4">X 原视频</a> |
-| <a href="media/files/5fe86d2f0400d98ea47e916732a502f0019d33f453541a5b40d31ae0ffa5771b.mp4"><img src="previews/2126477464712904994.webp" alt="儿童画变成跳动的毛绒老鼠 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>022 · 儿童画变成跳动的毛绒老鼠</strong>　视频／3D<br>作者称用儿童画作参考，15 分钟生成演示，保留大眼睛和手绘尾巴。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2126477464712904994">x.com/N1njaCodex/status/2126477464712904994</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126477397755109376/vid/avc1/720x1280/DGT9g3ShG-lOF3m0.mp4">X 原视频</a> |
-| <a href="media/files/84d9c43771cc6aadc2977949f263b305e0f2d79813dde95aa35f1c8dcd748385.mp4"><img src="previews/2126609502170485147.webp" alt="Three.js 可翻页立体书 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>023 · Three.js 可翻页立体书</strong>　视频／3D<br>使用同一提示词且不加载现成资产，作者报自称 5.6 版 49 分钟，GPT-6.2 Astra 版 21 分钟。<br>发帖 <a href="https://x.com/noclipepe">@noclipepe</a> · 原帖 <a href="https://x.com/noclipepe/status/2126609502170485147">x.com/noclipepe/status/2126609502170485147</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126609337938223104/vid/avc1/720x720/QQQjwIMhOyCBj0jM.mp4">X 原视频</a> |
-| <a href="media/files/9db9ab981bb6f611553714c8ade2a9b5f496b15811519c5b34e1c03c279c1cf0.mp4"><img src="previews/2126658066963927525.webp" alt="儿童画变成长颈毛绒狮子 · 视频节选" width="125"></a><br><sub>视频节选</sub> | <strong>024 · 儿童画变成长颈毛绒狮子</strong>　视频／3D<br>作者展示另一张儿童画及相应的 3D 成品，报 15 分钟。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2126658066963927525">x.com/N1njaCodex/status/2126658066963927525</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126658021883293696/vid/avc1/720x1204/b4oVzsaOxXG0_Wap.mp4">X 原视频</a> |
-| <a href="media/files/27edca61b8f1fb3c454760a3b4a4948d4fb7466a0fb89995a3e2a1c8d8975983.mp4"><img src="previews/2126253248155705814.webp" alt="Blender 防毒面具雕刻对照 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>025 · Blender 防毒面具雕刻对照</strong>　视频／3D<br>两版使用同一参考和提示词，两段展示附在同一原帖。<br>发帖 <a href="https://x.com/noclipepe">@noclipepe</a> · 原帖 <a href="https://x.com/noclipepe/status/2126253248155705814">x.com/noclipepe/status/2126253248155705814</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126253200822894592/vid/avc1/720x720/hlMaw_S7_TkNN95y.mp4">X 原视频</a> |
-| <a href="media/files/18d22dbeba4a55711df6722cacacd1ef78a4e1fdfc19fef317e8c8e639eed9e6.mp4"><img src="previews/2125709018320769326.webp" alt="深海教堂与黄铜潜艇 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>026 · 深海教堂与黄铜潜艇</strong>　视频／3D<br>作者称 Python 和 Blender 生成画面，没有用图像或视频模型。<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125709018320769326">x.com/LeeLinAI123/status/2125709018320769326</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125708863047430144/vid/avc1/1280x720/kiM6eVGt5mt_iW6W.mp4">X 原视频</a> |
-| <a href="media/files/ab754709e9931ac7dfbcc564d7ce47a8a7df8a1bcf827823ca4810aeb6573d2b.mp4"><img src="previews/2127134354958668129.webp" alt="Blender 白色尖刺头盔对照 · 视频节选" width="182"></a><br><sub>视频节选</sub> | <strong>027 · Blender 白色尖刺头盔对照</strong>　视频／3D<br>作者称给两模型同一参考，报自称 5.6 版 43 分钟、GPT-6.2 Astra 版 29 分钟。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2127134354958668129">x.com/N1njaCodex/status/2127134354958668129</a><br>来源　<a href="https://video.twimg.com/amplify_video/2127134292878708736/vid/avc1/720x826/uVNy3_Ge0wYBvyMb.mp4">X 原视频</a> |
-| <a href="media/files/d16c375b04e5718c31c457532f24ea2e6abecb2c6e333ba0acad7be7083c8083.mp4"><img src="previews/2125697347749589023.webp" alt="Vox 风格地图解说动画 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>028 · Vox 风格地图解说动画</strong>　视频／3D<br>作者称一条提示词加旁白完成，原帖分享做法。<br>发帖 <a href="https://x.com/anstapnever">@anstapnever</a> · 原帖 <a href="https://x.com/anstapnever/status/2125697347749589023">x.com/anstapnever/status/2125697347749589023</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125692854924410880/vid/avc1/720x1280/tOSUX8AqwzF6Cxqn.mp4">X 原视频</a> |
-| <a href="media/files/22738dc8b351233b077dc141b7094acf34fab643ce02174426fbb3d1b0bad988.mp4"><img src="previews/2125935039338955119.webp" alt="埃菲尔铁塔施工过程 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>029 · 埃菲尔铁塔施工过程</strong>　视频／3D<br>中文原帖展示零外部资产、零贴图的单页 HTML 逐帧回放。<br>发帖 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 原帖 <a href="https://x.com/qingzhoucloud/status/2125935039338955119">x.com/qingzhoucloud/status/2125935039338955119</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125933143165390848/vid/avc1/914x720/GRZh-9eSRGXFeeJC.mp4">X 原视频</a> |
-| <a href="media/files/3e2140ece1bee6fe2653669f2c27e347cb912a4aa8202c0d259bd402f593a948.mp4"><img src="previews/2125571095298453797.webp" alt="纯代码演唱《Daisy Bell》 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>030 · 纯代码演唱《Daisy Bell》</strong>　视频／3D<br>作者称用 Python 合成歌声，视频与声音都由代码生成。与 ChetasLua 的同曲作品不是同一条。<br>发帖 <a href="https://x.com/Herolias">@Herolias</a> · 原帖 <a href="https://x.com/Herolias/status/2125571095298453797">x.com/Herolias/status/2125571095298453797</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125566914168537088/vid/avc1/638x360/bsjYB6QzY9EQXbrM.mp4?tag=14">X 原视频</a> |
-| <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="previews/2125622238481371372.webp" alt="《The Last Boring Slide》互动演示 · 归档网页实录" width="240"></a><br><sub>归档网页实录</sub> | <strong>031 · 《The Last Boring Slide》互动演示</strong>　网页／交互演示<br>围绕「让演示文稿自我更新」设计的互动网页，作者在回复补了提示词及 xhigh 路由自述。<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2125622238481371372">x.com/fluxxrider/status/2125622238481371372</a><br>来源　<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">网页来源 · claude.ai</a> |
-| <a href="https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&amp;v=5"><img src="previews/2126678246100234372.webp" alt="《We Taught Sand to Talk》互动演示 · 归档网页实录" width="240"></a><br><sub>归档网页实录</sub> | <strong>032 · 《We Taught Sand to Talk》互动演示</strong>　网页／交互演示<br>从沙粒讲到 AI 芯片，共 12 个互动段落。措辞沿用热门演示帖的句式，但 Artifact ID 不同，作者在回复贴了自己的单页 HTML 提示词。提示词里出现 5.5 字样，本轮未获得可验的后台模型 ID。<br>发帖 <a href="https://x.com/jayypatel18">@jayypatel18</a> · 原帖 <a href="https://x.com/jayypatel18/status/2126678246100234372">x.com/jayypatel18/status/2126678246100234372</a><br>来源　<a href="https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&amp;v=5">网页来源 · claude.ai</a> |
-| <a href="media/files/092e165ba6c8ea1fbe893798e583a1109311d52d26713730b097e90bd80f296a.mp4"><img src="previews/2125982268414136472.webp" alt="《PERIAPSIS》轨道重力解谜 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>033 · 《PERIAPSIS》轨道重力解谜</strong>　游戏／可玩原型<br>作者说是「疑似 Opus 5.6」，不是明确识别出的版本。公开站点有 12 关。<br>发帖 <a href="https://x.com/gosrum">@gosrum</a> · 原帖 <a href="https://x.com/gosrum/status/2125982268414136472">x.com/gosrum/status/2125982268414136472</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125980938706505729/vid/avc1/764x360/7-031fmImsWzEkIa.mp4">X 原视频</a> · <a href="https://periapsis.robustonian.com/">网页来源 · periapsis.robustonian.com</a> |
-| <a href="media/files/358f9fa42b67d73b0f7a6f4f35ada15e03c87b7fefb7206f26dd2a9f42525d30.mp4"><img src="previews/2125650902321344775.webp" alt="Three.js 特斯拉座舱泊车原型 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>034 · Three.js 特斯拉座舱泊车原型</strong>　游戏／可玩原型<br>作者称其账号被路由，展示可在座舱里选车位的玩法。原帖有视频，未核实公开试玩，回复提到 5.5 xhigh 做规划、High 做构建。<br>发帖 <a href="https://x.com/sshayahmet">@sshayahmet</a> · 原帖 <a href="https://x.com/sshayahmet/status/2125650902321344775">x.com/sshayahmet/status/2125650902321344775</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125650786948620288/vid/avc1/1260x720/qsQ9Cnud-z-haBSF.mp4">X 原视频</a> |
-| <a href="media/files/b796f1825c42a59a61320b8693293d8a18f106197539fa98c0dda62acbe918e9.jpg"><img src="previews/2125710068133794178.webp" alt="天空景色对照 · 原图局部放大" width="209"></a><br><sub>原图局部放大</sub> | <strong>035 · 天空景色对照</strong>　静态视觉<br>同帖展示作者标为 5.5／5.6 的两张画面。耗时没有控制变量，不作为速度证据。<br>发帖 <a href="https://x.com/blueemi99">@blueemi99</a> · 原帖 <a href="https://x.com/blueemi99/status/2125710068133794178">x.com/blueemi99/status/2125710068133794178</a><br>来源　<a href="https://pbs.twimg.com/media/HYAJ_CUWUAA_U_g.jpg?name=orig">X 原图</a> |
-| <a href="media/files/fd97a3a1017692384058eba7c9fbd4668bbc6a21f0fe02a59c8e6ff307dc29e9.png"><img src="previews/2125620073448575345.webp" alt="纯代码像素画组 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>036 · 纯代码像素画组</strong>　静态视觉<br>同一原帖直接附四幅图，作为一组作品收录。<br>发帖 <a href="https://x.com/blueemi99">@blueemi99</a> · 原帖 <a href="https://x.com/blueemi99/status/2125620073448575345">x.com/blueemi99/status/2125620073448575345</a><br>来源　<a href="https://pbs.twimg.com/media/HX57IuLWAAAFgEE.png?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HX57JxiWIAEw6Vm.png?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HX57Ky1XoAEvUsz.png?name=orig">X 原图 3</a> · <a href="https://pbs.twimg.com/media/HX57LiSXQAAhPE8.png?name=orig">X 原图 4</a> |
+### 递归自我改进（RSI）科普短片
+
+一部用动画讲解递归自我改进的科普短片。作者在回复里分享了提示词，称一次生成约花了一小时，部分场景用本机显卡渲染。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2125639426416202093](https://x.com/fluxxrider/status/2125639426416202093)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125639426416202093.webp">
+  <img src="previews/2125639426416202093.gif" width="864" alt="递归自我改进（RSI）科普短片 · 视频节选">
+</picture>
+
+### 《海贼王》纯代码动画
+
+作者说，他用代码生成了《海贼王》角色的动画和配乐。作者后来在回复中更正了原帖误写的片名。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125590864043082001](https://x.com/chetaslua/status/2125590864043082001)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125590864043082001.webp">
+  <img src="previews/2125590864043082001.gif" width="864" alt="《海贼王》纯代码动画 · 视频节选">
+</picture>
+
+### 雪地铲雪车 Three.js 对照
+
+作者用两款模型制作雪地铲雪车的 Three.js 场景，并把结果放在一起展示。作者记录的耗时分别为 37 分钟（自述的 Opus 5.6）和 20 分钟（GPT-6.2 Astra）。
+
+作者　PromptCat（pr0mptcat）　·　原帖　[x.com/pr0mptcat/status/2126671870447817084](https://x.com/pr0mptcat/status/2126671870447817084)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126671870447817084.webp">
+  <img src="previews/2126671870447817084.gif" width="641" alt="雪地铲雪车 Three.js 对照 · 视频节选">
+</picture>
+
+### 让模型自己展示动画能力
+
+作者让模型自行选择如何展示动画能力，原帖放出了模型编写的代码动效。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2125591947649876297](https://x.com/fluxxrider/status/2125591947649876297)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125591947649876297.webp">
+  <img src="previews/2125591947649876297.gif" width="864" alt="让模型自己展示动画能力 · 视频节选">
+</picture>
+
+### Blender 做的「人在模拟中使用 Claude」短片
+
+作者称全部用代码、没有手点 Blender，片内有两个玩法演示，不当成可试玩游戏。
+
+作者　Chris（ChrisGPT）　·　原帖　[x.com/ChrisGPT/status/2126435377409921507](https://x.com/ChrisGPT/status/2126435377409921507)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126435377409921507.webp">
+  <img src="previews/2126435377409921507.gif" width="864" alt="Blender 做的「人在模拟中使用 Claude」短片 · 视频节选">
+</picture>
+
+### 夜间跑道客机对照
+
+两段动画都表现夜间跑道上的客机。作者记录的制作时间分别为 26 分钟（自述的 Opus 5.6）和 13 分钟（Opus 5.5）。
+
+作者　PromptCat（pr0mptcat）　·　原帖　[x.com/pr0mptcat/status/2126790233543123361](https://x.com/pr0mptcat/status/2126790233543123361)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126790233543123361.webp">
+  <img src="previews/2126790233543123361.gif" width="641" alt="夜间跑道客机对照 · 视频节选">
+</picture>
+
+### 《编辑现实》纯代码短片
+
+作者让模型做一段编辑现实的影像，原帖展示转场和运镜。
+
+作者　Pankaj Kumar（pankajkumar\_dev）　·　原帖　[x.com/pankajkumar_dev/status/2125578816529805529](https://x.com/pankajkumar_dev/status/2125578816529805529)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125578816529805529.webp">
+  <img src="previews/2125578816529805529.gif" width="864" alt="《编辑现实》纯代码短片 · 视频节选">
+</picture>
+
+### 巨型机械角色 Three.js 动画
+
+同一个机械角色先以无色模型展示，再展示上色后的效果。作者称整个 Three.js 动画都用代码完成。
+
+作者　Rez（RezAIT00）　·　原帖　[x.com/RezAIT00/status/2125651441322733608](https://x.com/RezAIT00/status/2125651441322733608)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125651441322733608.webp">
+  <img src="previews/2125651441322733608.gif" width="864" alt="巨型机械角色 Three.js 动画 · 视频节选">
+</picture>
+
+### Blender 青铜头盔对照
+
+作者展示同参考下的两种材质效果，报自称 5.6 版 46 分钟、GPT-6.2 Astra 版 32 分钟，与尖刺头盔不是同一参考。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2126806687852150815](https://x.com/N1njaCodex/status/2126806687852150815)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126806687852150815.webp">
+  <img src="previews/2126806687852150815.gif" width="684" alt="Blender 青铜头盔对照 · 视频节选">
+</picture>
+
+### 夕阳水面上的机械与怪兽动画
+
+作者称以 Python 逐帧绘制，没有图像或视频生成模型。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125768540800311688](https://x.com/LeeLinAI123/status/2125768540800311688)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125768540800311688.webp">
+  <img src="previews/2125768540800311688.gif" width="864" alt="夕阳水面上的机械与怪兽动画 · 视频节选">
+</picture>
+
+### 夜空飞行画面对照
+
+作者报自称 5.6 单跑 45 分钟，Fable 5.2 加 GPT-6.2 Astra 为 83 分钟，分工不同，不能当公平测速。
+
+作者　PromptCat（pr0mptcat）　·　原帖　[x.com/pr0mptcat/status/2126328315602452812](https://x.com/pr0mptcat/status/2126328315602452812)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126328315602452812.webp">
+  <img src="previews/2126328315602452812.gif" width="641" alt="夜空飞行画面对照 · 视频节选">
+</picture>
+
+### 冻雨夜路撒盐车对照
+
+作者报自称 5.6 版 47 分钟、5.5 版 14 分钟。转传以此帖为准。
+
+作者　PromptCat（pr0mptcat）　·　原帖　[x.com/pr0mptcat/status/2127084673738133825](https://x.com/pr0mptcat/status/2127084673738133825)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127084673738133825.webp">
+  <img src="previews/2127084673738133825.gif" width="641" alt="冻雨夜路撒盐车对照 · 视频节选">
+</picture>
+
+### 《DYNAMO》50 秒手绘风动画
+
+一支 50 秒的手绘风格动画。作者说多个代理参与了逐帧生成，并在项目仓库公开了源码和正片。
+
+作者　anstap（anstapnever）　·　原帖　[x.com/anstapnever/status/2126775685859721314](https://x.com/anstapnever/status/2126775685859721314)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126775685859721314.webp">
+  <img src="previews/2126775685859721314.gif" width="864" alt="《DYNAMO》50 秒手绘风动画 · 视频节选">
+</picture>
+
+### 日本安宅船
+
+与自称 5.5 的版本用同一提示词，作者同时保留「如果这真是 5.6」的限定。
+
+作者　Vib3Coded　·　原帖　[x.com/vib3coded/status/2125766986344862095](https://x.com/vib3coded/status/2125766986344862095)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125766986344862095.webp">
+  <img src="previews/2125766986344862095.gif" width="652" alt="日本安宅船 · 视频节选">
+</picture>
+
+### Blender 办公室漫游
+
+作者称用一条提示词约一小时完成布局、家具和场景，提示词放在回复。
+
+作者　m0h（exploraX\_）　·　原帖　[x.com/exploraX_/status/2126661030931505641](https://x.com/exploraX_/status/2126661030931505641)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126661030931505641.webp">
+  <img src="previews/2126661030931505641.gif" width="864" alt="Blender 办公室漫游 · 视频节选">
+</picture>
+
+### DeLorean 跑车的 Blender 对照
+
+作者称模型写 Python 驱动 Blender、未手动操作或使用现成 3D 资产，5.6 路由版 21 分钟，另有方法模板。
+
+作者　noclipepe　·　原帖　[x.com/noclipepe/status/2126381294569292123](https://x.com/noclipepe/status/2126381294569292123)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126381294569292123.webp">
+  <img src="previews/2126381294569292123.gif" width="800" alt="DeLorean 跑车的 Blender 对照 · 视频节选">
+</picture>
+
+### Blender 大型货机同提示词对照
+
+作者称获取早期访问，报自称 5.6 版 44 分钟，Fable 5.2 版 75 分钟且额外迭代 11 轮。
+
+作者　Superior（andreysuperior）　·　原帖　[x.com/andreysuperior/status/2127073670430445753](https://x.com/andreysuperior/status/2127073670430445753)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127073670430445753.webp">
+  <img src="previews/2127073670430445753.gif" width="864" alt="Blender 大型货机同提示词对照 · 视频节选">
+</picture>
+
+### Blender 武士建模对照
+
+同提示词和参考，作者报自称 5.6 版 60 分钟、15.90 美元，Fable 5.2 版 115 分钟、33.97 美元。
+
+作者　Superior（andreysuperior）　·　原帖　[x.com/andreysuperior/status/2126689636147765736](https://x.com/andreysuperior/status/2126689636147765736)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126689636147765736.webp">
+  <img src="previews/2126689636147765736.gif" width="450" alt="Blender 武士建模对照 · 视频节选">
+</picture>
+
+### 苍鹭指挥贝多芬《田园》
+
+作者称使用 Python，让闪电配合节拍。虽引用前作，原帖附的是不同视频。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125747485029306424](https://x.com/LeeLinAI123/status/2125747485029306424)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125747485029306424.webp">
+  <img src="previews/2125747485029306424.gif" width="864" alt="苍鹭指挥贝多芬《田园》 · 视频节选">
+</picture>
+
+### Blender 深红角斗士头盔对照
+
+另一组参考和成品，作者报自称 5.6 版 52 分钟、GPT-6.2 Astra 版 29 分钟。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2127007209557045563](https://x.com/N1njaCodex/status/2127007209557045563)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127007209557045563.webp">
+  <img src="previews/2127007209557045563.gif" width="684" alt="Blender 深红角斗士头盔对照 · 视频节选">
+</picture>
+
+### JavaScript 逐帧绘制短片
+
+作者称没有使用图像或视频生成模型。原帖附新的独立视频。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125995142842593766](https://x.com/LeeLinAI123/status/2125995142842593766)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125995142842593766.webp">
+  <img src="previews/2125995142842593766.gif" width="864" alt="JavaScript 逐帧绘制短片 · 视频节选">
+</picture>
+
+### 儿童画变成跳动的毛绒老鼠
+
+作者称用儿童画作参考，15 分钟生成演示，保留大眼睛和手绘尾巴。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2126477464712904994](https://x.com/N1njaCodex/status/2126477464712904994)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126477464712904994.webp">
+  <img src="previews/2126477464712904994.gif" width="450" alt="儿童画变成跳动的毛绒老鼠 · 视频节选">
+</picture>
+
+### Three.js 可翻页立体书
+
+使用同一提示词且不加载现成资产，作者报自称 5.6 版 49 分钟，GPT-6.2 Astra 版 21 分钟。
+
+作者　noclipepe　·　原帖　[x.com/noclipepe/status/2126609502170485147](https://x.com/noclipepe/status/2126609502170485147)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126609502170485147.webp">
+  <img src="previews/2126609502170485147.gif" width="800" alt="Three.js 可翻页立体书 · 视频节选">
+</picture>
+
+### 儿童画变成长颈毛绒狮子
+
+作者展示另一张儿童画及相应的 3D 成品，报 15 分钟。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2126658066963927525](https://x.com/N1njaCodex/status/2126658066963927525)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126658066963927525.webp">
+  <img src="previews/2126658066963927525.gif" width="478" alt="儿童画变成长颈毛绒狮子 · 视频节选">
+</picture>
+
+### Blender 防毒面具雕刻对照
+
+两版使用同一参考和提示词，两段展示附在同一原帖。
+
+作者　noclipepe　·　原帖　[x.com/noclipepe/status/2126253248155705814](https://x.com/noclipepe/status/2126253248155705814)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126253248155705814.webp">
+  <img src="previews/2126253248155705814.gif" width="800" alt="Blender 防毒面具雕刻对照 · 视频节选">
+</picture>
+
+### 深海教堂与黄铜潜艇
+
+作者称 Python 和 Blender 生成画面，没有用图像或视频模型。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125709018320769326](https://x.com/LeeLinAI123/status/2125709018320769326)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125709018320769326.webp">
+  <img src="previews/2125709018320769326.gif" width="864" alt="深海教堂与黄铜潜艇 · 视频节选">
+</picture>
+
+### Blender 白色尖刺头盔对照
+
+作者称给两模型同一参考，报自称 5.6 版 43 分钟、GPT-6.2 Astra 版 29 分钟。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2127134354958668129](https://x.com/N1njaCodex/status/2127134354958668129)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127134354958668129.webp">
+  <img src="previews/2127134354958668129.gif" width="697" alt="Blender 白色尖刺头盔对照 · 视频节选">
+</picture>
+
+### Vox 风格地图解说动画
+
+作者称一条提示词加旁白完成，原帖分享做法。
+
+作者　anstap（anstapnever）　·　原帖　[x.com/anstapnever/status/2125697347749589023](https://x.com/anstapnever/status/2125697347749589023)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125697347749589023.webp">
+  <img src="previews/2125697347749589023.gif" width="450" alt="Vox 风格地图解说动画 · 视频节选">
+</picture>
+
+### 埃菲尔铁塔施工过程
+
+中文原帖展示零外部资产、零贴图的单页 HTML 逐帧回放。
+
+作者　产品晓东（qingzhoucloud）　·　原帖　[x.com/qingzhoucloud/status/2125935039338955119](https://x.com/qingzhoucloud/status/2125935039338955119)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125935039338955119.webp">
+  <img src="previews/2125935039338955119.gif" width="864" alt="埃菲尔铁塔施工过程 · 视频节选">
+</picture>
+
+### 纯代码演唱《Daisy Bell》
+
+作者称用 Python 合成歌声，视频与声音都由代码生成。与 ChetasLua 的同曲作品不是同一条。
+
+作者　Elias（Herolias）　·　原帖　[x.com/Herolias/status/2125571095298453797](https://x.com/Herolias/status/2125571095298453797)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125571095298453797.webp">
+  <img src="previews/2125571095298453797.gif" width="861" alt="纯代码演唱《Daisy Bell》 · 视频节选">
+</picture>
+
+### 《The Last Boring Slide》互动演示
+
+围绕「让演示文稿自我更新」设计的互动网页，作者在回复补了提示词及 xhigh 路由自述。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2125622238481371372](https://x.com/fluxxrider/status/2125622238481371372)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125622238481371372.webp">
+  <img src="previews/2125622238481371372.gif" width="864" alt="《The Last Boring Slide》互动演示 · 归档网页实录">
+</picture>
+
+### 《We Taught Sand to Talk》互动演示
+
+从沙粒讲到 AI 芯片，共 12 个互动段落。措辞沿用热门演示帖的句式，但 Artifact ID 不同，作者在回复贴了自己的单页 HTML 提示词。提示词里出现 5.5 字样，本轮未获得可验的后台模型 ID。
+
+作者　Jay Patel（jayypatel18）　·　原帖　[x.com/jayypatel18/status/2126678246100234372](https://x.com/jayypatel18/status/2126678246100234372)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126678246100234372.webp">
+  <img src="previews/2126678246100234372.gif" width="864" alt="《We Taught Sand to Talk》互动演示 · 归档网页实录">
+</picture>
+
+### 《PERIAPSIS》轨道重力解谜
+
+一款利用轨道和引力解谜的网页游戏，公开版本有 12 关。作者将使用的模型描述为「疑似 Opus 5.6」。
+
+作者　金のニワトリ（gosrum）　·　原帖　[x.com/gosrum/status/2125982268414136472](https://x.com/gosrum/status/2125982268414136472)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125982268414136472.webp">
+  <img src="previews/2125982268414136472.gif" width="864" alt="《PERIAPSIS》轨道重力解谜 · 视频节选">
+</picture>
+
+### Three.js 特斯拉座舱泊车原型
+
+作者称其账号被路由，展示可在座舱里选车位的玩法。原帖有视频，未核实公开试玩，回复提到 5.5 xhigh 做规划、High 做构建。
+
+作者　Serik（sshayahmet）　·　原帖　[x.com/sshayahmet/status/2125650902321344775](https://x.com/sshayahmet/status/2125650902321344775)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125650902321344775.webp">
+  <img src="previews/2125650902321344775.gif" width="864" alt="Three.js 特斯拉座舱泊车原型 · 视频节选">
+</picture>
+
+### 天空景色对照
+
+同帖展示作者标为 5.5／5.6 的两张画面。耗时没有控制变量，不作为速度证据。 下图依次展示原图全貌与局部。
+
+作者　bluedev（blueemi99）　·　原帖　[x.com/blueemi99/status/2125710068133794178](https://x.com/blueemi99/status/2125710068133794178)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125710068133794178.webp">
+  <img src="previews/2125710068133794178.gif" width="800" alt="天空景色对照 · 原图局部放大">
+</picture>
+
+### 纯代码像素画组
+
+同一原帖直接附四幅图，作为一组作品收录。 下图轮播原帖图片。
+
+作者　bluedev（blueemi99）　·　原帖　[x.com/blueemi99/status/2125620073448575345](https://x.com/blueemi99/status/2125620073448575345)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125620073448575345.webp">
+  <img src="previews/2125620073448575345.gif" width="864" alt="纯代码像素画组 · 原图轮播">
+</picture>
 
 ## 较早补录
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/87d3912cb43d01f2da881055ac35a192cd612c76246d5abfcb4e7181b6368fba.mp4"><img src="previews/2125301257439170740.webp" alt="风雨中的海上救援直升机 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>037 · 风雨中的海上救援直升机</strong>　视频／3D<br>作者称同任务 17／47 分钟。提示词为单页 HTML、WebGL2 与 Web Audio。晚些时候 @Klonzu 的上传是同一片，未另计。<br>发帖 <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 原帖 <a href="https://x.com/pr0mptcat/status/2125301257439170740">x.com/pr0mptcat/status/2125301257439170740</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125301145312600064/vid/avc1/720x898/80OMh2FXz_pEHEcT.mp4">X 原视频</a> |
-| <a href="media/files/52b6fa73b55d027c974654c9461a72529ec3720a42a4a4a4ecb625249f1c3d9e.mp4"><img src="previews/2125368341002924390.webp" alt="纯 Three.js 第一人称射击游戏 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>038 · 纯 Three.js 第一人称射击游戏</strong>　游戏／可玩原型<br>作者报约三小时，原帖有演示，未核实公开试玩。<br>发帖 <a href="https://x.com/RezAIT00">@RezAIT00</a> · 原帖 <a href="https://x.com/RezAIT00/status/2125368341002924390">x.com/RezAIT00/status/2125368341002924390</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125367649676713984/vid/avc1/1280x720/myPM5b42SAhBdFNS.mp4">X 原视频</a> |
-| <a href="media/files/688224e27a753e98605432f19dd481bd127688ec0df11c4e95b54099f2b21c1e.mp4"><img src="previews/2125410894939111807.webp" alt="3D 挖掘机模拟器 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>039 · 3D 挖掘机模拟器</strong>　视频／3D<br>两版同一提示词，不用外部模型、图像或贴图，单 HTML。<br>发帖 <a href="https://x.com/lucian__03">@lucian__03</a> · 原帖 <a href="https://x.com/lucian__03/status/2125410894939111807">x.com/lucian__03/status/2125410894939111807</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125318296396599296/vid/avc1/746x360/yyzRlc6XT8BU1lVN.mp4">X 原视频</a> |
-| <a href="media/files/96675c26fe6cbce6cab5a156cc5d45b2baaf98ebfa324387a3e685f1114ff514.mp4"><img src="previews/2125345032697999523.webp" alt="跨历史文化动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>040 · 跨历史文化动画</strong>　视频／3D<br>作者称被路由，在回复说明按帧生成的 JavaScript 和 xHigh 设置。<br>发帖 <a href="https://x.com/ishuagra02">@ishuagra02</a> · 原帖 <a href="https://x.com/ishuagra02/status/2125345032697999523">x.com/ishuagra02/status/2125345032697999523</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125339691155390464/vid/avc1/640x360/kN4_IlPnDrIb1TEW.mp4">X 原视频</a> |
-| <a href="media/files/9ceeb4411d112aa5e6c8d4c269ced76a76cc714158c126ed4e73dbea66793080.mp4"><img src="previews/2125517704031621562.webp" alt="公版歌曲纯代码动效 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>041 · 公版歌曲纯代码动效</strong>　视频／3D<br>作者让模型自选公版歌曲，用单 HTML 重做，与之后草地场景不是同一作品。<br>发帖 <a href="https://x.com/notjazii">@notjazii</a> · 原帖 <a href="https://x.com/notjazii/status/2125517704031621562">x.com/notjazii/status/2125517704031621562</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125514262726729728/vid/avc1/640x360/DYj5sUKqRzKSER9n.mp4">X 原视频</a> |
-| <a href="media/files/b9f9c0016aa4c0deb4708e301c5f1ac7618139d5d636dcf6584e92640f2ddf5f.mp4"><img src="previews/2125222399809409109.webp" alt="20 词提示的塔防游戏 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>042 · 20 词提示的塔防游戏</strong>　游戏／可玩原型<br>作者称一次生成可玩版本，公开原帖展示预告片，未核实试玩。<br>发帖 <a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 原帖 <a href="https://x.com/Mr_Salio/status/2125222399809409109">x.com/Mr_Salio/status/2125222399809409109</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125222177028886528/vid/avc1/1280x720/1qG6yE9nVzZkNwxk.mp4">X 原视频</a> |
-| <a href="media/files/cdbfdd0449931626efcdc5ce6585948d3d51a22a0a1f3dbe9bdb9558f63d5417.mp4"><img src="previews/2125364841858953393.webp" alt="机械表拆装动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>043 · 机械表拆装动画</strong>　视频／3D<br>作者给出齿轮、发条和拆解再组装的演示。<br>发帖 <a href="https://x.com/lucian__03">@lucian__03</a> · 原帖 <a href="https://x.com/lucian__03/status/2125364841858953393">x.com/lucian__03/status/2125364841858953393</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125300830505185281/vid/avc1/1280x720/OQZHE-aLUWCcSWRB.mp4">X 原视频</a> |
-| <a href="media/files/2d86d6c9532923fc9c3ed735a193b7c85f732ae9f406b22930497519eab4ba10.mp4"><img src="previews/2125214401343128023.webp" alt="章鱼细节演示 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>044 · 章鱼细节演示</strong>　视频／3D<br>作者明确说是自己的 5.6 灰度实测，原帖带视频。<br>发帖 <a href="https://x.com/RJasonHA">@RJasonHA</a> · 原帖 <a href="https://x.com/RJasonHA/status/2125214401343128023">x.com/RJasonHA/status/2125214401343128023</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125213767311187968/vid/avc1/1280x720/--Pwa1dNN1JRpuTK.mp4">X 原视频</a> |
-| <a href="media/files/b145a3fdcde7ebca56573fc03167ea7be2ab7e8fb2dcd153607ed5852103cc8c.jpg"><img src="previews/2125323535224815793.webp" alt="写实 3D 龙 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>045 · 写实 3D 龙</strong>　静态视觉<br>首帖为静态展示，窗口内追加的动画算同一件作品。<br>发帖 <a href="https://x.com/Herolias">@Herolias</a> · 原帖 <a href="https://x.com/Herolias/status/2125323535224815793">x.com/Herolias/status/2125323535224815793</a><br>来源　<a href="https://pbs.twimg.com/media/HX6qSyoWUAArQy2.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HX6qTSSXYAAfkVd.jpg?name=orig">X 原图 2</a> |
-| <a href="media/files/d7b5f44cbc32586fdc714364b8ad7cdb285e6a2c4f24e2c4bf4dc8a8b2302566.jpg"><img src="previews/2125203763581370459.webp" alt="Minecraft Clone 网页原型 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>046 · Minecraft Clone 网页原型</strong>　游戏／可玩原型<br>已定位原作者测试串。较热的后续视频由另一个账号转述，未另计。<br>发帖 <a href="https://x.com/Herolias">@Herolias</a> · 原帖 <a href="https://x.com/Herolias/status/2125203763581370459">x.com/Herolias/status/2125203763581370459</a><br>来源　<a href="https://pbs.twimg.com/media/HX49ANZWgAA51UU.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HX49CR7WcAAyEAW.jpg?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HX49E8hXUAEtST1.jpg?name=orig">X 原图 3</a> · <a href="https://pbs.twimg.com/media/HX49PLEWgAA2n0U.jpg?name=orig">X 原图 4</a> |
+### 风雨中的海上救援直升机
+
+作者称同任务 17／47 分钟。提示词为单页 HTML、WebGL2 与 Web Audio。晚些时候 X 用户 Klonzu 的上传是同一片，未另计。
+
+作者　PromptCat（pr0mptcat）　·　原帖　[x.com/pr0mptcat/status/2125301257439170740](https://x.com/pr0mptcat/status/2125301257439170740)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125301257439170740.webp">
+  <img src="previews/2125301257439170740.gif" width="641" alt="风雨中的海上救援直升机 · 视频节选">
+</picture>
+
+### 纯 Three.js 第一人称射击游戏
+
+作者报约三小时，原帖有演示，未核实公开试玩。
+
+作者　Rez（RezAIT00）　·　原帖　[x.com/RezAIT00/status/2125368341002924390](https://x.com/RezAIT00/status/2125368341002924390)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125368341002924390.webp">
+  <img src="previews/2125368341002924390.gif" width="864" alt="纯 Three.js 第一人称射击游戏 · 视频节选">
+</picture>
+
+### 3D 挖掘机模拟器
+
+两版同一提示词，不用外部模型、图像或贴图，单 HTML。
+
+作者　루샨 lucian（lucian\_\_03）　·　原帖　[x.com/lucian__03/status/2125410894939111807](https://x.com/lucian__03/status/2125410894939111807)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125410894939111807.webp">
+  <img src="previews/2125410894939111807.gif" width="864" alt="3D 挖掘机模拟器 · 视频节选">
+</picture>
+
+### 跨历史文化动画
+
+作者称被路由，在回复说明按帧生成的 JavaScript 和 xHigh 设置。
+
+作者　Ishu Agrawal（ishuagra02）　·　原帖　[x.com/ishuagra02/status/2125345032697999523](https://x.com/ishuagra02/status/2125345032697999523)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125345032697999523.webp">
+  <img src="previews/2125345032697999523.gif" width="864" alt="跨历史文化动画 · 视频节选">
+</picture>
+
+### 公版歌曲纯代码动效
+
+作者让模型自选公版歌曲，用单 HTML 重做，与之后草地场景不是同一作品。
+
+作者　J A Z I I（notjazii）　·　原帖　[x.com/notjazii/status/2125517704031621562](https://x.com/notjazii/status/2125517704031621562)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125517704031621562.webp">
+  <img src="previews/2125517704031621562.gif" width="864" alt="公版歌曲纯代码动效 · 视频节选">
+</picture>
+
+### 20 词提示的塔防游戏
+
+作者称一次生成可玩版本，公开原帖展示预告片，未核实试玩。
+
+作者　Salio（Mr\_Salio）　·　原帖　[x.com/Mr_Salio/status/2125222399809409109](https://x.com/Mr_Salio/status/2125222399809409109)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125222399809409109.webp">
+  <img src="previews/2125222399809409109.gif" width="864" alt="20 词提示的塔防游戏 · 视频节选">
+</picture>
+
+### 机械表拆装动画
+
+作者给出齿轮、发条和拆解再组装的演示。
+
+作者　루샨 lucian（lucian\_\_03）　·　原帖　[x.com/lucian__03/status/2125364841858953393](https://x.com/lucian__03/status/2125364841858953393)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125364841858953393.webp">
+  <img src="previews/2125364841858953393.gif" width="864" alt="机械表拆装动画 · 视频节选">
+</picture>
+
+### 章鱼细节演示
+
+作者明确说是自己的 5.6 灰度实测，原帖带视频。
+
+作者　Fries（RJasonHA）　·　原帖　[x.com/RJasonHA/status/2125214401343128023](https://x.com/RJasonHA/status/2125214401343128023)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125214401343128023.webp">
+  <img src="previews/2125214401343128023.gif" width="864" alt="章鱼细节演示 · 视频节选">
+</picture>
+
+### 写实 3D 龙
+
+首帖为静态展示，窗口内追加的动画算同一件作品。 下图轮播原帖图片。
+
+作者　Elias（Herolias）　·　原帖　[x.com/Herolias/status/2125323535224815793](https://x.com/Herolias/status/2125323535224815793)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125323535224815793.webp">
+  <img src="previews/2125323535224815793.gif" width="864" alt="写实 3D 龙 · 原图轮播">
+</picture>
+
+### Minecraft Clone 网页原型
+
+已定位原作者测试串。较热的后续视频由另一个账号转述，未另计。 下图轮播原帖图片。
+
+作者　Elias（Herolias）　·　原帖　[x.com/Herolias/status/2125203763581370459](https://x.com/Herolias/status/2125203763581370459)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125203763581370459.webp">
+  <img src="previews/2125203763581370459.gif" width="864" alt="Minecraft Clone 网页原型 · 原图轮播">
+</picture>
 
 ## 上一版保留
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/96f9c292b196fd84bcf015bc2c6c3bb16fb5f996cc35f82e7a8ac69d213824fb.jpg"><img src="previews/2125018875217547382.webp" alt="灰度测试对照演示 · 原图局部放大" width="223"></a><br><sub>原图局部放大</sub> | <strong>047 · 灰度测试对照演示</strong>　视频／3D<br>灰度测试对照演示：作者称相对 Opus 5.5 有明显跃升，并写明对比和检测提示词在回复中。这是 11 月 24 日这波灰度讨论的源头帖之一<br>发帖 <a href="https://x.com/synthwavedd">@synthwavedd</a> · 原帖 <a href="https://x.com/synthwavedd/status/2125018875217547382">x.com/synthwavedd/status/2125018875217547382</a><br>来源　<a href="https://pbs.twimg.com/media/HX2UqP6WoAAuvEv.jpg?name=orig">X 原图</a> |
-| <a href="media/files/35d47d5c0f8ac4e3f162f9590ade4ad4d1697f29a69df9354f2f398d6eb16f06.mp4"><img src="previews/2125249122685129131.webp" alt="可交互三维海盗船 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>048 · 可交互三维海盗船</strong>　视频／3D<br>让自称的 Opus 5.6 做可交互海盗船航海三维场景，纯代码、无外部素材<br>发帖 <a href="https://x.com/notjazii">@notjazii</a> · 原帖 <a href="https://x.com/notjazii/status/2125249122685129131">x.com/notjazii/status/2125249122685129131</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125248726562439168/vid/avc1/1280x720/J_rTaSl1tGuMbL5b.mp4">X 原视频</a> · <a href="https://claude.ai/artifact/CUv46DXYw81dcotZY317Kv">网页来源 · claude.ai</a> |
-| <a href="media/files/68bb76c578e6e81193063c8482c378a9ca3791b5254851a1e2d08328698ed71d.mp4"><img src="previews/2125235869716287677.webp" alt="鹈鹕骑车三维短片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>049 · 鹈鹕骑车三维短片</strong>　视频／3D<br>鹈鹕骑车三维短片，作者称被路由到新模型后效果明显强于 5.5<br>发帖 <a href="https://x.com/notjazii">@notjazii</a> · 原帖 <a href="https://x.com/notjazii/status/2125235869716287677">x.com/notjazii/status/2125235869716287677</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/1280x720/i1wNkMOUSpOW80tC.mp4">X 原视频</a> |
-| <a href="media/files/492fbeb28b57bffc5ff43fe7352f894ef49e7b59f4eea741055132d9ae8c75b3.jpg"><img src="previews/2125023277441810892.webp" alt="夸张的鹈鹕 SVG · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>050 · 夸张的鹈鹕 SVG</strong>　视频／3D<br>同一讨论线程里，作者又称做了自己见过最夸张的鹈鹕 SVG（接在灰度对照帖的回复中）<br>发帖 <a href="https://x.com/synthwavedd">@synthwavedd</a> · 原帖 <a href="https://x.com/synthwavedd/status/2125023277441810892">x.com/synthwavedd/status/2125023277441810892</a><br>来源　<a href="https://pbs.twimg.com/media/HX2ZW45W8AAWTOf.jpg?name=orig">X 原图</a> |
-| <a href="media/files/4fc547f16e0a07323ea512af5e74b078f4b2ad3c7d3aeb44b530a87068905563.mp4"><img src="previews/2125403314221142191.webp" alt="Python 逐帧动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>051 · Python 逐帧动画</strong>　视频／3D<br>用 Python 逐帧绘制的动画，未使用图像或视频生成模型<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125403314221142191">x.com/LeeLinAI123/status/2125403314221142191</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125402659230265344/vid/avc1/664x360/_60EXlQVjDnmoUHF.mp4">X 原视频</a> |
-| <a href="media/files/b582085f328d988363e4f5a803d9373567c8b12149bd98e5c5659fe1923d8c6c.mp4"><img src="previews/2125069082093359527.webp" alt="东京街景模型对照 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>052 · 东京街景模型对照</strong>　视频／3D<br>同一提示词、xhigh 模式下的东京场景 one-shot：对比自称 Opus 5.6(next) 与 Opus 5.5<br>发帖 <a href="https://x.com/RezAIT00">@RezAIT00</a> · 原帖 <a href="https://x.com/RezAIT00/status/2125069082093359527">x.com/RezAIT00/status/2125069082093359527</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125069034756390912/vid/avc1/720x360/L1vGtkTFE6AQ-S6B.mp4">X 原视频</a> |
-| <a href="media/files/1bd58615538d0ca8281b803656c1f79090440550125bc7c39a67b0ae46255b0a.mp4"><img src="previews/2125313222488252689.webp" alt="Three.js 坦克模型对照 · 视频节选" width="167"></a><br><sub>视频节选</sub> | <strong>053 · Three.js 坦克模型对照</strong>　视频／3D<br>用 Three.js 做的 M1 Abrams 坦克对照：先用 Opus 5.5 做过一版，再用自称的 Opus 5.6 跑同一提示词<br>发帖 <a href="https://x.com/vib3coded">@vib3coded</a> · 原帖 <a href="https://x.com/vib3coded/status/2125313222488252689">x.com/vib3coded/status/2125313222488252689</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125312834934358016/vid/avc1/720x900/sqxvA1GMuhWUyJV9.mp4">X 原视频</a> |
-| <a href="media/files/be889dc28c1a5d6d6a71e904dbaf10a1550eeb01e5532ac6bfd803b59999a681.mp4"><img src="previews/2125250592243155013.webp" alt="会写书法的机器 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>054 · 会写书法的机器</strong>　视频／3D<br>one-shot 灰度测试：让模型自选有把握的题材，做成一台真实书法机器的视频，作者称未再修改<br>发帖 <a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 原帖 <a href="https://x.com/lemomo_ai/status/2125250592243155013">x.com/lemomo_ai/status/2125250592243155013</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125247132798242816/vid/avc1/1280x720/a3RMLuOkzi8ZaCE2.mp4">X 原视频</a> |
-| <a href="media/files/cce66b88eedb1e6eb5efc394eab78b036b94011dbddbe7162173d7ad7fed6683.jpg"><img src="previews/2125232783631216905.webp" alt="逼真的鹈鹕 SVG · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>055 · 逼真的鹈鹕 SVG</strong>　视频／3D<br>自称被从 Opus 5.5 路由到 5.6 后画出的鹈鹕 SVG，作者称是见过最逼真的一版<br>发帖 <a href="https://x.com/blueemi99">@blueemi99</a> · 原帖 <a href="https://x.com/blueemi99/status/2125232783631216905">x.com/blueemi99/status/2125232783631216905</a><br>来源　<a href="https://pbs.twimg.com/media/HX5Xy6wWwAAdHGZ.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HX5X2OAXsAAOU6C.jpg?name=orig">X 原图 2</a> |
-| <a href="media/files/ee7cb5a6cceccf3bb54dfbd06255c3e0769da01b913dab0421fea4fac8f7a8e5.mp4"><img src="previews/2125362983278682164.webp" alt="30 秒看纽约 400 年变迁 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>056 · 30 秒看纽约 400 年变迁</strong>　视频／3D<br>30 秒呈现纽约 400 年变迁，约 15.8 万个立方体点亮；作者写明纯代码、无视频模型<br>发帖 <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 原帖 <a href="https://x.com/LeeLinAI123/status/2125362983278682164">x.com/LeeLinAI123/status/2125362983278682164</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125362877443760128/vid/avc1/1280x720/sVGO1tC-hu3ONKmu.mp4">X 原视频</a> |
-| <a href="media/files/b2ca0cdfe7b7a686edb0a17eafe3c5b2ab15e914f67badec6f3875165123be85.mp4"><img src="previews/2125476206615351408.webp" alt="霸王龙手办细节对照 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>057 · 霸王龙手办细节对照</strong>　视频／3D<br>霸王龙手办级细节对照测试，作者感觉自称的 Opus 5.6 在细节上好于 5.5<br>发帖 <a href="https://x.com/RJasonHA">@RJasonHA</a> · 原帖 <a href="https://x.com/RJasonHA/status/2125476206615351408">x.com/RJasonHA/status/2125476206615351408</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125476064667590656/vid/avc1/720x1280/EPsB56s3sPZV49hM.mp4">X 原视频</a> |
-| <a href="media/files/0aa3f67fa8401e588fce9352fc3fb16070aa5f5f669209b058ddce91bbbd427e.mp4"><img src="previews/2125267084959695292.webp" alt="同提示词动画对照 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>058 · 同提示词动画对照</strong>　视频／3D<br>同一提示词的动画对照，作者称 Opus 5.6 效果已接近可直接出动画片<br>发帖 <a href="https://x.com/ai_funss">@ai_funss</a> · 原帖 <a href="https://x.com/ai_funss/status/2125267084959695292">x.com/ai_funss/status/2125267084959695292</a><br>来源　<a href="https://x.com/marcthecreatorr/status/2125254550416175477">素材原帖 · @marcthecreatorr</a> · <a href="https://video.twimg.com/amplify_video/2125254332035588096/vid/avc1/720x720/yVrato2IyCfvf8XL.mp4">X 原视频</a> |
-| <a href="media/files/2fe2e4bf50a4e7cb4896e059219a8d5157b5ea244e0a2df37828f46c5f7d0d5a.mp4"><img src="previews/2125189939100872886.webp" alt="Three.js 纯代码跑车 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>059 · Three.js 纯代码跑车</strong>　视频／3D<br>xhigh、零外部资产，用 Three.js 纯代码手搓跑车：左为自称灰度中的 Opus 5.6（约 30 分钟），右为 Opus 5.5（约 50 分钟）<br>发帖 <a href="https://x.com/cfenghub">@cfenghub</a> · 原帖 <a href="https://x.com/cfenghub/status/2125189939100872886">x.com/cfenghub/status/2125189939100872886</a><br>来源　<a href="https://x.com/RezAIT00/status/2125161952263442564">素材原帖 · @RezAIT00</a> · <a href="https://video.twimg.com/amplify_video/2125161720335208448/vid/avc1/720x360/aGZRYa__WHsa0yin.mp4">X 原视频</a> |
-| <a href="media/files/cb1a5d6b9e5847fbf5e7456b3aeeb3c00ce17021916dc516231ad64600438cdb.mp4"><img src="previews/2125298800646602976.webp" alt="创意前端开发者网站对照 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>060 · 创意前端开发者网站对照</strong>　网页／交互演示<br>用自称被路由的 Opus 5.6 与 Opus 5.5 各做一份创意前端开发者网站（不允许使用 skills），作者称 5.6 明显更强<br>发帖 <a href="https://x.com/notjazii">@notjazii</a> · 原帖 <a href="https://x.com/notjazii/status/2125298800646602976">x.com/notjazii/status/2125298800646602976</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125296298610061313/vid/avc1/840x360/fUxCIJQ93pttIsez.mp4">X 原视频</a> · <a href="https://tests.jazii.dev/tests/opus-next-portfolio/index.html">网页来源 · tests.jazii.dev</a> |
-| <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site/"><img src="previews/2125189502700597647.webp" alt="一条提示生成网站 · 归档网页实录" width="240"></a><br><sub>归档网页实录</sub> | <strong>061 · 一条提示生成网站</strong>　网页／交互演示<br>作者称用即将到来的 / 灰度中的 Opus 5.6 one-shot 做了一个网站<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2125189502700597647">x.com/fluxxrider/status/2125189502700597647</a><br>来源　<a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site/">网页来源 · opus-56-in-tiles.fluxxrider.chatgpt.site</a> |
-| <a href="media/files/09bde6ae3d2c3b80aa6269528c437f982fe2d8f37c76200fc965a52d86effb5b.mp4"><img src="previews/2125381249476821442.webp" alt="Three.js「蚁群」构建工作流 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>062 · Three.js「蚁群」构建工作流</strong>　Agent 工作流<br>把工作流做成 Three.js「蚁群」可视化：橙蚁构建、白蚁审查、红灯返工；作者称不是 one-shot，改了 8 轮。互动很低，但正文是明确的第一人称作品<br>发帖 <a href="https://x.com/HadijafriAI">@HadijafriAI</a> · 原帖 <a href="https://x.com/HadijafriAI/status/2125381249476821442">x.com/HadijafriAI/status/2125381249476821442</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125381126222966784/vid/avc1/1280x720/M09G5EVsiPaodFE1.mp4">X 原视频</a> |
+### 灰度测试对照演示
+
+灰度测试对照演示：作者称相对 Opus 5.5 有明显跃升，并写明对比和检测提示词在回复中。这是 11 月 24 日这波灰度讨论的源头帖之一。 下图依次展示原图全貌与局部。
+
+作者　leo 🐾（synthwavedd）　·　原帖　[x.com/synthwavedd/status/2125018875217547382](https://x.com/synthwavedd/status/2125018875217547382)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125018875217547382.webp">
+  <img src="previews/2125018875217547382.gif" width="853" alt="灰度测试对照演示 · 原图局部放大">
+</picture>
+
+### 可交互三维海盗船
+
+让自称的 Opus 5.6 做可交互海盗船航海三维场景，纯代码、无外部素材。
+
+作者　J A Z I I（notjazii）　·　原帖　[x.com/notjazii/status/2125249122685129131](https://x.com/notjazii/status/2125249122685129131)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125249122685129131.webp">
+  <img src="previews/2125249122685129131.gif" width="864" alt="可交互三维海盗船 · 视频节选">
+</picture>
+
+### 鹈鹕骑车三维短片
+
+鹈鹕骑车三维短片，作者称被路由到新模型后效果明显强于 5.5。
+
+作者　J A Z I I（notjazii）　·　原帖　[x.com/notjazii/status/2125235869716287677](https://x.com/notjazii/status/2125235869716287677)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125235869716287677.webp">
+  <img src="previews/2125235869716287677.gif" width="864" alt="鹈鹕骑车三维短片 · 视频节选">
+</picture>
+
+### 夸张的鹈鹕 SVG
+
+同一讨论线程里，作者又称做了自己见过最夸张的鹈鹕 SVG（接在灰度对照帖的回复中） 下图依次展示原图全貌与局部。
+
+作者　leo 🐾（synthwavedd）　·　原帖　[x.com/synthwavedd/status/2125023277441810892](https://x.com/synthwavedd/status/2125023277441810892)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125023277441810892.webp">
+  <img src="previews/2125023277441810892.gif" width="864" alt="夸张的鹈鹕 SVG · 原图局部放大">
+</picture>
+
+### Python 逐帧动画
+
+用 Python 逐帧绘制的动画，未使用图像或视频生成模型。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125403314221142191](https://x.com/LeeLinAI123/status/2125403314221142191)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125403314221142191.webp">
+  <img src="previews/2125403314221142191.gif" width="864" alt="Python 逐帧动画 · 视频节选">
+</picture>
+
+### 东京街景模型对照
+
+同一提示词、xhigh 模式下的东京场景 one-shot：对比自称 Opus 5.6(next) 与 Opus 5.5。
+
+作者　Rez（RezAIT00）　·　原帖　[x.com/RezAIT00/status/2125069082093359527](https://x.com/RezAIT00/status/2125069082093359527)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125069082093359527.webp">
+  <img src="previews/2125069082093359527.gif" width="864" alt="东京街景模型对照 · 视频节选">
+</picture>
+
+### Three.js 坦克模型对照
+
+用 Three.js 做的 M1 Abrams 坦克对照：先用 Opus 5.5 做过一版，再用自称的 Opus 5.6 跑同一提示词。
+
+作者　Vib3Coded　·　原帖　[x.com/vib3coded/status/2125313222488252689](https://x.com/vib3coded/status/2125313222488252689)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125313222488252689.webp">
+  <img src="previews/2125313222488252689.gif" width="640" alt="Three.js 坦克模型对照 · 视频节选">
+</picture>
+
+### 会写书法的机器
+
+one-shot 灰度测试：让模型自选有把握的题材，做成一台真实书法机器的视频，作者称未再修改。
+
+作者　Lemomo（lemomo\_ai）　·　原帖　[x.com/lemomo_ai/status/2125250592243155013](https://x.com/lemomo_ai/status/2125250592243155013)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125250592243155013.webp">
+  <img src="previews/2125250592243155013.gif" width="864" alt="会写书法的机器 · 视频节选">
+</picture>
+
+### 逼真的鹈鹕 SVG
+
+自称被从 Opus 5.5 路由到 5.6 后画出的鹈鹕 SVG，作者称是见过最逼真的一版。 下图轮播原帖图片。
+
+作者　bluedev（blueemi99）　·　原帖　[x.com/blueemi99/status/2125232783631216905](https://x.com/blueemi99/status/2125232783631216905)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125232783631216905.webp">
+  <img src="previews/2125232783631216905.gif" width="864" alt="逼真的鹈鹕 SVG · 原图轮播">
+</picture>
+
+### 30 秒看纽约 400 年变迁
+
+30 秒呈现纽约 400 年变迁，约 15.8 万个立方体点亮；作者写明纯代码、无视频模型。
+
+作者　Lee Lin | AI（LeeLinAI123）　·　原帖　[x.com/LeeLinAI123/status/2125362983278682164](https://x.com/LeeLinAI123/status/2125362983278682164)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125362983278682164.webp">
+  <img src="previews/2125362983278682164.gif" width="864" alt="30 秒看纽约 400 年变迁 · 视频节选">
+</picture>
+
+### 霸王龙手办细节对照
+
+霸王龙手办级细节对照测试，作者感觉自称的 Opus 5.6 在细节上好于 5.5。
+
+作者　Fries（RJasonHA）　·　原帖　[x.com/RJasonHA/status/2125476206615351408](https://x.com/RJasonHA/status/2125476206615351408)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125476206615351408.webp">
+  <img src="previews/2125476206615351408.gif" width="450" alt="霸王龙手办细节对照 · 视频节选">
+</picture>
+
+### 同提示词动画对照
+
+同一提示词的动画对照，作者称 Opus 5.6 效果已接近可直接出动画片。 画面取自 marcthecreatorr 发布的原帖。
+
+作者　AI Fun（ai\_funss）　·　原帖　[x.com/ai_funss/status/2125267084959695292](https://x.com/ai_funss/status/2125267084959695292)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125267084959695292.webp">
+  <img src="previews/2125267084959695292.gif" width="800" alt="同提示词动画对照 · 视频节选">
+</picture>
+
+### Three.js 纯代码跑车
+
+xhigh、零外部资产，用 Three.js 纯代码手搓跑车：左为自称灰度中的 Opus 5.6（约 30 分钟），右为 Opus 5.5（约 50 分钟） 画面取自 RezAIT00 发布的原帖。
+
+作者　CF长风（cfenghub）　·　原帖　[x.com/cfenghub/status/2125189939100872886](https://x.com/cfenghub/status/2125189939100872886)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125189939100872886.webp">
+  <img src="previews/2125189939100872886.gif" width="864" alt="Three.js 纯代码跑车 · 视频节选">
+</picture>
+
+### 创意前端开发者网站对照
+
+用自称被路由的 Opus 5.6 与 Opus 5.5 各做一份创意前端开发者网站（不允许使用 skills），作者称 5.6 明显更强。
+
+作者　J A Z I I（notjazii）　·　原帖　[x.com/notjazii/status/2125298800646602976](https://x.com/notjazii/status/2125298800646602976)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125298800646602976.webp">
+  <img src="previews/2125298800646602976.gif" width="864" alt="创意前端开发者网站对照 · 视频节选">
+</picture>
+
+### 一条提示生成网站
+
+作者称用即将到来的 / 灰度中的 Opus 5.6 one-shot 做了一个网站。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2125189502700597647](https://x.com/fluxxrider/status/2125189502700597647)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125189502700597647.webp">
+  <img src="previews/2125189502700597647.gif" width="864" alt="一条提示生成网站 · 归档网页实录">
+</picture>
+
+### Three.js「蚁群」构建工作流
+
+把工作流做成 Three.js「蚁群」可视化：橙蚁构建、白蚁审查、红灯返工；作者称不是 one-shot，改了 8 轮。互动很低，但正文是明确的第一人称作品。
+
+作者　Hadi Jafri（HadijafriAI）　·　原帖　[x.com/HadijafriAI/status/2125381249476821442](https://x.com/HadijafriAI/status/2125381249476821442)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125381249476821442.webp">
+  <img src="previews/2125381249476821442.gif" width="864" alt="Three.js「蚁群」构建工作流 · 视频节选">
+</picture>
 
 ## 存疑与排除
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/55031899800c0a492019fcf10af913d626babaa3f7610fe99ea6f4fe10af95de.mp4"><img src="previews/2125253343480275008.webp" alt="《The Tea Ride》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>063 · 《The Tea Ride》原帖</strong>　归因冲突<br>X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。署名并不是后台模型日志。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125253343480275008">x.com/chetaslua/status/2125253343480275008</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1280x720/hLorWAekToQqM0cM.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/the-tea-ride/tree/84912273179ebe54d8a4746a3e83845cfaf4e4d8">源码 · ChetasLua/the-tea-ride</a> |
-| <a href="media/files/cb53d2d7b80888c57508a4841d7ead4004f6501ec1d66bd6edb940596710ef3e.mp4"><img src="previews/2125226204764733481.webp" alt="《The Last Page》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>064 · 《The Last Page》原帖</strong>　归因冲突<br>X 帖归于 5.6，提交署名是 5.5。制作提示词要求片尾改写成 5.6，截图是 Opus 5.5 Extra 客户端标签。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125226204764733481">x.com/chetaslua/status/2125226204764733481</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125226094496493569/vid/avc1/1280x720/OpNi7mKTvGXMZ_WV.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/the-last-page/tree/c41fef30b607a2498ee325f9549729d9a8e940c0">源码 · ChetasLua/the-last-page</a> |
-| <a href="media/files/2507caa0e77445115e1e26a152c4c8aa39fc1603079661b60edeaca5da2a9c82.mp4"><img src="previews/2125331978891461023.webp" alt="《Noroi / Iwai》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>065 · 《Noroi / Iwai》原帖</strong>　归因冲突<br>X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125331978891461023">x.com/chetaslua/status/2125331978891461023</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125331795998851072/vid/avc1/640x360/k1yEFem9_2b8wS-X.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/noroi-iwai/tree/5a23e30b257eaa0b9842534ef11d20ce612be413">源码 · ChetasLua/noroi-iwai</a> |
-| <a href="media/files/9657defd8057b507716d844cd4a5f8ad61b479e76411d27ad1f5084b505c34f4.mp4"><img src="previews/2125288009990103316.webp" alt="《bide / Danny Boy》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>066 · 《bide / Danny Boy》原帖</strong>　归因冲突<br>X 帖归于 Opus 5.6，项目 README 写明 Opus 5.5 和子代理。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125288009990103316">x.com/chetaslua/status/2125288009990103316</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125287849994092544/vid/avc1/640x360/lMArrMXi2uLicT8r.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/bide/tree/d581a308b9ff88f1ce58b03de5167c1c658ad671">源码 · ChetasLua/bide</a> |
-| <a href="media/files/9657defd8057b507716d844cd4a5f8ad61b479e76411d27ad1f5084b505c34f4.mp4"><img src="previews/2125288009990103316.webp" alt="《bide / Danny Boy》11 月 27 日重发 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>067 · 《bide / Danny Boy》11 月 27 日重发</strong>　重发与引用<br>X 媒体引用指回原作者此前的 151.75 秒短片，不是独立新作品。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2126345165485072895">x.com/chetaslua/status/2126345165485072895</a><br>来源　<a href="https://x.com/chetaslua/status/2125288009990103316">素材原帖 · @chetaslua</a> · <a href="https://video.twimg.com/amplify_video/2125287849994092544/vid/avc1/640x360/lMArrMXi2uLicT8r.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/bide/tree/d581a308b9ff88f1ce58b03de5167c1c658ad671">源码 · ChetasLua/bide</a> |
-| <a href="media/files/aef1c65095740e295e77ed539ce7d0815b17379af9a974183d44ff2d3eef6efa.mp4"><img src="previews/2126408347759128770.webp" alt="《BLACKOUT》79 秒动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>068 · 《BLACKOUT》79 秒动画</strong>　归因冲突<br>X 帖写 Opus 5.6，作者的 GitHub 仓库写 Claude Fable 5.2。不是《DYNAMO》。<br>发帖 <a href="https://x.com/anstapnever">@anstapnever</a> · 原帖 <a href="https://x.com/anstapnever/status/2126408347759128770">x.com/anstapnever/status/2126408347759128770</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126407684174077952/vid/avc1/1280x720/V9jvGaWWZLzpadxz.mp4">X 原视频</a> · <a href="https://github.com/anstapnever/blackout/tree/fb5b47ea39147b4d42d42c519a08efb6344b19a1">源码 · anstapnever/blackout</a> |
-| <a href="media/files/1ae8f7c1b2f1297256f1821cd4a59b875de57a0305cad69b41b3a3a90760ba71.mp4"><img src="previews/2125334916305231885.webp" alt="《One Sweep》78 秒 Three.js 动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>069 · 《One Sweep》78 秒 Three.js 动画</strong>　归因冲突<br>这支片更早公开过。作者仓库写 Opus 5.5，不计入 5.6 主案例。<br>发帖 <a href="https://x.com/anstapnever">@anstapnever</a> · 原帖 <a href="https://x.com/anstapnever/status/2125334916305231885">x.com/anstapnever/status/2125334916305231885</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125334688239869953/vid/avc1/1280x720/DU139oiCqIUZlXTt.mp4">X 原视频</a> · <a href="https://github.com/anstapnever/one-sweep/tree/f0344d0f840cb2eba078a5b02c8383ddcf3eb2e4">源码 · anstapnever/one-sweep</a> |
-| <a href="media/files/f1603ca2feeabde57d9a7986361837ace83f4714531f6b5eced41c46f06b65eb.mp4"><img src="previews/2125658847323017291.webp" alt="《Claude Pelican 1》仿发布片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>070 · 《Claude Pelican 1》仿发布片</strong>　版本不明确<br>原帖写 5.6/6，版本不明确。片中模仿官方发布的 Claude Pelican 1 本身是虚构模型。<br>发帖 <a href="https://x.com/shneural">@shneural</a> · 原帖 <a href="https://x.com/shneural/status/2125658847323017291">x.com/shneural/status/2125658847323017291</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125658434422865920/vid/avc1/1280x720/h3EH6p1RxGhTqMzM.mp4?tag=14">X 原视频</a> |
-| <a href="media/files/c015e7a15ee84eef0de033e8f0ab08e4c31c46d2bc0d13e34bbb80116f597fbd.mp4"><img src="previews/2125583440859037877.webp" alt="第一人称草地场景 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>071 · 第一人称草地场景</strong>　版本不明确<br>原作者最初称是 5.6，后来表示也可能是 Fable 5.5 或别的模型。<br>发帖 <a href="https://x.com/notjazii">@notjazii</a> · 原帖 <a href="https://x.com/notjazii/status/2125583440859037877">x.com/notjazii/status/2125583440859037877</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125578835693592576/vid/avc1/640x360/v07je0LxUEBZFZD1.mp4">X 原视频</a> · <a href="https://tests.jazii.dev/tests/opus-next-meadow/">网页来源 · tests.jazii.dev</a> |
-| <a href="https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB"><img src="previews/2126404452106285563.webp" alt="只标为 Opus-Next 的活动网站 · 归档网页实录" width="240"></a><br><sub>归档网页实录</sub> | <strong>072 · 只标为 Opus-Next 的活动网站</strong>　版本不明确<br>作者只用了 Opus-Next 标签，不能与 5.6 等同。<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2126404452106285563">x.com/fluxxrider/status/2126404452106285563</a><br>来源　<a href="https://claude.ai/artifact/DBpx6AyHqC43C5fgECyUSB">网页来源 · claude.ai</a> |
-| <a href="media/files/b73a07b5f27fb635db4a176391a1f2f1b2f8de73b7bd437a87c04cb957162e5f.mp4"><img src="previews/2119109057046892802.webp" alt="Andrew 的未明确型号原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>073 · Andrew 的未明确型号原帖</strong>　版本不明确<br>作者没有确定使用的是 Opus 还是 Fable。<br>发帖 <a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 原帖 <a href="https://x.com/AndrewOnXYZ/status/2119109057046892802">x.com/AndrewOnXYZ/status/2119109057046892802</a><br>来源　<a href="https://video.twimg.com/amplify_video/2119108638744715264/vid/avc1/640x360/spgV_vtSA9Snxcpc.mp4">X 原视频</a> |
-| <a href="media/files/f8dde34fce18c97b487f8ec0cd921cf27d88ee99edf71de75351ec013bfba3f5.mp4"><img src="previews/2125910807943037163.webp" alt="互动演示《The Last Boring Slide》的引用帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>074 · 互动演示《The Last Boring Slide》的引用帖</strong>　重发与引用<br>展示的是 @fluxxrider 的同一份演示，没有另做一份。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125910807943037163">x.com/chetaslua/status/2125910807943037163</a><br>来源　<a href="https://x.com/fluxxrider/status/2125622238481371372">作品原帖 · @fluxxrider</a> · <a href="https://video.twimg.com/amplify_video/2125909866741121024/vid/avc1/480x270/_ARmZXT--M-oLyaz.mp4">X 原视频</a> |
-| <a href="media/files/6fb27b33a5d4d04a9ae9f3e7aef6d15fb7ef4b46e4774c11c9931020490ff669.mp4"><img src="previews/2126724878908760221.webp" alt="海上救援直升机对照的重传 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>075 · 海上救援直升机对照的重传</strong>　重发与引用<br>与 @pr0mptcat 更早发出的直升机对照逐帧对上，虽然重传后媒体 ID 不同。<br>发帖 <a href="https://x.com/Klonzu">@Klonzu</a> · 原帖 <a href="https://x.com/Klonzu/status/2126724878908760221">x.com/Klonzu/status/2126724878908760221</a><br>来源　<a href="https://x.com/pr0mptcat/status/2125301257439170740">作品原帖 · @pr0mptcat</a> · <a href="https://video.twimg.com/amplify_video/2126724439047884800/vid/avc1/720x898/Kamz9WtiHdXddtVF.mp4">X 原视频</a> |
-| <a href="media/files/2e214c7c23102bf4d7769c89c8a97166eed7aa3c583728c85aadb226bb32c463.mp4"><img src="previews/2126790233543123361.webp" alt="11 月 30 日模型对照重传一 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>076 · 11 月 30 日模型对照重传一</strong>　重发与引用<br>@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。<br>发帖 <a href="https://x.com/RealFedeURU">@RealFedeURU</a> · 原帖 <a href="https://x.com/RealFedeURU/status/2127191280224731576">x.com/RealFedeURU/status/2127191280224731576</a><br>来源　<a href="https://x.com/pr0mptcat/status/2126790233543123361">素材原帖 · @pr0mptcat</a> · <a href="https://video.twimg.com/amplify_video/2126764248457969664/vid/avc1/720x898/0B0XBbAgL0riBK3q.mp4">X 原视频</a> |
-| <a href="media/files/dcd6a638f5f44a4d0a58b74e877d17aeb60dda1dd4f0f5d1060001bcfa43078b.mp4"><img src="previews/2127084673738133825.webp" alt="11 月 30 日模型对照重传二 · 视频节选" width="168"></a><br><sub>视频节选</sub> | <strong>077 · 11 月 30 日模型对照重传二</strong>　重发与引用<br>@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。<br>发帖 <a href="https://x.com/RealFedeURU">@RealFedeURU</a> · 原帖 <a href="https://x.com/RealFedeURU/status/2127189701186769027">x.com/RealFedeURU/status/2127189701186769027</a><br>来源　<a href="https://x.com/pr0mptcat/status/2127084673738133825">素材原帖 · @pr0mptcat</a> · <a href="https://video.twimg.com/amplify_video/2127081151185514496/vid/avc1/720x898/feyrdLERvvAty8Yh.mp4">X 原视频</a> |
-| <a href="media/files/192ca48a1eafc1382b53b2f0104c065eb66ed901c9de6fdfb530c6b2f1955640.mp4"><img src="previews/2127189799077314671.webp" alt="11 月 30 日模型对照重传三 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>078 · 11 月 30 日模型对照重传三</strong>　重发与引用<br>@RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。<br>发帖 <a href="https://x.com/RealFedeURU">@RealFedeURU</a> · 原帖 <a href="https://x.com/RealFedeURU/status/2127189799077314671">x.com/RealFedeURU/status/2127189799077314671</a><br>来源　<a href="https://x.com/N1njaCodex/status/2126727842767540693">素材原帖 · @N1njaCodex</a> · <a href="https://video.twimg.com/amplify_video/2126727167161647104/vid/avc1/654x360/X5hwEfoWWw2Vp-pd.mp4">X 原视频</a> |
-| <a href="media/files/192ca48a1eafc1382b53b2f0104c065eb66ed901c9de6fdfb530c6b2f1955640.mp4"><img src="previews/2127189799077314671.webp" alt="飞船素材原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>079 · 飞船素材原帖</strong>　来源未明<br>背后的运行者和模型没有从帖子中核实，不能作为新版模型独立案例。<br>发帖 <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 原帖 <a href="https://x.com/N1njaCodex/status/2126727842767540693">x.com/N1njaCodex/status/2126727842767540693</a><br>来源　<a href="https://video.twimg.com/amplify_video/2126727167161647104/vid/avc1/654x360/X5hwEfoWWw2Vp-pd.mp4">X 原视频</a> |
-| <a href="media/files/d7e67c5bd6aec56f1d63b45ca6e126f9c0c08de4d2da4fda17bdc349bc53dd36.jpg"><img src="previews/2126748393070575687.webp" alt="VoxelBench 榜单流传帖 · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>080 · VoxelBench 榜单流传帖</strong>　榜单与对照<br>榜单不是该发帖人发布的创作，未计入作品案例。<br>发帖 <a href="https://x.com/Ananth7e">@Ananth7e</a> · 原帖 <a href="https://x.com/Ananth7e/status/2126748393070575687">x.com/Ananth7e/status/2126748393070575687</a><br>来源　<a href="https://pbs.twimg.com/media/HYO6OSCb0AAFqfs.jpg?name=orig">X 原图</a> |
-| <a href="media/files/067bb61a8996c1e7ab3cf539a6dbd31689d0a49c64921c0e0996cae8225d313c.mp4"><img src="previews/2125972266273943911.webp" alt="缺少署名的模型对照 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>081 · 缺少署名的模型对照</strong>　来源未明<br>对照贴没有一手制作归因，不计作创作案例。<br>发帖 <a href="https://x.com/theaidesk_">@theaidesk_</a> · 原帖 <a href="https://x.com/theaidesk_/status/2125972266273943911">x.com/theaidesk_/status/2125972266273943911</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125972229322072064/vid/avc1/974x720/XEBPDTfQOZBT2J0M.mp4">X 原视频</a> |
-| <a href="media/files/6593a0359e67cdf457a515755b393cb5097eeefbe42d6adc9033d362e6630a9c.mp4"><img src="previews/2125584762710466881.webp" alt="《The City Stands Up》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>082 · 《The City Stands Up》原帖</strong>　归因冲突<br>X 帖归于 5.6／Next，作者仓库写 Opus 5.5，最终仓库版的声音和片尾又经过迭代。<br>发帖 <a href="https://x.com/RezAIT00">@RezAIT00</a> · 原帖 <a href="https://x.com/RezAIT00/status/2125584762710466881">x.com/RezAIT00/status/2125584762710466881</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125583656576053249/vid/avc1/1280x720/G0kbhIUEd5gTSHWh.mp4">X 原视频</a> · <a href="https://github.com/RezAIT00/the-city-stands-up/tree/b301e252a4ce6f75ee313c6f64c069be8c965104">源码 · RezAIT00/the-city-stands-up</a> |
-| <a href="media/files/9cd30d4ef2ec59a085c93efae0abd13ef1eaf39ef91fc235f6e2c7231c03fab0.mp4"><img src="previews/2125766502985224495.webp" alt="《Opus Creates》原帖 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>083 · 《Opus Creates》原帖</strong>　归因冲突<br>X 帖归于 5.6／Next，公开记录只证明请求 claude-opus-5-5，没有记录实际提供服务的模型。<br>发帖 <a href="https://x.com/RezAIT00">@RezAIT00</a> · 原帖 <a href="https://x.com/RezAIT00/status/2125766502985224495">x.com/RezAIT00/status/2125766502985224495</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125765212133343232/vid/avc1/1280x720/Y_nKXfaRWO_x0BI6.mp4">X 原视频</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/07d123413524b17f82089cda18b252fc2150d67b">生成记录仓库 · RezAIT00/agent-demos</a> |
+### 《The Tea Ride》原帖
+
+X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。署名并不是后台模型日志。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125253343480275008](https://x.com/chetaslua/status/2125253343480275008)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125253343480275008.webp">
+  <img src="previews/2125253343480275008.gif" width="864" alt="《The Tea Ride》原帖 · 视频节选">
+</picture>
+
+### 《The Last Page》原帖
+
+X 帖归于 5.6，提交署名是 5.5。制作提示词要求片尾改写成 5.6，截图是 Opus 5.5 Extra 客户端标签。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125226204764733481](https://x.com/chetaslua/status/2125226204764733481)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125226204764733481.webp">
+  <img src="previews/2125226204764733481.gif" width="864" alt="《The Last Page》原帖 · 视频节选">
+</picture>
+
+### 《Noroi / Iwai》原帖
+
+X 帖归于 Opus 5.6，项目提交共作署名却是 Opus 5.5。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125331978891461023](https://x.com/chetaslua/status/2125331978891461023)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125331978891461023.webp">
+  <img src="previews/2125331978891461023.gif" width="864" alt="《Noroi / Iwai》原帖 · 视频节选">
+</picture>
+
+### 《bide / Danny Boy》原帖
+
+X 帖归于 Opus 5.6，项目 README 写明 Opus 5.5 和子代理。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125288009990103316](https://x.com/chetaslua/status/2125288009990103316)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125288009990103316.webp">
+  <img src="previews/2125288009990103316.gif" width="864" alt="《bide / Danny Boy》原帖 · 视频节选">
+</picture>
+
+### 《bide / Danny Boy》11 月 27 日重发
+
+X 媒体引用指回原作者此前的 151.75 秒短片，不是独立新作品。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2126345165485072895](https://x.com/chetaslua/status/2126345165485072895)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125288009990103316.webp">
+  <img src="previews/2125288009990103316.gif" width="864" alt="《bide / Danny Boy》11 月 27 日重发 · 视频节选">
+</picture>
+
+### 《BLACKOUT》79 秒动画
+
+X 帖写 Opus 5.6，作者的 GitHub 仓库写 Claude Fable 5.2。不是《DYNAMO》。
+
+作者　anstap（anstapnever）　·　原帖　[x.com/anstapnever/status/2126408347759128770](https://x.com/anstapnever/status/2126408347759128770)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126408347759128770.webp">
+  <img src="previews/2126408347759128770.gif" width="864" alt="《BLACKOUT》79 秒动画 · 视频节选">
+</picture>
+
+### 《One Sweep》78 秒 Three.js 动画
+
+这支片更早公开过。作者仓库写 Opus 5.5，不计入 5.6 主案例。
+
+作者　anstap（anstapnever）　·　原帖　[x.com/anstapnever/status/2125334916305231885](https://x.com/anstapnever/status/2125334916305231885)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125334916305231885.webp">
+  <img src="previews/2125334916305231885.gif" width="864" alt="《One Sweep》78 秒 Three.js 动画 · 视频节选">
+</picture>
+
+### 《Claude Pelican 1》仿发布片
+
+原帖写 5.6/6，版本不明确。片中模仿官方发布的 Claude Pelican 1 本身是虚构模型。
+
+作者　kirill sh（shneural）　·　原帖　[x.com/shneural/status/2125658847323017291](https://x.com/shneural/status/2125658847323017291)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125658847323017291.webp">
+  <img src="previews/2125658847323017291.gif" width="864" alt="《Claude Pelican 1》仿发布片 · 视频节选">
+</picture>
+
+### 第一人称草地场景
+
+原作者最初称是 5.6，后来表示也可能是 Fable 5.5 或别的模型。
+
+作者　J A Z I I（notjazii）　·　原帖　[x.com/notjazii/status/2125583440859037877](https://x.com/notjazii/status/2125583440859037877)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125583440859037877.webp">
+  <img src="previews/2125583440859037877.gif" width="864" alt="第一人称草地场景 · 视频节选">
+</picture>
+
+### 只标为 Opus-Next 的活动网站
+
+作者只用了 Opus-Next 标签，不能与 5.6 等同。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2126404452106285563](https://x.com/fluxxrider/status/2126404452106285563)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126404452106285563.webp">
+  <img src="previews/2126404452106285563.gif" width="864" alt="只标为 Opus-Next 的活动网站 · 归档网页实录">
+</picture>
+
+### Andrew 的未明确型号原帖
+
+作者没有确定使用的是 Opus 还是 Fable。
+
+作者　AndrewOnXYZ　·　原帖　[x.com/AndrewOnXYZ/status/2119109057046892802](https://x.com/AndrewOnXYZ/status/2119109057046892802)
+
+<picture>
+  <source type="image/webp" srcset="previews/2119109057046892802.webp">
+  <img src="previews/2119109057046892802.gif" width="864" alt="Andrew 的未明确型号原帖 · 视频节选">
+</picture>
+
+### 互动演示《The Last Boring Slide》的引用帖
+
+展示的是 X 用户 fluxxrider 的同一份演示，没有另做一份。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125910807943037163](https://x.com/chetaslua/status/2125910807943037163)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125910807943037163.webp">
+  <img src="previews/2125910807943037163.gif" width="648" alt="互动演示《The Last Boring Slide》的引用帖 · 视频节选">
+</picture>
+
+### 海上救援直升机对照的重传
+
+与 X 用户 pr0mptcat 更早发出的直升机对照逐帧对上，虽然重传后媒体 ID 不同。
+
+作者　Klonzu　·　原帖　[x.com/Klonzu/status/2126724878908760221](https://x.com/Klonzu/status/2126724878908760221)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126724878908760221.webp">
+  <img src="previews/2126724878908760221.gif" width="641" alt="海上救援直升机对照的重传 · 视频节选">
+</picture>
+
+### 11 月 30 日模型对照重传一
+
+X 用户 RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。 画面取自 pr0mptcat 发布的原帖。
+
+作者　Fede(URU) 🇺🇾（RealFedeURU）　·　原帖　[x.com/RealFedeURU/status/2127191280224731576](https://x.com/RealFedeURU/status/2127191280224731576)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126790233543123361.webp">
+  <img src="previews/2126790233543123361.gif" width="641" alt="11 月 30 日模型对照重传一 · 视频节选">
+</picture>
+
+### 11 月 30 日模型对照重传二
+
+X 用户 RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。 画面取自 pr0mptcat 发布的原帖。
+
+作者　Fede(URU) 🇺🇾（RealFedeURU）　·　原帖　[x.com/RealFedeURU/status/2127189701186769027](https://x.com/RealFedeURU/status/2127189701186769027)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127084673738133825.webp">
+  <img src="previews/2127084673738133825.gif" width="641" alt="11 月 30 日模型对照重传二 · 视频节选">
+</picture>
+
+### 11 月 30 日模型对照重传三
+
+X 用户 RealFedeURU 使用了其他作者原帖的媒体，本帖不是独立制作记录。 画面取自 N1njaCodex 发布的原帖。
+
+作者　Fede(URU) 🇺🇾（RealFedeURU）　·　原帖　[x.com/RealFedeURU/status/2127189799077314671](https://x.com/RealFedeURU/status/2127189799077314671)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127189799077314671.webp">
+  <img src="previews/2127189799077314671.gif" width="864" alt="11 月 30 日模型对照重传三 · 视频节选">
+</picture>
+
+### 飞船素材原帖
+
+背后的运行者和模型没有从帖子中核实，不能作为新版模型独立案例。
+
+作者　NinjaCodex（N1njaCodex）　·　原帖　[x.com/N1njaCodex/status/2126727842767540693](https://x.com/N1njaCodex/status/2126727842767540693)
+
+<picture>
+  <source type="image/webp" srcset="previews/2127189799077314671.webp">
+  <img src="previews/2127189799077314671.gif" width="864" alt="飞船素材原帖 · 视频节选">
+</picture>
+
+### VoxelBench 榜单流传帖
+
+榜单不是该发帖人发布的创作，未计入作品案例。 下图依次展示原图全貌与局部。
+
+作者　Ananth（Ananth7e）　·　原帖　[x.com/Ananth7e/status/2126748393070575687](https://x.com/Ananth7e/status/2126748393070575687)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126748393070575687.webp">
+  <img src="previews/2126748393070575687.gif" width="864" alt="VoxelBench 榜单流传帖 · 原图局部放大">
+</picture>
+
+### 缺少署名的模型对照
+
+对照贴没有一手制作归因，不计作创作案例。
+
+作者　AI Desk（theaidesk\_）　·　原帖　[x.com/theaidesk_/status/2125972266273943911](https://x.com/theaidesk_/status/2125972266273943911)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125972266273943911.webp">
+  <img src="previews/2125972266273943911.gif" width="864" alt="缺少署名的模型对照 · 视频节选">
+</picture>
+
+### 《The City Stands Up》原帖
+
+X 帖归于 5.6／Next，作者仓库写 Opus 5.5，最终仓库版的声音和片尾又经过迭代。
+
+作者　Rez（RezAIT00）　·　原帖　[x.com/RezAIT00/status/2125584762710466881](https://x.com/RezAIT00/status/2125584762710466881)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125584762710466881.webp">
+  <img src="previews/2125584762710466881.gif" width="864" alt="《The City Stands Up》原帖 · 视频节选">
+</picture>
+
+### 《Opus Creates》原帖
+
+X 帖归于 5.6／Next，公开记录只证明请求 claude-opus-5-5，没有记录实际提供服务的模型。
+
+作者　Rez（RezAIT00）　·　原帖　[x.com/RezAIT00/status/2125766502985224495](https://x.com/RezAIT00/status/2125766502985224495)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125766502985224495.webp">
+  <img src="previews/2125766502985224495.gif" width="864" alt="《Opus Creates》原帖 · 视频节选">
+</picture>
 
 ## Opus 5.5 对照
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/a23333c2a59d312e7317d0cda9430948f4fcdd07f7d0e17e60ce49901eb48dae.mp4"><img src="previews/2114585876160455057.webp" alt="代码复刻 Kurzgesagt 风格讲解片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>084 · 代码复刻 Kurzgesagt 风格讲解片</strong>　视频／3D<br>用 Opus 5.5 + HyperFrames Studio、全程代码复刻 Kurzgesagt 风格的约 11 分钟讲解片（作者称约 2 小时内完成）<br>发帖 <a href="https://x.com/WaterrrMiao">@WaterrrMiao</a> · 原帖 <a href="https://x.com/WaterrrMiao/status/2114585876160455057">x.com/WaterrrMiao/status/2114585876160455057</a><br>来源　<a href="https://video.twimg.com/amplify_video/2114583237372903424/vid/avc1/480x270/v-hO_pRURRMXkUBp.mp4">X 原视频</a> |
-| <a href="media/files/1be0574e7b811112daa2fe56a8dc27f1368291eaf8f5e2741b743bd13b8bd3de.mp4"><img src="previews/2106324239121100905.webp" alt="GPT-6 Astra 与 Opus 5.5 的同提示词对照 · 视频节选" width="148"></a><br><sub>视频节选</sub> | <strong>085 · GPT-6 Astra 与 Opus 5.5 的同提示词对照</strong>　视频／3D<br>同一提示词对比 GPT-6 Astra 与 Claude Opus 5.5 的生成结果（附演示）<br>发帖 <a href="https://x.com/viktoroddy">@viktoroddy</a> · 原帖 <a href="https://x.com/viktoroddy/status/2106324239121100905">x.com/viktoroddy/status/2106324239121100905</a><br>来源　<a href="https://video.twimg.com/amplify_video/2106324123458879488/vid/avc1/720x1022/M7CYnbBEjg_Lbgtx.mp4">X 原视频</a> |
-| <a href="media/files/b73be86e04a541134d3e771f698096e8510e25bdac4387f2320a3e474abaa36f.mp4"><img src="previews/2123507543544680797.webp" alt="三款模型的纯代码飞机场景 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>086 · 三款模型的纯代码飞机场景</strong>　视频／3D<br>无预制 3D 资产、纯代码生成的飞机场景：对比 Opus 5.5、Gemini 4 Neon、GPT-6.2 Astra（帖内给出大致 API 成本）<br>发帖 <a href="https://x.com/ivanainai">@ivanainai</a> · 原帖 <a href="https://x.com/ivanainai/status/2123507543544680797">x.com/ivanainai/status/2123507543544680797</a><br>来源　<a href="https://video.twimg.com/amplify_video/2123503840410415104/vid/avc1/720x1280/beFi_wfxmLAYwA3v.mp4">X 原视频</a> |
-| <a href="media/files/88317d4eb863575eb1cd5a76a4b5a412348c96d85056db394f28e9eecc272d01.mp4"><img src="previews/2111109914055803222.webp" alt="森林里漫步的鹿 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>087 · 森林里漫步的鹿</strong>　视频／3D<br>森林里漫步的鹿：Tripo API 负责角色生成，Claude Opus 5.5 编写可交互环境，约 1 小时 vibe coded<br>发帖 <a href="https://x.com/tripoai">@tripoai</a> · 原帖 <a href="https://x.com/tripoai/status/2111109914055803222">x.com/tripoai/status/2111109914055803222</a><br>来源　<a href="https://video.twimg.com/amplify_video/2111034685212225536/vid/avc1/1280x720/EpD5INxqGLRTL-68.mp4">X 原视频</a> |
-| <a href="media/files/15b179b4bfcaf0202e47002f4cb4eee85cd77786ce82fc80e9422ed17debfb51.mp4"><img src="previews/2119527377109672111.webp" alt="Three.js 三维场景对照 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>088 · Three.js 三维场景对照</strong>　视频／3D<br>Claude Opus 5.5 对 GPT-6 Astra 的 Three.js 三维场景对比（帖内写了耗时与费用）<br>发帖 <a href="https://x.com/EnvolDev">@EnvolDev</a> · 原帖 <a href="https://x.com/EnvolDev/status/2119527377109672111">x.com/EnvolDev/status/2119527377109672111</a><br>来源　<a href="https://video.twimg.com/amplify_video/2119508814924070912/vid/avc1/720x720/MeqHzngz74ziNd8i.mp4">X 原视频</a> |
-| <a href="media/files/7c7a1b7bce6a6a9c6656fd1eb6728b4f22c51df809d4dae1b24a882f7be87cbd.mp4"><img src="previews/2105311415636836842.webp" alt="视频制作教程与演示 · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>089 · 视频制作教程与演示</strong>　视频／3D<br>作者用 Opus 5.5 做了一批视频并写成教程，连讲解视频本身也是用 Opus 5.5 做的<br>发帖 <a href="https://x.com/threeaus">@threeaus</a> · 原帖 <a href="https://x.com/threeaus/status/2105311415636836842">x.com/threeaus/status/2105311415636836842</a><br>来源　<a href="https://video.twimg.com/amplify_video/2105308556992098304/vid/avc1/720x1280/rKv6HmsWQF9-LEqx.mp4">X 原视频</a> |
-| <a href="media/files/7d96eee1f5f3bb814fa838ac58dc594ed5112f8bea1bdbf634cd47637fa0b022.mp4"><img src="previews/2116566493999792324.webp" alt="Trick or Treat 三维场景 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>090 · Trick or Treat 三维场景</strong>　视频／3D<br>受 Shirota 启发的 Trick or Treat 场景，用 Claude Opus 5.5 + Three.js 制作<br>发帖 <a href="https://x.com/techartist_">@techartist_</a> · 原帖 <a href="https://x.com/techartist_/status/2116566493999792324">x.com/techartist_/status/2116566493999792324</a><br>来源　<a href="https://video.twimg.com/amplify_video/2116565780972404737/vid/avc1/1222x720/tPppczDIhTM-kNoL.mp4">X 原视频</a> · <a href="https://iamtechartist.com/trick-or-tear/">网页来源 · iamtechartist.com</a> |
-| <a href="media/files/28cc1eed20749b3adf9f962f072a8066280458e7e90deee9e0d836b6b8d34dff.mp4"><img src="previews/2102572196623487072.webp" alt="Higgsfield 宇宙场景 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>091 · Higgsfield 宇宙场景</strong>　视频／3D<br>只用一条提示词、用 Claude Opus 5.5 vibe coded 出的 Higgsfield 宇宙场景<br>发帖 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 原帖 <a href="https://x.com/higgsfield_ai/status/2102572196623487072">x.com/higgsfield_ai/status/2102572196623487072</a><br>来源　<a href="https://video.twimg.com/amplify_video/2102571735065542656/vid/avc1/960x720/XgYkzOchG9pxhZUW.mp4">X 原视频</a> |
-| <a href="media/files/cb8938cb4ee2a5b4b3a216c443f5073ea2c4097e42534118eb314cde753e3d7a.mp4"><img src="previews/2125269438115012808.webp" alt="SkillSync 介绍视频 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>092 · SkillSync 介绍视频</strong>　视频／3D<br>用 Opus 5.5 和预先保存的 Paper Trails skill 制作的 SkillSync 介绍视频<br>发帖 <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 原帖 <a href="https://x.com/Haleeeemahh/status/2125269438115012808">x.com/Haleeeemahh/status/2125269438115012808</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125269009981399041/vid/avc1/1280x720/-r7EPZv5vCYpD11w.mp4">X 原视频</a> |
-| <a href="media/files/b598721c9cc04f282c0097a43e9879004926685f0d061fb29535ebdb57513a11.mp4"><img src="previews/2105227570862284961.webp" alt="Obsidian 模板 Logo 动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>093 · Obsidian 模板 Logo 动画</strong>　视频／3D<br>用 Opus 5.5 + Blender 为自己的 Obsidian 模板 Logo 做的小动画（作者称改了 82 次，并非 one-shot）<br>发帖 <a href="https://x.com/eryidebiji">@eryidebiji</a> · 原帖 <a href="https://x.com/eryidebiji/status/2105227570862284961">x.com/eryidebiji/status/2105227570862284961</a><br>来源　<a href="https://video.twimg.com/amplify_video/2105226808451104770/vid/avc1/1280x720/dxgPwO5wkgYTgXHm.mp4">X 原视频</a> |
-| <a href="https://random-eyes.vercel.app/"><img src="previews/2114728309661851962.webp" alt="用实测人口数据生成随机眼睛 · 归档网页实录" width="240"></a><br><sub>归档网页实录</sub> | <strong>094 · 用实测人口数据生成随机眼睛</strong>　视频／3D<br>基于实测人口数据、可用按钮随机生成的眼睛；Three.js + Claude Opus 5.5，161 次提交、4455 行 GLSL<br>发帖 <a href="https://x.com/__rockbiter">@__rockbiter</a> · 原帖 <a href="https://x.com/__rockbiter/status/2114728309661851962">x.com/__rockbiter/status/2114728309661851962</a><br>来源　<a href="https://random-eyes.vercel.app/">网页来源 · random-eyes.vercel.app</a> |
-| <a href="media/files/8ae4893d4eabd1126ff1b7867504beb109c39e8165cd2bbfd8bbe6595fbd89ed.mp4"><img src="previews/2111659007564026121.webp" alt="账号解封失败的故事视频 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>095 · 账号解封失败的故事视频</strong>　视频／3D<br>用 Opus 5.5 做的账号解封失败故事视频（作者称下午就做完，对比此前用 Codex 迭代三天）<br>发帖 <a href="https://x.com/lanshu">@lanshu</a> · 原帖 <a href="https://x.com/lanshu/status/2111659007564026121">x.com/lanshu/status/2111659007564026121</a><br>来源　<a href="https://x.com/LufzzLiz/status/2111659007564026121">素材原帖 · @LufzzLiz</a> · <a href="https://video.twimg.com/amplify_video/2111657652476624896/vid/avc1/640x360/q2c2oGuyR_rGjeVN.mp4">X 原视频</a> |
-| <a href="media/files/d4f5877e53565a6e4990b2ce407f41d650407bd59c3fda89864f360c4bf94132.mp4"><img src="previews/2121662880802046398.webp" alt="爱国者 PAC-3 内部结构动画 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>096 · 爱国者 PAC-3 内部结构动画</strong>　视频／3D<br>用代码（无现成 3D 文件）拆解的爱国者 PAC-3 拦截弹内部结构<br>发帖 <a href="https://x.com/kursormaxx">@kursormaxx</a> · 原帖 <a href="https://x.com/kursormaxx/status/2121662880802046398">x.com/kursormaxx/status/2121662880802046398</a><br>来源　<a href="https://video.twimg.com/amplify_video/2121662768495439872/vid/avc1/1280x720/j0QTILHDJJRW76V1.mp4">X 原视频</a> |
-| <a href="media/files/102b44c5163ab2ff0aae0ceed3dfb0317ea25abfeafc71f456e2a3c1849c8d65.mp4"><img src="previews/2117826069101502661.webp" alt="《雪人》三十周年纪念 MV · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>097 · 《雪人》三十周年纪念 MV</strong>　视频／3D<br>范晓萱《雪人》三十周年纪念 MV：让 Claude Opus 5.5 写 Three.js，逐帧渲染，没有实拍<br>发帖 <a href="https://x.com/thinkszyg">@thinkszyg</a> · 原帖 <a href="https://x.com/thinkszyg/status/2117826069101502661">x.com/thinkszyg/status/2117826069101502661</a><br>来源　<a href="https://video.twimg.com/amplify_video/2117822603691958272/vid/avc1/480x270/tVQvJcj7V1hyDdTg.mp4">X 原视频</a> |
-| <a href="media/files/4bca7bf819f1bf3db7e8b9ba27178ec005738bb8f8add9426092c83df5e7c94b.jpg"><img src="previews/2116002264460705897.webp" alt="三维海岛世界 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>098 · 三维海岛世界</strong>　视频／3D<br>约 3 小时用 Claude Opus 5.5 + Three.js 搭建的三维海岛世界（海浪、村庄、帆船等）<br>发帖 <a href="https://x.com/hasibdreamer35">@hasibdreamer35</a> · 原帖 <a href="https://x.com/hasibdreamer35/status/2116002264460705897">x.com/hasibdreamer35/status/2116002264460705897</a><br>来源　<a href="https://pbs.twimg.com/media/HV2KkeFbMAEEsQP.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HV2KmY5aIAENck5.jpg?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HV2LzBtaoAAhjzq.jpg?name=orig">X 原图 3</a> · <a href="https://pbs.twimg.com/media/HV2MLpFbEAA33se.jpg?name=orig">X 原图 4</a> · <a href="https://github.com/mdhasibul35/lantern-isle/tree/d50ac82ea2a19c5e4248c7dddaddd64b0a2ed46a">源码 · mdhasibul35/lantern-isle</a> · <a href="https://mdhasibul35.github.io/lantern-isle/">网页来源 · mdhasibul35.github.io</a> |
-| <a href="media/files/eff9056fd596ca5f2c0257b25f9865b22453136a6c15824f02b1b1d361c8d26e.mp4"><img src="previews/2120720293417431310.webp" alt="Glasswood 玻璃森林 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>099 · Glasswood 玻璃森林</strong>　视频／3D<br>Glasswood：可交互的玻璃森林，按住吸气、松开让光波穿过树木；作者称 one-shot<br>发帖 <a href="https://x.com/DadWhoBuilds">@DadWhoBuilds</a> · 原帖 <a href="https://x.com/DadWhoBuilds/status/2120720293417431310">x.com/DadWhoBuilds/status/2120720293417431310</a><br>来源　<a href="https://video.twimg.com/amplify_video/2120719793011736576/vid/avc1/1280x720/uMw7WIkN7Wbu-A8u.mp4">X 原视频</a> · <a href="https://superlative-selkie-28ad54.netlify.app/Glasswood.html">网页来源 · superlative-selkie-28ad54.netlify.app</a> |
-| <a href="media/files/745c0df33bae0b9d29230e6db46492a0b677fc7f456945d50f5870b61ebb1436.mp4"><img src="previews/2114173223281783215.webp" alt="Roblox Simulator · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>100 · Roblox Simulator</strong>　游戏／可玩原型<br>用 Claude Opus 5.5 vibe coded 的 Roblox Simulator（动物和蛋素材包除外），作者称 3 天发布<br>发帖 <a href="https://x.com/killahdev">@killahdev</a> · 原帖 <a href="https://x.com/killahdev/status/2114173223281783215">x.com/killahdev/status/2114173223281783215</a><br>来源　<a href="https://video.twimg.com/amplify_video/2114173051789078529/vid/avc1/1280x720/ajuZhBdDoPijsOuM.mp4?tag=14">X 原视频</a> |
-| <a href="media/files/898e33bbc7256d4cb5f6b8356a31509e8a7723dd319883afddb57edd73223f2a.mp4"><img src="previews/2103622389573505119.webp" alt="赛博朋克肉鸽射击游戏 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>101 · 赛博朋克肉鸽射击游戏</strong>　游戏／可玩原型<br>赛博朋克肉鸽射击游戏：Claude Opus 5.5 在 Claude Code 里经 MCP 调用 Meshy、Blender、ElevenLabs、Unity，从概念图做到可玩的 Windows 构建<br>发帖 <a href="https://x.com/VORTEX_Promos">@VORTEX_Promos</a> · 原帖 <a href="https://x.com/VORTEX_Promos/status/2103622389573505119">x.com/VORTEX_Promos/status/2103622389573505119</a><br>来源　<a href="https://video.twimg.com/amplify_video/2103619514701156352/vid/avc1/480x270/fQgwtjyyDGyO52Ls.mp4">X 原视频</a> |
-| <a href="media/files/0257c5a00a993721ab4e0259339523d20e8350edb2f6240ee62f103550c2609d.jpg"><img src="previews/2103669818926961133.webp" alt="Splatoon 风格的游戏与画廊 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>102 · Splatoon 风格的游戏与画廊</strong>　游戏／可玩原型<br>用 Claude Opus 5.5 做的 Splatoon 风格游戏与画廊，作者称将开源<br>发帖 <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · 原帖 <a href="https://x.com/JaydenDavisNC/status/2103669818926961133">x.com/JaydenDavisNC/status/2103669818926961133</a><br>来源　<a href="https://pbs.twimg.com/media/HTG7k5ZXYAAsp6M.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HTG7xxPWEAAXF1_.jpg?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HTG79nxXcAA1opx.jpg?name=orig">X 原图 3</a> · <a href="https://pbs.twimg.com/media/HTG8SvxWEAACQw7.jpg?name=orig">X 原图 4</a> |
-| <a href="media/files/b2454e2eea1436d7c9b74b51c332d79987f9da8bec7794ffa2312d9f1785004c.mp4"><img src="previews/2121562182613967082.webp" alt="单 HTML 的可玩 3D 动漫 TPS · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>103 · 单 HTML 的可玩 3D 动漫 TPS</strong>　游戏／可玩原型<br>36 小时做出的可玩 3D 动漫 TPS，整个游戏打成一个 33 MB 离线 HTML；工具栈为 Fable 5.2 + Opus 5.5 + Tripo + Blender + GPT Image + Suno + Three.js，并非只用 Opus 5.5<br>发帖 <a href="https://x.com/Nenlyonis">@Nenlyonis</a> · 原帖 <a href="https://x.com/Nenlyonis/status/2121562182613967082">x.com/Nenlyonis/status/2121562182613967082</a><br>来源　<a href="https://video.twimg.com/amplify_video/2121560111705657345/vid/avc1/480x270/k8zJux4h-BuarUGf.mp4">X 原视频</a> |
-| <a href="media/files/a0e353c9e4d110209d8612eade1ebd48bf20addef14742057f0eb3cf4636fa36.mp4"><img src="previews/2112619752606642371.webp" alt="可玩 3D 游戏原型 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>104 · 可玩 3D 游戏原型</strong>　游戏／可玩原型<br>可玩 3D 游戏：绑定、动画和房间为代码生成，模型来自 Tripo；作者写了 2 天、31 次 Claude Code 会话<br>发帖 <a href="https://x.com/0xKense1">@0xKense1</a> · 原帖 <a href="https://x.com/0xKense1/status/2112619752606642371">x.com/0xKense1/status/2112619752606642371</a><br>来源　<a href="https://video.twimg.com/amplify_video/2112619505058729984/vid/avc1/1280x720/omw1Nr_qhac_demh.mp4">X 原视频</a> |
-| <a href="media/files/2d557434f8ef0c662374b01b49624bcbba02fd97988306ca87d9b2b40c6a1288.jpg"><img src="previews/2116099540155768870.webp" alt="SKYSHARD 可玩 3D 游戏 · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>105 · SKYSHARD 可玩 3D 游戏</strong>　游戏／可玩原型<br>SKYSHARD：约 3 小时用 Three.js 和 Claude Opus 5.5 做的可玩 3D 游戏，帖内附试玩和源码链接<br>发帖 <a href="https://x.com/hasibdreamer35">@hasibdreamer35</a> · 原帖 <a href="https://x.com/hasibdreamer35/status/2116099540155768870">x.com/hasibdreamer35/status/2116099540155768870</a><br>来源　<a href="https://pbs.twimg.com/media/HV2S7ANbwAAkfCd.jpg?name=orig">X 原图</a> · <a href="https://github.com/mdhasibul35/skyshard/tree/ccc9f9fba2dd05e68c8c53ef68f33f51348d696b">源码 · mdhasibul35/skyshard</a> · <a href="https://mdhasibul35.github.io/skyshard/">网页来源 · mdhasibul35.github.io</a> |
-| <a href="media/files/bed836ceb15c3fbc6181c2e918d83c957e621a49df762bb0ec1b9b5de408f941.mp4"><img src="previews/2113321891322548580.webp" alt="纯代码手机游戏 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>106 · 纯代码手机游戏</strong>　游戏／可玩原型<br>手机游戏：代码由 Claude Opus 5.5 完成，语音和音效用 ElevenLabs，无游戏引擎和付费素材<br>发帖 <a href="https://x.com/solotechdev">@solotechdev</a> · 原帖 <a href="https://x.com/solotechdev/status/2113321891322548580">x.com/solotechdev/status/2113321891322548580</a><br>来源　<a href="https://video.twimg.com/amplify_video/2113320028669878272/vid/avc1/778x360/dT1T7fyHzpL6HWSt.mp4">X 原视频</a> |
-| <a href="media/files/44fb26df48e940538bc07c7e8c67d7ae34c6152fccaa946d3cc0a288f0f704bf.jpg"><img src="previews/2114055708937421113.webp" alt="Pele 库的 JavaScript 图解 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>107 · Pele 库的 JavaScript 图解</strong>　网页／交互演示<br>用 JavaScript 在 Pele 库上绘制的图表 / 图解，Made with Claude Opus 5.5<br>发帖 <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 原帖 <a href="https://x.com/kevin_t_ngo/status/2114055708937421113">x.com/kevin_t_ngo/status/2114055708937421113</a><br>来源　<a href="https://pbs.twimg.com/media/HVaf8jMaEAAuEpN.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HVaf9fka8AAqQHy.jpg?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HVaf-d3bgAAC4s7.jpg?name=orig">X 原图 3</a> |
-| <a href="media/files/c2c2eb998c7d1753c1612ee1de3ea256f3629e66e95455f35cc171488e21ea26.mp4"><img src="previews/2114717745443127698.webp" alt="像素风互动作品集 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>108 · 像素风互动作品集</strong>　网页／交互演示<br>可交互的像素风作品集网站（蝴蝶与花），made with Claude Opus 5.5<br>发帖 <a href="https://x.com/ann_nnng">@ann_nnng</a> · 原帖 <a href="https://x.com/ann_nnng/status/2114717745443127698">x.com/ann_nnng/status/2114717745443127698</a><br>来源　<a href="https://video.twimg.com/amplify_video/2114716361901686784/vid/avc1/982x720/qA18--yIZhIgIN3n.mp4">X 原视频</a> · <a href="https://www.bubbbly.com/butterfly-meadow">网页来源 · www.bubbbly.com</a> |
-| <a href="media/files/65fdf34f44d2c66a475cf8c987b814866d372a9f637dcc29cff160ff633e1113.mp4"><img src="previews/2114542002142617626.webp" alt="Roblox 缩略图网站 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>109 · Roblox 缩略图网站</strong>　网页／交互演示<br>用 Claude Opus 5.5 vibe coded 的 Roblox 缩略图网站，作者称约 2 天<br>发帖 <a href="https://x.com/imbreakingblox">@imbreakingblox</a> · 原帖 <a href="https://x.com/imbreakingblox/status/2114542002142617626">x.com/imbreakingblox/status/2114542002142617626</a><br>来源　<a href="https://video.twimg.com/amplify_video/2114540778470928384/vid/avc1/1280x720/n74vFmJ6Uk61mvk7.mp4?tag=14">X 原视频</a> |
-| <a href="media/files/f768673aeb0f4d41c2b4c777b3ef2f71ac9ba35bfc08f5fa62de9b92c41f1645.jpg"><img src="previews/2114686833783382332.webp" alt="Mesa AI 的首页主视觉 · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>110 · Mesa AI 的首页主视觉</strong>　网页／交互演示<br>Mesa AI 的 Hero 区块：Figma + Claude Opus 5.5，背景另用 nano banana 2.1<br>发帖 <a href="https://x.com/uixhassan">@uixhassan</a> · 原帖 <a href="https://x.com/uixhassan/status/2114686833783382332">x.com/uixhassan/status/2114686833783382332</a><br>来源　<a href="https://pbs.twimg.com/media/HVjfp04bwAAvIYW.jpg?name=orig">X 原图</a> |
-| <a href="media/files/5dc0fc429892a320200c6cacbf8083c0192f972d4a2353a6407dcf809190c855.mp4"><img src="previews/2119524077131981010.webp" alt="科技公司官网 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>111 · 科技公司官网</strong>　网页／交互演示<br>作者自己的科技公司官网：Claude Opus 5.5 + Three.js + Lenis<br>发帖 <a href="https://x.com/KelvinOmoluyi">@KelvinOmoluyi</a> · 原帖 <a href="https://x.com/KelvinOmoluyi/status/2119524077131981010">x.com/KelvinOmoluyi/status/2119524077131981010</a><br>来源　<a href="https://video.twimg.com/amplify_video/2119522493442478080/vid/avc1/1280x720/cGtA177-syXjoCRr.mp4">X 原视频</a> |
-| <a href="media/files/805d5bfd7a6e95b7bee39c51b86cb24a3a1ce5ccf39a4d726b3565e4f9f86412.jpg"><img src="previews/2120140801619493000.webp" alt="卡路里追踪应用 · 原图局部放大" width="102"></a><br><sub>原图局部放大</sub> | <strong>112 · 卡路里追踪应用</strong>　应用<br>自己 vibe coded 的卡路里追踪应用，用来替代付费软件<br>发帖 <a href="https://x.com/weswinder">@weswinder</a> · 原帖 <a href="https://x.com/weswinder/status/2120140801619493000">x.com/weswinder/status/2120140801619493000</a><br>来源　<a href="https://pbs.twimg.com/media/HWxASASWkAA6VHX.jpg?name=orig">X 原图</a> |
-| <a href="media/files/6a0dcfb897f45e133c6508c0b4b356d8c0961cb27ecfec6a1ecdda48480c8c15.mp4"><img src="previews/2106296299129823630.webp" alt="Jotseed 想法管理应用 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>113 · Jotseed 想法管理应用</strong>　应用<br>Jotseed：每日想法管理应用，Made with Claude Opus 5.5<br>发帖 <a href="https://x.com/tirthaexe">@tirthaexe</a> · 原帖 <a href="https://x.com/tirthaexe/status/2106296299129823630">x.com/tirthaexe/status/2106296299129823630</a><br>来源　<a href="https://video.twimg.com/amplify_video/2106295784983646208/vid/avc1/1280x720/Lp182QRM15mTP4Qp.mp4">X 原视频</a> · <a href="https://jotseed.com/">网页来源 · jotseed.com</a> |
-| <a href="media/files/b2fa8eeabc6f1da9381861d9a209fab9243bfad6fde3aaaaa93b31d924825a0f.mp4"><img src="previews/2118469887941030027.webp" alt="网页实时重设计浏览器扩展 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>114 · 网页实时重设计浏览器扩展</strong>　工具<br>基于 Claude Code CLI 的浏览器扩展：用 Opus 5.5 在任意网页上实时重设计，后开源<br>发帖 <a href="https://x.com/0xCodez">@0xCodez</a> · 原帖 <a href="https://x.com/0xCodez/status/2118469887941030027">x.com/0xCodez/status/2118469887941030027</a><br>来源　<a href="https://video.twimg.com/amplify_video/2118469657065611264/vid/avc1/1280x720/T0bMon9vQBPBVD4I.mp4">X 原视频</a> · <a href="https://github.com/0xCodez/redraft/tree/26ec731a4c78deff5609b86e3797045ebfe99e94">源码 · 0xCodez/redraft</a> · <a href="projects/github/0xCodez--redraft--v0.1.0--release.zip">归档发行包</a> |
-| <a href="media/files/5232f1cf616f8e7764c358eda467ca68449b5c6251239b895739f8ff21d7086e.jpg"><img src="previews/2115754048229933545.webp" alt="自动调音插件 · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>115 · 自动调音插件</strong>　工具<br>用 Opus 5.5 one-shot 做的自动调音（autotune）插件，并与音乐人一起继续打磨<br>发帖 <a href="https://x.com/MichaelSchuier">@MichaelSchuier</a> · 原帖 <a href="https://x.com/MichaelSchuier/status/2115754048229933545">x.com/MichaelSchuier/status/2115754048229933545</a><br>来源　<a href="https://pbs.twimg.com/media/HVyqnwvXwAAn5cK.jpg?name=orig">X 原图</a> |
-| <a href="media/files/cf3d92ba26887ad1428f62c9fc7ad4c662585bec2671f4354658a2dcc12179a5.mp4"><img src="previews/2106020945462984798.webp" alt="箔压风格卡片 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>116 · 箔压风格卡片</strong>　其他视觉<br>用 Claude Opus 5.5 做的箔压风格卡片<br>发帖 <a href="https://x.com/ann_nnng">@ann_nnng</a> · 原帖 <a href="https://x.com/ann_nnng/status/2106020945462984798">x.com/ann_nnng/status/2106020945462984798</a><br>来源　<a href="https://video.twimg.com/amplify_video/2106020611432873985/vid/avc1/1058x720/A5TwLUkvdDiZ7Q5G.mp4">X 原视频</a> |
-| <a href="media/files/09cad749d14934f3a3f3d2fbbe0ad882a8b4151decbd869740acead715707663.mp4"><img src="previews/2116468079794545038.webp" alt="万圣节贴纸包 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>117 · 万圣节贴纸包</strong>　其他视觉<br>用 Claude Opus 5.5 做的万圣节贴纸包<br>发帖 <a href="https://x.com/ann_nnng">@ann_nnng</a> · 原帖 <a href="https://x.com/ann_nnng/status/2116468079794545038">x.com/ann_nnng/status/2116468079794545038</a><br>来源　<a href="https://video.twimg.com/amplify_video/2116467784385466368/vid/avc1/832x720/7RrfGW-CCU9_L92E.mp4">X 原视频</a> |
-| <a href="media/files/4196666af04d6f6cc86287661d7ff871bed1c134600bf5da77fbe135134b4a96.mp4"><img src="previews/2105880513190007109.webp" alt="One Must Fall 2097 粉丝作品 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>118 · One Must Fall 2097 粉丝作品</strong>　其他视觉<br>为 One Must Fall 2097 粉丝制作的作品（正文只写 Made with Claude Opus 5.5，未写明是动画、页面还是其他媒介）<br>发帖 <a href="https://x.com/WoodruffJared">@WoodruffJared</a> · 原帖 <a href="https://x.com/WoodruffJared/status/2105880513190007109">x.com/WoodruffJared/status/2105880513190007109</a><br>来源　<a href="https://video.twimg.com/amplify_video/2105879682105434112/vid/avc1/640x360/v0hX1QmXxSPGE1Wg.mp4">X 原视频</a> |
-| <a href="media/files/e16c14c096a4f16483204126c1a0de80471d11a621dd645d28dd34ea9c07b6ff.mp4"><img src="previews/2116638949120647406.webp" alt="万圣节主题作品 · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>119 · 万圣节主题作品</strong>　其他视觉<br>万圣节主题作品，Made with Claude Opus 5.5（正文未展开具体形态）<br>发帖 <a href="https://x.com/devteamdrew">@devteamdrew</a> · 原帖 <a href="https://x.com/devteamdrew/status/2116638949120647406">x.com/devteamdrew/status/2116638949120647406</a><br>来源　<a href="https://video.twimg.com/amplify_video/2116638579027795968/vid/avc1/720x720/1G0idXqY21x4Hzxq.mp4">X 原视频</a> |
-| <a href="media/files/07999df03affd84c84aa0038216e1c0e4d94042177b88548b0a3e86806697349.mp4"><img src="previews/2105654031570059335.webp" alt="Joy of Building · 视频节选" width="209"></a><br><sub>视频节选</sub> | <strong>120 · Joy of Building</strong>　其他视觉<br>Joy of Building，Made with Claude Opus 5.5（正文未展开具体形态）<br>发帖 <a href="https://x.com/tirthaexe">@tirthaexe</a> · 原帖 <a href="https://x.com/tirthaexe/status/2105654031570059335">x.com/tirthaexe/status/2105654031570059335</a><br>来源　<a href="https://video.twimg.com/amplify_video/2105653633505513472/vid/avc1/720x720/PMLAzRaOu_T8TX8m.mp4">X 原视频</a> |
-| <a href="media/files/3af60b13526b133357ac291f4292d33759ec15ddd597de2a99340b5428832577.mp4"><img src="previews/2105398864652202332.webp" alt="纸船 The Paper Boat · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>121 · 纸船 The Paper Boat</strong>　其他视觉<br>纸船 The Paper Boat，made with Claude Opus 5.5（正文未展开具体形态）<br>发帖 <a href="https://x.com/tirthaexe">@tirthaexe</a> · 原帖 <a href="https://x.com/tirthaexe/status/2105398864652202332">x.com/tirthaexe/status/2105398864652202332</a><br>来源　<a href="https://video.twimg.com/amplify_video/2105398081516900352/vid/avc1/1280x720/xGPr_21bDdWO_p7U.mp4">X 原视频</a> |
-| <a href="media/files/2c9c98f60efb5e2333be4588d8085e9091d1ded48655a85ddc435992d4d207e4.mp4"><img src="previews/2106123747036102812.webp" alt="Does God answer back? · 视频节选" width="118"></a><br><sub>视频节选</sub> | <strong>122 · Does God answer back?</strong>　其他视觉<br>Does God answer back? Made with Claude Opus 5.5（正文未展开具体形态）<br>发帖 <a href="https://x.com/BennettWaisbren">@BennettWaisbren</a> · 原帖 <a href="https://x.com/BennettWaisbren/status/2106123747036102812">x.com/BennettWaisbren/status/2106123747036102812</a><br>来源　<a href="https://video.twimg.com/amplify_video/2106122724313837568/vid/avc1/480x852/JscK6iWiiknaALIT.mp4">X 原视频</a> |
+### 代码复刻 Kurzgesagt 风格讲解片
+
+用 Opus 5.5 + HyperFrames Studio、全程代码复刻 Kurzgesagt 风格的约 11 分钟讲解片（作者称约 2 小时内完成）
+
+作者　Miao Yang（WaterrrMiao）　·　原帖　[x.com/WaterrrMiao/status/2114585876160455057](https://x.com/WaterrrMiao/status/2114585876160455057)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114585876160455057.webp">
+  <img src="previews/2114585876160455057.gif" width="648" alt="代码复刻 Kurzgesagt 风格讲解片 · 视频节选">
+</picture>
+
+### GPT-6 Astra 与 Opus 5.5 的同提示词对照
+
+同一提示词对比 GPT-6 Astra 与 Claude Opus 5.5 的生成结果（附演示）
+
+作者　Viktor Oddy（viktoroddy）　·　原帖　[x.com/viktoroddy/status/2106324239121100905](https://x.com/viktoroddy/status/2106324239121100905)
+
+<picture>
+  <source type="image/webp" srcset="previews/2106324239121100905.webp">
+  <img src="previews/2106324239121100905.gif" width="564" alt="GPT-6 Astra 与 Opus 5.5 的同提示词对照 · 视频节选">
+</picture>
+
+### 三款模型的纯代码飞机场景
+
+无预制 3D 资产、纯代码生成的飞机场景：对比 Opus 5.5、Gemini 4 Neon、GPT-6.2 Astra（帖内给出大致 API 成本）
+
+作者　Ivana（ivanainai）　·　原帖　[x.com/ivanainai/status/2123507543544680797](https://x.com/ivanainai/status/2123507543544680797)
+
+<picture>
+  <source type="image/webp" srcset="previews/2123507543544680797.webp">
+  <img src="previews/2123507543544680797.gif" width="450" alt="三款模型的纯代码飞机场景 · 视频节选">
+</picture>
+
+### 森林里漫步的鹿
+
+森林里漫步的鹿：Tripo API 负责角色生成，Claude Opus 5.5 编写可交互环境，约 1 小时 vibe coded。
+
+作者　Tripo（tripoai）　·　原帖　[x.com/tripoai/status/2111109914055803222](https://x.com/tripoai/status/2111109914055803222)
+
+<picture>
+  <source type="image/webp" srcset="previews/2111109914055803222.webp">
+  <img src="previews/2111109914055803222.gif" width="864" alt="森林里漫步的鹿 · 视频节选">
+</picture>
+
+### Three.js 三维场景对照
+
+Claude Opus 5.5 对 GPT-6 Astra 的 Three.js 三维场景对比（帖内写了耗时与费用）
+
+作者　Tony（EnvolDev）　·　原帖　[x.com/EnvolDev/status/2119527377109672111](https://x.com/EnvolDev/status/2119527377109672111)
+
+<picture>
+  <source type="image/webp" srcset="previews/2119527377109672111.webp">
+  <img src="previews/2119527377109672111.gif" width="800" alt="Three.js 三维场景对照 · 视频节选">
+</picture>
+
+### 视频制作教程与演示
+
+作者用 Opus 5.5 做了一批视频并写成教程，连讲解视频本身也是用 Opus 5.5 做的。
+
+作者　陆三金（threeaus）　·　原帖　[x.com/threeaus/status/2105311415636836842](https://x.com/threeaus/status/2105311415636836842)
+
+<picture>
+  <source type="image/webp" srcset="previews/2105311415636836842.webp">
+  <img src="previews/2105311415636836842.gif" width="450" alt="视频制作教程与演示 · 视频节选">
+</picture>
+
+### Trick or Treat 三维场景
+
+受 Shirota 启发的 Trick or Treat 场景，用 Claude Opus 5.5 + Three.js 制作。
+
+作者　Techartist（techartist\_）　·　原帖　[x.com/techartist_/status/2116566493999792324](https://x.com/techartist_/status/2116566493999792324)
+
+<picture>
+  <source type="image/webp" srcset="previews/2116566493999792324.webp">
+  <img src="previews/2116566493999792324.gif" width="864" alt="Trick or Treat 三维场景 · 视频节选">
+</picture>
+
+### Higgsfield 宇宙场景
+
+只用一条提示词、用 Claude Opus 5.5 vibe coded 出的 Higgsfield 宇宙场景。
+
+作者　Higgsfield AI 🧩（higgsfield\_ai）　·　原帖　[x.com/higgsfield_ai/status/2102572196623487072](https://x.com/higgsfield_ai/status/2102572196623487072)
+
+<picture>
+  <source type="image/webp" srcset="previews/2102572196623487072.webp">
+  <img src="previews/2102572196623487072.gif" width="864" alt="Higgsfield 宇宙场景 · 视频节选">
+</picture>
+
+### SkillSync 介绍视频
+
+用 Opus 5.5 和预先保存的 Paper Trails skill 制作的 SkillSync 介绍视频。
+
+作者　Haleemah（Haleeeemahh）　·　原帖　[x.com/Haleeeemahh/status/2125269438115012808](https://x.com/Haleeeemahh/status/2125269438115012808)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125269438115012808.webp">
+  <img src="previews/2125269438115012808.gif" width="864" alt="SkillSync 介绍视频 · 视频节选">
+</picture>
+
+### Obsidian 模板 Logo 动画
+
+用 Opus 5.5 + Blender 为自己的 Obsidian 模板 Logo 做的小动画（作者称改了 82 次，并非 one-shot）
+
+作者　二一的笔记（eryidebiji）　·　原帖　[x.com/eryidebiji/status/2105227570862284961](https://x.com/eryidebiji/status/2105227570862284961)
+
+<picture>
+  <source type="image/webp" srcset="previews/2105227570862284961.webp">
+  <img src="previews/2105227570862284961.gif" width="864" alt="Obsidian 模板 Logo 动画 · 视频节选">
+</picture>
+
+### 用实测人口数据生成随机眼睛
+
+基于实测人口数据、可用按钮随机生成的眼睛；Three.js + Claude Opus 5.5，161 次提交、4455 行 GLSL。
+
+作者　Gianluca Lomarco（\_\_rockbiter）　·　原帖　[x.com/__rockbiter/status/2114728309661851962](https://x.com/__rockbiter/status/2114728309661851962)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114728309661851962.webp">
+  <img src="previews/2114728309661851962.gif" width="864" alt="用实测人口数据生成随机眼睛 · 归档网页实录">
+</picture>
+
+### 账号解封失败的故事视频
+
+用 Opus 5.5 做的账号解封失败故事视频（作者称下午就做完，对比此前用 Codex 迭代三天）
+
+作者　岚叔（lanshu）　·　原帖　[x.com/lanshu/status/2111659007564026121](https://x.com/lanshu/status/2111659007564026121)
+
+<picture>
+  <source type="image/webp" srcset="previews/2111659007564026121.webp">
+  <img src="previews/2111659007564026121.gif" width="864" alt="账号解封失败的故事视频 · 视频节选">
+</picture>
+
+### 爱国者 PAC-3 内部结构动画
+
+用代码（无现成 3D 文件）拆解的爱国者 PAC-3 拦截弹内部结构。
+
+作者　Kursor（kursormaxx）　·　原帖　[x.com/kursormaxx/status/2121662880802046398](https://x.com/kursormaxx/status/2121662880802046398)
+
+<picture>
+  <source type="image/webp" srcset="previews/2121662880802046398.webp">
+  <img src="previews/2121662880802046398.gif" width="864" alt="爱国者 PAC-3 内部结构动画 · 视频节选">
+</picture>
+
+### 《雪人》三十周年纪念 MV
+
+范晓萱《雪人》三十周年纪念 MV：让 Claude Opus 5.5 写 Three.js，逐帧渲染，没有实拍。
+
+作者　爆裂队长NEXT（thinkszyg）　·　原帖　[x.com/thinkszyg/status/2117826069101502661](https://x.com/thinkszyg/status/2117826069101502661)
+
+<picture>
+  <source type="image/webp" srcset="previews/2117826069101502661.webp">
+  <img src="previews/2117826069101502661.gif" width="648" alt="《雪人》三十周年纪念 MV · 视频节选">
+</picture>
+
+### 三维海岛世界
+
+约 3 小时用 Claude Opus 5.5 + Three.js 搭建的三维海岛世界（海浪、村庄、帆船等） 下图轮播原帖图片。
+
+作者　Hasibul Hasan（hasibdreamer35）　·　原帖　[x.com/hasibdreamer35/status/2116002264460705897](https://x.com/hasibdreamer35/status/2116002264460705897)
+
+<picture>
+  <source type="image/webp" srcset="previews/2116002264460705897.webp">
+  <img src="previews/2116002264460705897.gif" width="864" alt="三维海岛世界 · 原图轮播">
+</picture>
+
+### Glasswood 玻璃森林
+
+Glasswood：可交互的玻璃森林，按住吸气、松开让光波穿过树木；作者称 one-shot。
+
+作者　Dad Who Builds 👨‍💻🚀（DadWhoBuilds）　·　原帖　[x.com/DadWhoBuilds/status/2120720293417431310](https://x.com/DadWhoBuilds/status/2120720293417431310)
+
+<picture>
+  <source type="image/webp" srcset="previews/2120720293417431310.webp">
+  <img src="previews/2120720293417431310.gif" width="864" alt="Glasswood 玻璃森林 · 视频节选">
+</picture>
+
+### Roblox Simulator
+
+用 Claude Opus 5.5 vibe coded 的 Roblox Simulator（动物和蛋素材包除外），作者称 3 天发布。
+
+作者　killah（killahdev）　·　原帖　[x.com/killahdev/status/2114173223281783215](https://x.com/killahdev/status/2114173223281783215)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114173223281783215.webp">
+  <img src="previews/2114173223281783215.gif" width="864" alt="Roblox Simulator · 视频节选">
+</picture>
+
+### 赛博朋克肉鸽射击游戏
+
+赛博朋克肉鸽射击游戏：Claude Opus 5.5 在 Claude Code 里经 MCP 调用 Meshy、Blender、ElevenLabs、Unity，从概念图做到可玩的 Windows 构建。
+
+作者　VORTEX: AI Bros & AI Arena, Peak AI Buzz（VORTEX\_Promos）　·　原帖　[x.com/VORTEX_Promos/status/2103622389573505119](https://x.com/VORTEX_Promos/status/2103622389573505119)
+
+<picture>
+  <source type="image/webp" srcset="previews/2103622389573505119.webp">
+  <img src="previews/2103622389573505119.gif" width="648" alt="赛博朋克肉鸽射击游戏 · 视频节选">
+</picture>
+
+### Splatoon 风格的游戏与画廊
+
+用 Claude Opus 5.5 做的 Splatoon 风格游戏与画廊，作者称将开源。 下图轮播原帖图片。
+
+作者　Jayden Davis（JaydenDavisNC）　·　原帖　[x.com/JaydenDavisNC/status/2103669818926961133](https://x.com/JaydenDavisNC/status/2103669818926961133)
+
+<picture>
+  <source type="image/webp" srcset="previews/2103669818926961133.webp">
+  <img src="previews/2103669818926961133.gif" width="864" alt="Splatoon 风格的游戏与画廊 · 原图轮播">
+</picture>
+
+### 单 HTML 的可玩 3D 动漫 TPS
+
+36 小时做出的可玩 3D 动漫 TPS，整个游戏打成一个 33 MB 离线 HTML；工具栈为 Fable 5.2 + Opus 5.5 + Tripo + Blender + GPT Image + Suno + Three.js，并非只用 Opus 5.5。
+
+作者　Nenly（Nenlyonis）　·　原帖　[x.com/Nenlyonis/status/2121562182613967082](https://x.com/Nenlyonis/status/2121562182613967082)
+
+<picture>
+  <source type="image/webp" srcset="previews/2121562182613967082.webp">
+  <img src="previews/2121562182613967082.gif" width="648" alt="单 HTML 的可玩 3D 动漫 TPS · 视频节选">
+</picture>
+
+### 可玩 3D 游戏原型
+
+可玩 3D 游戏：绑定、动画和房间为代码生成，模型来自 Tripo；作者写了 2 天、31 次 Claude Code 会话。
+
+作者　Kensei（0xKense1）　·　原帖　[x.com/0xKense1/status/2112619752606642371](https://x.com/0xKense1/status/2112619752606642371)
+
+<picture>
+  <source type="image/webp" srcset="previews/2112619752606642371.webp">
+  <img src="previews/2112619752606642371.gif" width="864" alt="可玩 3D 游戏原型 · 视频节选">
+</picture>
+
+### SKYSHARD 可玩 3D 游戏
+
+SKYSHARD：约 3 小时用 Three.js 和 Claude Opus 5.5 做的可玩 3D 游戏，帖内附试玩和源码链接。 下图依次展示原图全貌与局部。
+
+作者　Hasibul Hasan（hasibdreamer35）　·　原帖　[x.com/hasibdreamer35/status/2116099540155768870](https://x.com/hasibdreamer35/status/2116099540155768870)
+
+<picture>
+  <source type="image/webp" srcset="previews/2116099540155768870.webp">
+  <img src="previews/2116099540155768870.gif" width="864" alt="SKYSHARD 可玩 3D 游戏 · 原图局部放大">
+</picture>
+
+### 纯代码手机游戏
+
+手机游戏：代码由 Claude Opus 5.5 完成，语音和音效用 ElevenLabs，无游戏引擎和付费素材。
+
+作者　SoloTech（solotechdev）　·　原帖　[x.com/solotechdev/status/2113321891322548580](https://x.com/solotechdev/status/2113321891322548580)
+
+<picture>
+  <source type="image/webp" srcset="previews/2113321891322548580.webp">
+  <img src="previews/2113321891322548580.gif" width="864" alt="纯代码手机游戏 · 视频节选">
+</picture>
+
+### Pele 库的 JavaScript 图解
+
+用 JavaScript 在 Pele 库上绘制的图表 / 图解，Made with Claude Opus 5.5。 下图轮播原帖图片。
+
+作者　Kevin Ngo（kevin\_t\_ngo）　·　原帖　[x.com/kevin_t_ngo/status/2114055708937421113](https://x.com/kevin_t_ngo/status/2114055708937421113)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114055708937421113.webp">
+  <img src="previews/2114055708937421113.gif" width="800" alt="Pele 库的 JavaScript 图解 · 原图轮播">
+</picture>
+
+### 像素风互动作品集
+
+可交互的像素风作品集网站（蝴蝶与花），made with Claude Opus 5.5。
+
+作者　Ann Nguyen（ann\_nnng）　·　原帖　[x.com/ann_nnng/status/2114717745443127698](https://x.com/ann_nnng/status/2114717745443127698)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114717745443127698.webp">
+  <img src="previews/2114717745443127698.gif" width="864" alt="像素风互动作品集 · 视频节选">
+</picture>
+
+### Roblox 缩略图网站
+
+用 Claude Opus 5.5 vibe coded 的 Roblox 缩略图网站，作者称约 2 天。
+
+作者　breakingblox（imbreakingblox）　·　原帖　[x.com/imbreakingblox/status/2114542002142617626](https://x.com/imbreakingblox/status/2114542002142617626)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114542002142617626.webp">
+  <img src="previews/2114542002142617626.gif" width="864" alt="Roblox 缩略图网站 · 视频节选">
+</picture>
+
+### Mesa AI 的首页主视觉
+
+Mesa AI 的 Hero 区块：Figma + Claude Opus 5.5，背景另用 nano banana 2.1。 下图依次展示原图全貌与局部。
+
+作者　Hassan（uixhassan）　·　原帖　[x.com/uixhassan/status/2114686833783382332](https://x.com/uixhassan/status/2114686833783382332)
+
+<picture>
+  <source type="image/webp" srcset="previews/2114686833783382332.webp">
+  <img src="previews/2114686833783382332.gif" width="864" alt="Mesa AI 的首页主视觉 · 原图局部放大">
+</picture>
+
+### 科技公司官网
+
+作者自己的科技公司官网：Claude Opus 5.5 + Three.js + Lenis。
+
+作者　Kelvin Omoluyi (A Creative Developer)（KelvinOmoluyi）　·　原帖　[x.com/KelvinOmoluyi/status/2119524077131981010](https://x.com/KelvinOmoluyi/status/2119524077131981010)
+
+<picture>
+  <source type="image/webp" srcset="previews/2119524077131981010.webp">
+  <img src="previews/2119524077131981010.gif" width="864" alt="科技公司官网 · 视频节选">
+</picture>
+
+### 卡路里追踪应用
+
+自己 vibe coded 的卡路里追踪应用，用来替代付费软件。 下图依次展示原图全貌与局部。
+
+作者　Wes Winder（weswinder）　·　原帖　[x.com/weswinder/status/2120140801619493000](https://x.com/weswinder/status/2120140801619493000)
+
+<picture>
+  <source type="image/webp" srcset="previews/2120140801619493000.webp">
+  <img src="previews/2120140801619493000.gif" width="391" alt="卡路里追踪应用 · 原图局部放大">
+</picture>
+
+### Jotseed 想法管理应用
+
+Jotseed：每日想法管理应用，Made with Claude Opus 5.5。
+
+作者　Tirtha Sarker（tirthaexe）　·　原帖　[x.com/tirthaexe/status/2106296299129823630](https://x.com/tirthaexe/status/2106296299129823630)
+
+<picture>
+  <source type="image/webp" srcset="previews/2106296299129823630.webp">
+  <img src="previews/2106296299129823630.gif" width="864" alt="Jotseed 想法管理应用 · 视频节选">
+</picture>
+
+### 网页实时重设计浏览器扩展
+
+基于 Claude Code CLI 的浏览器扩展：用 Opus 5.5 在任意网页上实时重设计，后开源。
+
+作者　Codez（0xCodez）　·　原帖　[x.com/0xCodez/status/2118469887941030027](https://x.com/0xCodez/status/2118469887941030027)
+
+<picture>
+  <source type="image/webp" srcset="previews/2118469887941030027.webp">
+  <img src="previews/2118469887941030027.gif" width="864" alt="网页实时重设计浏览器扩展 · 视频节选">
+</picture>
+
+### 自动调音插件
+
+用 Opus 5.5 one-shot 做的自动调音（autotune）插件，并与音乐人一起继续打磨。 下图依次展示原图全貌与局部。
+
+作者　Michael Schuier（MichaelSchuier）　·　原帖　[x.com/MichaelSchuier/status/2115754048229933545](https://x.com/MichaelSchuier/status/2115754048229933545)
+
+<picture>
+  <source type="image/webp" srcset="previews/2115754048229933545.webp">
+  <img src="previews/2115754048229933545.gif" width="864" alt="自动调音插件 · 原图局部放大">
+</picture>
+
+### 箔压风格卡片
+
+用 Claude Opus 5.5 做的箔压风格卡片。
+
+作者　Ann Nguyen（ann\_nnng）　·　原帖　[x.com/ann_nnng/status/2106020945462984798](https://x.com/ann_nnng/status/2106020945462984798)
+
+<picture>
+  <source type="image/webp" srcset="previews/2106020945462984798.webp">
+  <img src="previews/2106020945462984798.gif" width="864" alt="箔压风格卡片 · 视频节选">
+</picture>
+
+### 万圣节贴纸包
+
+用 Claude Opus 5.5 做的万圣节贴纸包。
+
+作者　Ann Nguyen（ann\_nnng）　·　原帖　[x.com/ann_nnng/status/2116468079794545038](https://x.com/ann_nnng/status/2116468079794545038)
+
+<picture>
+  <source type="image/webp" srcset="previews/2116468079794545038.webp">
+  <img src="previews/2116468079794545038.gif" width="864" alt="万圣节贴纸包 · 视频节选">
+</picture>
+
+### One Must Fall 2097 粉丝作品
+
+为 One Must Fall 2097 粉丝制作的作品（正文只写 Made with Claude Opus 5.5，未写明是动画、页面还是其他媒介）
+
+作者　Jared Woodruff（WoodruffJared）　·　原帖　[x.com/WoodruffJared/status/2105880513190007109](https://x.com/WoodruffJared/status/2105880513190007109)
+
+<picture>
+  <source type="image/webp" srcset="previews/2105880513190007109.webp">
+  <img src="previews/2105880513190007109.gif" width="864" alt="One Must Fall 2097 粉丝作品 · 视频节选">
+</picture>
+
+### 万圣节主题作品
+
+万圣节主题作品，Made with Claude Opus 5.5（正文未展开具体形态）
+
+作者　DreW（devteamdrew）　·　原帖　[x.com/devteamdrew/status/2116638949120647406](https://x.com/devteamdrew/status/2116638949120647406)
+
+<picture>
+  <source type="image/webp" srcset="previews/2116638949120647406.webp">
+  <img src="previews/2116638949120647406.gif" width="800" alt="万圣节主题作品 · 视频节选">
+</picture>
+
+### Joy of Building
+
+Joy of Building，Made with Claude Opus 5.5（正文未展开具体形态）
+
+作者　Tirtha Sarker（tirthaexe）　·　原帖　[x.com/tirthaexe/status/2105654031570059335](https://x.com/tirthaexe/status/2105654031570059335)
+
+<picture>
+  <source type="image/webp" srcset="previews/2105654031570059335.webp">
+  <img src="previews/2105654031570059335.gif" width="800" alt="Joy of Building · 视频节选">
+</picture>
+
+### 纸船 The Paper Boat
+
+纸船 The Paper Boat，made with Claude Opus 5.5（正文未展开具体形态）
+
+作者　Tirtha Sarker（tirthaexe）　·　原帖　[x.com/tirthaexe/status/2105398864652202332](https://x.com/tirthaexe/status/2105398864652202332)
+
+<picture>
+  <source type="image/webp" srcset="previews/2105398864652202332.webp">
+  <img src="previews/2105398864652202332.gif" width="864" alt="纸船 The Paper Boat · 视频节选">
+</picture>
+
+### Does God answer back?
+
+Does God answer back? Made with Claude Opus 5.5（正文未展开具体形态）
+
+作者　Bennett Waisbren（BennettWaisbren）　·　原帖　[x.com/BennettWaisbren/status/2106123747036102812](https://x.com/BennettWaisbren/status/2106123747036102812)
+
+<picture>
+  <source type="image/webp" srcset="previews/2106123747036102812.webp">
+  <img src="previews/2106123747036102812.gif" width="451" alt="Does God answer back? · 视频节选">
+</picture>
 
 ## 补充引用
 
-| 动图预览 | 作品、原帖与来源 |
-| :---: | --- |
-| <a href="media/files/5bfcea08ef5aa9e445b6ff05436833ce6f20fdf42ef1ea826702ce15f7f95a12.mp4"><img src="previews/2125590864043082001.webp" alt="《海贼王》纯代码动画 · 关联作品 · 视频节选" width="240"></a><br><sub>关联作品 · 视频节选</sub> | <strong>123 · 《海贼王》作者更正</strong>　作者说明<br>原帖标题误称《一拳超人》，作者回复确认画面所指的是《海贼王》。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125595392276607315">x.com/chetaslua/status/2125595392276607315</a><br>来源　<a href="https://x.com/chetaslua/status/2125590864043082001">关联作品原帖 · @chetaslua</a> · <a href="https://video.twimg.com/amplify_video/2125590688180113408/vid/avc1/640x360/mJcQWYxW0bpnWjcv.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/don-film/tree/ce359eb2b66c11922188848b28f6915de12a2c89">源码 · ChetasLua/don-film</a> |
-| <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="previews/2125622238481371372.webp" alt="《The Last Boring Slide》互动演示 · 关联作品 · 归档网页实录" width="240"></a><br><sub>关联作品 · 归档网页实录</sub> | <strong>124 · 《The Last Boring Slide》作者提示词</strong>　提示词与原作者回复<br>作者在回复补充提示词及自述的 xhigh 路由情况。不是一件单独作品。<br>发帖 <a href="https://x.com/fluxxrider">@fluxxrider</a> · 原帖 <a href="https://x.com/fluxxrider/status/2125701190872915996">x.com/fluxxrider/status/2125701190872915996</a><br>来源　<a href="https://x.com/fluxxrider/status/2125622238481371372">关联作品原帖 · @fluxxrider</a> · <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">网页来源 · claude.ai</a> |
-| <a href="https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&amp;v=5"><img src="previews/2126678246100234372.webp" alt="《We Taught Sand to Talk》互动演示 · 关联作品 · 归档网页实录" width="240"></a><br><sub>关联作品 · 归档网页实录</sub> | <strong>125 · 《We Taught Sand to Talk》作者提示词</strong>　提示词与原作者回复<br>回复贴出了互动演示的单页 HTML 提示词，提示词中出现 5.5。未获得可验证的后台模型 ID。<br>发帖 <a href="https://x.com/jayypatel18">@jayypatel18</a> · 原帖 <a href="https://x.com/jayypatel18/status/2126678247375307243">x.com/jayypatel18/status/2126678247375307243</a><br>来源　<a href="https://x.com/jayypatel18/status/2126678246100234372">关联作品原帖 · @jayypatel18</a> · <a href="https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&amp;v=5">网页来源 · claude.ai</a> |
-| <a href="media/files/36d112a364c9380e9cce9e1749437224a93c8e2b95d8f81e5e67f540292d1aeb.mp4"><img src="previews/2125559502317461706.webp" alt="写实 3D 龙的动画后续 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>126 · 写实 3D 龙的动画后续</strong>　作品后续<br>同作者的动画后续，归于原帖展示的同一件作品，不重复计数。<br>发帖 <a href="https://x.com/Herolias">@Herolias</a> · 原帖 <a href="https://x.com/Herolias/status/2125559502317461706">x.com/Herolias/status/2125559502317461706</a><br>来源　<a href="https://video.twimg.com/amplify_video/2125558868872749056/vid/avc1/1280x720/tCHwQrps60veURHB.mp4?tag=14">X 原视频</a> |
-| <a href="media/files/473c7a3a0f0d72674fd2fd582b92900f0c765496f75aeb1e80cc665bca268d4b.jpg"><img src="previews/2125203950232363354.webp" alt="Minecraft Clone 原作者作品回复 · 原图轮播" width="240"></a><br><sub>原图轮播</sub> | <strong>127 · Minecraft Clone 原作者作品回复</strong>　提示词与原作者回复<br>原作者测试串内的作品回复，帮助确认被其他账号转述的同一原型来源。<br>发帖 <a href="https://x.com/Herolias">@Herolias</a> · 原帖 <a href="https://x.com/Herolias/status/2125203950232363354">x.com/Herolias/status/2125203950232363354</a><br>来源　<a href="https://pbs.twimg.com/media/HX49t9GWsAA6yns.jpg?name=orig">X 原图 1</a> · <a href="https://pbs.twimg.com/media/HX49t7HXQAATxYr.jpg?name=orig">X 原图 2</a> · <a href="https://pbs.twimg.com/media/HX49t9LXUAAfdI_.jpg?name=orig">X 原图 3</a> · <a href="https://pbs.twimg.com/media/HX49t9JXgAAoAMb.jpg?name=orig">X 原图 4</a> · <a href="https://pbs.twimg.com/media/HX49t-HWIAAM4LB.jpg?name=orig">X 原图 5</a> · <a href="https://pbs.twimg.com/media/HX49t9LWYAAz_pS.jpg?name=orig">X 原图 6</a> |
-| <a href="media/files/636175594f2f3ef2ed6edb0f52615d8ebeaea79b739cfbeda92c00643320c660.jpg"><img src="previews/2125226218362663193.webp" alt="《The Last Page》路由说明与截图 · 原图局部放大" width="240"></a><br><sub>原图局部放大</sub> | <strong>128 · 《The Last Page》路由说明与截图</strong>　作者说明<br>作者用截图说明路由。画面标的是 Opus 5.5 Extra 前端标签，不能用来确认后台服务模型。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2125226218362663193">x.com/chetaslua/status/2125226218362663193</a><br>来源　<a href="https://pbs.twimg.com/media/HX5R-hvboAAXjg3.jpg?name=orig">X 原图</a> · <a href="https://github.com/ChetasLua/the-last-page/tree/c41fef30b607a2498ee325f9549729d9a8e940c0">源码 · ChetasLua/the-last-page</a> |
-| <a href="media/files/b2a33af5086ac6a6e129afded2c12030e067de6c3e0a0a9a04908f6a87f14242.mp4"><img src="previews/2117224839010459987.webp" alt="《The Last Page》更早同主题版本 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>129 · 《The Last Page》更早同主题版本</strong>　更早版本<br>有更早发布的同主题作品，但报告未把它认作相同视频。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2117224839010459987">x.com/chetaslua/status/2117224839010459987</a><br>来源　<a href="https://video.twimg.com/amplify_video/2117224259433242625/vid/avc1/660x360/mDINwRBMSkNzXyYK.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/the-last-page">相关资料 · github.com</a> |
-| <a href="media/files/b92a5a37c30e914a1da47701512473c3e879ff529c5f6848eac7290db659d70e.mp4"><img src="previews/2124226316753162597.webp" alt="Fable 5.2《Daisy Bell》 · 视频节选" width="240"></a><br><sub>视频节选</sub> | <strong>130 · Fable 5.2《Daisy Bell》</strong>　其他模型片例<br>《bide / Danny Boy》旧帖引用的另一首歌、另一支片，不是 Opus 5.6 案例。<br>发帖 <a href="https://x.com/chetaslua">@chetaslua</a> · 原帖 <a href="https://x.com/chetaslua/status/2124226316753162597">x.com/chetaslua/status/2124226316753162597</a><br>来源　<a href="https://video.twimg.com/amplify_video/2124226046191169536/vid/avc1/1266x720/6RL6biC2NcMs7Qx6.mp4">X 原视频</a> · <a href="https://github.com/ChetasLua/bide">相关资料 · github.com</a> |
+### 《海贼王》作者更正
 
-## 仅有链接的两条记录
+原帖标题误称《一拳超人》，作者回复确认画面所指的是《海贼王》。 下方动图展示这条回复所指的作品。
 
-这两条 Opus 5.5 对照记录只存有链接，收在完整索引中。
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125595392276607315](https://x.com/chetaslua/status/2125595392276607315)
 
-- 三维无人机拆解动画 · @nash9_09 · <a href="https://x.com/nash9_09/status/2122306022949957845">x.com/nash9_09/status/2122306022949957845</a>
-- Windows 11 多设备切换方案 · @PCMag · <a href="https://x.com/PCMag/status/2109013686203408655">x.com/PCMag/status/2109013686203408655</a>
+<picture>
+  <source type="image/webp" srcset="previews/2125590864043082001.webp">
+  <img src="previews/2125590864043082001.gif" width="864" alt="《海贼王》纯代码动画 · 视频节选">
+</picture>
+
+### 《The Last Boring Slide》作者提示词
+
+作者在回复补充提示词及自述的 xhigh 路由情况。不是一件单独作品。 下方动图展示这条回复所指的作品。
+
+作者　Nikita（fluxxrider）　·　原帖　[x.com/fluxxrider/status/2125701190872915996](https://x.com/fluxxrider/status/2125701190872915996)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125622238481371372.webp">
+  <img src="previews/2125622238481371372.gif" width="864" alt="《The Last Boring Slide》互动演示 · 归档网页实录">
+</picture>
+
+### 《We Taught Sand to Talk》作者提示词
+
+回复贴出了互动演示的单页 HTML 提示词，提示词中出现 5.5。未获得可验证的后台模型 ID。 下方动图展示这条回复所指的作品。
+
+作者　Jay Patel（jayypatel18）　·　原帖　[x.com/jayypatel18/status/2126678247375307243](https://x.com/jayypatel18/status/2126678247375307243)
+
+<picture>
+  <source type="image/webp" srcset="previews/2126678246100234372.webp">
+  <img src="previews/2126678246100234372.gif" width="864" alt="《We Taught Sand to Talk》互动演示 · 归档网页实录">
+</picture>
+
+### 写实 3D 龙的动画后续
+
+同作者的动画后续，归于原帖展示的同一件作品，不重复计数。
+
+作者　Elias（Herolias）　·　原帖　[x.com/Herolias/status/2125559502317461706](https://x.com/Herolias/status/2125559502317461706)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125559502317461706.webp">
+  <img src="previews/2125559502317461706.gif" width="864" alt="写实 3D 龙的动画后续 · 视频节选">
+</picture>
+
+### Minecraft Clone 原作者作品回复
+
+原作者测试串内的作品回复，帮助确认被其他账号转述的同一原型来源。 下图轮播原帖图片。
+
+作者　Elias（Herolias）　·　原帖　[x.com/Herolias/status/2125203950232363354](https://x.com/Herolias/status/2125203950232363354)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125203950232363354.webp">
+  <img src="previews/2125203950232363354.gif" width="864" alt="Minecraft Clone 原作者作品回复 · 原图轮播">
+</picture>
+
+### 《The Last Page》路由说明与截图
+
+作者用截图说明路由。画面标的是 Opus 5.5 Extra 前端标签，不能用来确认后台服务模型。 下图依次展示原图全貌与局部。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2125226218362663193](https://x.com/chetaslua/status/2125226218362663193)
+
+<picture>
+  <source type="image/webp" srcset="previews/2125226218362663193.webp">
+  <img src="previews/2125226218362663193.gif" width="864" alt="《The Last Page》路由说明与截图 · 原图局部放大">
+</picture>
+
+### 《The Last Page》更早同主题版本
+
+有更早发布的同主题作品，但报告未把它认作相同视频。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2117224839010459987](https://x.com/chetaslua/status/2117224839010459987)
+
+<picture>
+  <source type="image/webp" srcset="previews/2117224839010459987.webp">
+  <img src="previews/2117224839010459987.gif" width="864" alt="《The Last Page》更早同主题版本 · 视频节选">
+</picture>
+
+### Fable 5.2《Daisy Bell》
+
+《bide / Danny Boy》旧帖引用的另一首歌、另一支片，不是 Opus 5.6 案例。
+
+作者　Chetaslua　·　原帖　[x.com/chetaslua/status/2124226316753162597](https://x.com/chetaslua/status/2124226316753162597)
+
+<picture>
+  <source type="image/webp" srcset="previews/2124226316753162597.webp">
+  <img src="previews/2124226316753162597.gif" width="864" alt="Fable 5.2《Daisy Bell》 · 视频节选">
+</picture>
+
+## 仅有原帖链接的两条记录
+
+- 三维无人机拆解动画 · nash9\_09 · [x.com/nash9_09/status/2122306022949957845](https://x.com/nash9_09/status/2122306022949957845)
+- Windows 11 多设备切换方案 · PCMag · [x.com/PCMag/status/2109013686203408655](https://x.com/PCMag/status/2109013686203408655)
 
 ## 调研资料
 
-[逐帖归档清单](ARCHIVE.md) · [调研报告](report.md) · [HTML 帖子列表](opus56-archive.html) · [机器可读索引](archive-index.json)
+[调研报告](report.md) · [逐帖归档清单](ARCHIVE.md) · [HTML 索引](opus56-archive.html) · [机器可读索引](archive-index.json)
 
-[原帖媒体及文件校验值](media/index.json) · [项目源码与版本](projects/github/index.json) · [网页归档及下载包](projects/web/index.json)
-
-报告更新于 2026 年 11 月 30 日。全部 132 条帖子含 62 条正文、41 条 Opus 5.5 对照、21 条存疑或排除及 8 条补充引用。130 条有文件归档，其中 32 条关联源码或网页，98 条仅存有媒体。预览从原视频、原图或归档网页制成，静图缩放、图集轮播和关联作品预览均在图下标明。
+报告更新于 2026 年 11 月 30 日。完整索引共 132 条帖文，其中 62 条正文、41 条 Opus 5.5 对照、21 条存疑或排除，另有 8 条补充引用。
